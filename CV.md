@@ -1,23 +1,15 @@
 # Jorge Osvaldo Perez Mendoza
-**Software Development Engineer | Backend .NET Developer**
+**Software Development Engineer | Backend .NET Developer with Technical Leadership**
 
-Zapopan, Jalisco, Mexico | contacto@gcatcode.com | +52 (33) 2173 9884  
+Zapopan, Jalisco, Mexico | contacto@gcatcode.com | +52 (33) 2173 9884
 **Website**: [gcatcode.com](https://gcatcode.com/) | **LinkedIn**: [linkedin.com/in/furiduri](https://www.linkedin.com/in/furiduri/) | **GitHub**: [github.com/Furiduri](https://github.com/Furiduri/)
+
+PDF: [English](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20EN.pdf) · [Spanish](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20ES.pdf)
 
 ---
 
 ## Professional Summary
-Licensed Software Development Engineer (Mexican Professional License No. 13980801) with 6+ years of experience delivering high-performance backend systems, web APIs, and enterprise cloud solutions using **C#, ASP.NET Core (.NET 8/10), and SQL Server**. Proactive, self-directed learner adept at leveraging **AI Engineering and LLM-assisted workflows** across the entire Software Development Life Cycle (SDLC)—from architecture and prototyping to automated testing and documentation. Proven track record at Resser Tecnologías and Jabil Circuit de México designing scalable RESTful microservices, event-driven Azure Functions, and integrating enterprise manufacturing environments (**MES, SAP**).
-
----
-
-## Technical Skills
-- **Backend & Core:** C#, .NET 8 / .NET Core, ASP.NET Core Web API, .NET Framework, Entity Framework Core (EF Core), LINQ, Async/Await, Dependency Injection, RESTful APIs, OOP, Design Patterns.
-- **AI Engineering & Methodologies:** AI-Augmented SDLC, Prompt & Harness Engineering, Rapid Prototyping, Scrum / Agile, Continuous Self-Learning.
-- **Databases & Enterprise Systems:** Microsoft SQL Server, T-SQL, Stored Procedures & Query Optimization, MariaDB, Working Knowledge of MES (Manufacturing Execution Systems) & SAP basics.
-- **Cloud & DevOps:** Microsoft Azure (App Services, Azure Functions, Cloud Storage), Azure DevOps (CI/CD Pipelines, Boards, Repos), Git, IIS Web Server, Firebase, Google Cloud Platform (GCP).
-- **Frontend & Modern Web:** TypeScript, JavaScript (ES6+), Astro, Tailwind CSS, Angular, Vue.js, Bootstrap, HTML5/CSS3.
-- **Testing & Quality:** Unit Testing (xUnit/NUnit), QA & Incident Prevention, Technical Documentation.
+Licensed Software Development Engineer (Mexican Federal Professional License No. 13980801) with **7+ years of experience** building, evolving and maintaining enterprise applications with **C#, .NET (Framework, Core 8 and 10) and SQL Server**. Experienced in database design, transactional stored procedures, query optimization and high-volume reporting; integration with enterprise systems (MES, SAP, Okta) and maintenance of shared libraries with semantic versioning. Led Sprint deliveries, code reviews and quality standards, and led operations teams at events with 40,000+ attendees. I apply **AI to software development (Claude Code, agents, prompting)** across the whole lifecycle, with human review of every delivery.
 
 ---
 
@@ -25,45 +17,64 @@ Licensed Software Development Engineer (Mexican Professional License No. 1398080
 
 ### Middle Backend Developer | Resser Tecnologías
 *Zapopan, Jalisco, Mexico | 2024 – 2026*
-- Architected and delivered robust RESTful Web APIs using C# and .NET Core 8, supporting critical fleet management and telemetry services.
-- Implemented automated background processing and reporting pipelines leveraging Azure Functions and Azure Cloud services, improving operational data delivery speed.
-- Managed relational database structures in SQL Server, writing complex T-SQL queries and stored procedures to enhance backend query execution times.
-- Led Sprint deliverables and continuous integration workflows via Azure DevOps and Git, establishing rigorous code review and QA testing standards that decreased production bug rates.
+- Designed and built RESTful Web APIs with **C# and .NET 8** for critical telemetry and fleet management services.
+- Owned the **report generation** module: maintained and evolved the internal library that produces XML and CSV files, formats data, splits it into sheets and partitions files larger than 100 MB.
+- Data access with **Entity Framework Core + LINQ** for simple operations and **Dapper** for complex multi-JOIN queries, gaining control over the executed SQL and reducing database locking.
+- **SQL Server:** complex T-SQL queries and stored procedures for report data processing, tuned through execution plan analysis.
+- Background processing and reporting pipelines with **Azure Functions** and Azure services.
+- **Technical leadership of Sprint deliveries** and continuous integration with **Azure DevOps and Git**, establishing code review and QA testing standards that reduced production bugs.
+- Maintained and semantically versioned internal libraries consumed by other projects (NuGet and direct reference).
 
 ### Programmer Analyst I | Jabil Circuit de México
 *Guadalajara, Jalisco, Mexico | 2019 – 2024*
-- Designed, developed, and maintained enterprise web applications and internal backend APIs utilizing .NET Framework (C#) and Microsoft SQL Server.
-- Collaborated with manufacturing operations teams to support data flows, reporting, and interface integrations with Manufacturing Execution Systems (MES) and SAP.
-- Authored comprehensive technical architecture documentation, API specifications, and end-user training guides to streamline cross-team onboarding and compliance.
-- Conducted systematic functional and regression testing, identifying bottlenecks and preventing system anomalies across manufacturing execution systems.
-- Collaborated with international cross-functional engineering teams in agile environments to deploy feature updates on IIS servers.
+- Evolved and maintained **enterprise web applications (ASP.NET MVC and Web Forms) and internal APIs** with .NET Framework (C#) and SQL Server.
+- Owned the technical design of each solution from its requirements: **database structure, validations, security and frontend (UX/UI)**, building on a standardized project baseline.
+- Developed **transactional stored procedures** (the company standard for all data access) for batch processes and multi-step sequences across several tables, guaranteeing integrity on failure.
+- **Integrations** with Manufacturing Execution Systems (MES) and SAP: data flows, interfaces and reports for manufacturing operations; scripts and MES process changes in **Visual Basic**.
+- Built a **shared authentication and user management library** with Okta and Windows Identity; consumed and maintained internal, legacy and third-party DLLs.
+- Frontend work with Angular for one year, besides ASP.NET MVC and Web Forms.
+- Technical architecture documentation, API specifications and end-user manuals; functional and regression testing.
+- Worked with **distributed, international teams** in agile environments, deploying to IIS servers.
 
 ### General Incident Leader | Talent Network (Jalisco Talent Land)
 *Guadalajara, Jalisco, Mexico | 2017 – 2024*
-- Directed incident response, crisis resolution, and customer service operations for Latin America's largest tech innovation convention with 40,000+ attendees.
-- Coordinated multidisciplinary support teams under high-pressure scenarios, ensuring adherence to data privacy standards and rapid resolution protocols.
+- Led the incident area at every edition held at Expo Guadalajara of Latin America's largest technology innovation convention (40,000+ attendees).
+- Trained support staff, managed schedules and assigned activities.
+- Designed strategies that reduced waiting times and recurring incidents, using **root cause analysis** and mitigation and resolution plans.
+- Coordinated multidisciplinary teams under high pressure, following rapid resolution and data privacy protocols.
 
 ---
 
-## Featured Projects & Technical Leadership
-- **PetMePhone (AI-Augmented Mobile Application):** Engineered an Android task overlay application applying an end-to-end AI Engineering lifecycle (requirements synthesis, asset generation, code architecture, testing, and Google Play Store compliance).
-- **Jalapeño Lab & Game Mechanics Development:** Engineered digital game logic, state engines, and modular mechanics for web-based board game adaptations and mod systems using Java, JavaScript, and modular architecture.
-- **Juegalajara Community Platform:** Contributed to code reviews, frontend architecture, and technical organization for Guadalajara's leading board game community portal.
-- **GCatCode Portfolio & Web Platforms:** Built responsive web platforms (gcatcode.com) utilizing Astro, Tailwind CSS, and TypeScript, achieving high-performance Lighthouse metrics.
+## Projects and Technical Leadership
+- **GCatcode — software development for local businesses:** direct client work, from requirements gathering and quoting to development, testing and module-by-module delivery with signed delivery records. Own bilingual platform (Astro, TypeScript, Tailwind CSS, Firebase) with modular architecture and per-Pull-Request previews.
+- **Microservices ecosystem with centralized identity (.NET 10, ASP.NET Core, OpenIddict, Docker):** OAuth2/OIDC Identity Service with per-service authorization, RBAC/PBAC, 2FA, admin panel and auditing (145 automated tests plus E2E); Baseline API in a layered Clean Architecture with EF Core, JWT validation, rate limiting and an RFC 9457 error contract; Baseline Web SSR frontend using the BFF pattern (Astro + Vue 3). Architecture and security audits resolved in incremental deliveries, decisions recorded as ADRs.
+- **AI-assisted development standard (Claude Code, agents, GitHub Actions):** working standard applied across several repositories, with rules for AI agents (`AGENTS.md`), an issue → branch → commit → PR flow, Conventional Commits, secret scanning and a mandatory human review gate. Agents handle exploration, implementation, review and verification; technical decisions and final approval stay human.
+
+---
+
+## Technical Skills
+- **Backend:** C#, Visual Basic, .NET 8 / .NET 10, ASP.NET Core Web API, ASP.NET MVC, Web Forms, .NET Framework, Entity Framework Core, Dapper, LINQ, lambda expressions, Async/Await, Dependency Injection, REST APIs, OOP, design patterns, n-tier architecture, Clean / Hexagonal Architecture.
+- **Databases:** SQL Server, T-SQL, stored procedures, views, temporary tables and table variables, transactions, indexes, execution-plan tuning, PostgreSQL, MariaDB, Supabase; NoSQL: MongoDB, Firestore.
+- **Libraries and DLLs:** consuming own, third-party and legacy DLLs; semantic versioning (SemVer) and distribution via NuGet or direct reference.
+- **Integrations and security:** REST APIs, MES, SAP, Okta, Windows Identity, OAuth2/OIDC, JWT.
+- **AI for development:** Claude Code, AI agents, prompting and harness engineering, AI-assisted SDLC.
+- **Version control and DevOps:** Git (branch per issue, Conventional Commits, Pull Requests with mandatory review), GitHub Actions, Azure DevOps, Docker, IIS, Azure (App Services, Functions, Storage), Firebase.
+- **Frontend:** TypeScript, JavaScript (ES6+), Vue 3, Astro, Angular, React with Axios (personal projects), Tailwind CSS, Bootstrap, HTML5/CSS3.
+- **Quality and methodology:** unit and integration testing (xUnit/NUnit), E2E testing, code review, technical documentation, ADRs, Scrum / Agile.
 
 ---
 
 ## Education & Credentials
-- **Bachelor of Science in Software Development Engineering**  
-  *Licenciatura en Ingeniería en Desarrollo de Software*  
-  Centro de Enseñanza Técnica Industrial (CETI) | Graduated 2023  
+- **Bachelor of Science in Software Development Engineering**
+  *Licenciatura en Ingeniería en Desarrollo de Software*
+  Centro de Enseñanza Técnica Industrial (CETI) | Graduated 2023
   **Mexican Federal Professional License (Cédula Profesional):** No. 13980801
-- **Professional Technician in Computer Science**  
-  *Técnico Profesional en Informática*  
+- **Professional Technician in Computer Science**
+  *Técnico Profesional en Informática*
   Escuela Preparatoria No. 10 – Universidad de Guadalajara (UDG)
 
 ---
 
 ## Languages
 - **Spanish:** Native
-- **English:** Working Proficiency (Intermediate Reading & Listening Comprehension; Basic Written & Conversational Skills).
+- **English:** Intermediate (reading and listening); basic writing and conversation.
