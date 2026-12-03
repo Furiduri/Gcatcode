@@ -9,8 +9,8 @@ const dictionaries = Object.fromEntries(
 ) as Record<string, Dictionary>;
 
 // Collects every key path present in `reference` but missing in `candidate`.
-// Arrays must have the same length; objects the same keys.
-function findMissingPaths(reference: unknown, candidate: unknown, path: string): string[] {
+// Arrays must have the same length; objects the same keys. Exported for tests.
+export function findMissingPaths(reference: unknown, candidate: unknown, path: string): string[] {
   if (Array.isArray(reference)) {
     if (!Array.isArray(candidate)) return [`${path} (expected an array)`];
     if (candidate.length !== reference.length) {
