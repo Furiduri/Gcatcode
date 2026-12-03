@@ -12,6 +12,8 @@ You can find a detailed breakdown of my work experience, skills, and educational
 
 👉 **[Download CV in PDF (English)](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20EN.pdf)**
 
+👉 **[Download CV in PDF (Spanish)](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20ES.pdf)**
+
 ---
 
 ## 🌐 About this Project

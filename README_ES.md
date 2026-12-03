@@ -12,6 +12,8 @@ Puedes encontrar un desglose detallado de mi experiencia laboral, mis habilidade
 
 👉 **[Descargar CV en PDF (Inglés)](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20EN.pdf)**
 
+👉 **[Descargar CV en PDF (Español)](./CV%20Jorge%20Osvaldo%20Perez%20Mendoza%20ES.pdf)**
+
 ---
 
 ## 🌐 Sobre este Proyecto

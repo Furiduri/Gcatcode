@@ -5,14 +5,25 @@ export type SkillTermId =
   | "restfulApis"
   | "oop"
   | "designPatterns"
+  | "lambdaExpressions"
+  | "nTierArchitecture"
+  | "aiAgents"
   | "aiSdlc"
   | "promptEngineering"
   | "rapidPrototyping"
   | "agile"
   | "selfLearning"
   | "storedProcedures"
+  | "views"
+  | "tempTables"
+  | "transactions"
+  | "indexes"
   | "queryOptimization"
-  | "mesSap"
+  | "sharedLibraries"
+  | "semver"
+  | "reactPersonal"
+  | "e2eTesting"
+  | "codeReview"
   | "qaIncidentPrevention"
   | "technicalDocumentation";
 
@@ -21,27 +32,64 @@ export type SkillItem = string | { term: SkillTermId };
 export const skillCategories = [
   {
     id: "backend",
-    items: ["C#", ".NET 8 / Core", "ASP.NET Core Web API", ".NET Framework", "EF Core", "LINQ", "Async/Await", { term: "dependencyInjection" }, { term: "restfulApis" }, { term: "oop" }, { term: "designPatterns" }],
-  },
-  {
-    id: "ai",
-    items: [{ term: "aiSdlc" }, { term: "promptEngineering" }, { term: "rapidPrototyping" }, { term: "agile" }, { term: "selfLearning" }],
+    items: [
+      "C#",
+      "Visual Basic",
+      ".NET 8 / .NET 10",
+      "ASP.NET Core Web API",
+      "ASP.NET MVC",
+      "Web Forms",
+      ".NET Framework",
+      "EF Core",
+      "Dapper",
+      "LINQ",
+      { term: "lambdaExpressions" },
+      "Async/Await",
+      { term: "dependencyInjection" },
+      { term: "restfulApis" },
+      { term: "oop" },
+      { term: "designPatterns" },
+      { term: "nTierArchitecture" },
+      "Clean / Hexagonal Architecture",
+    ],
   },
   {
     id: "databases",
-    items: ["Microsoft SQL Server", "T-SQL", { term: "storedProcedures" }, { term: "queryOptimization" }, "MariaDB", { term: "mesSap" }],
+    items: [
+      "Microsoft SQL Server",
+      "T-SQL",
+      { term: "storedProcedures" },
+      { term: "views" },
+      { term: "tempTables" },
+      { term: "transactions" },
+      { term: "indexes" },
+      { term: "queryOptimization" },
+      "PostgreSQL",
+      "MariaDB",
+      "Supabase",
+      "MongoDB",
+      "Firestore",
+    ],
+  },
+  {
+    id: "integrations",
+    items: ["MES", "SAP", "Okta", "Windows Identity", "OAuth2 / OIDC", "JWT", { term: "sharedLibraries" }, { term: "semver" }],
+  },
+  {
+    id: "ai",
+    items: ["Claude Code", { term: "aiAgents" }, { term: "aiSdlc" }, { term: "promptEngineering" }, { term: "rapidPrototyping" }, { term: "agile" }, { term: "selfLearning" }],
   },
   {
     id: "cloud",
-    items: ["Microsoft Azure", "Azure DevOps", "Git", "IIS Web Server", "Firebase", "GCP"],
+    items: ["Microsoft Azure", "Azure DevOps", "Git", "GitHub Actions", "Docker", "IIS Web Server", "Firebase", "GCP"],
   },
   {
     id: "frontend",
-    items: ["TypeScript", "JavaScript (ES6+)", "Astro", "Tailwind CSS", "Angular", "Vue.js", "Bootstrap", "HTML5/CSS3"],
+    items: ["TypeScript", "JavaScript (ES6+)", "Vue 3", "Astro", "Angular", { term: "reactPersonal" }, "Tailwind CSS", "Bootstrap", "HTML5/CSS3"],
   },
   {
     id: "testing",
-    items: ["Unit Testing (xUnit/NUnit)", { term: "qaIncidentPrevention" }, { term: "technicalDocumentation" }],
+    items: ["Unit Testing (xUnit/NUnit)", { term: "e2eTesting" }, { term: "codeReview" }, { term: "qaIncidentPrevention" }, { term: "technicalDocumentation" }, "ADRs"],
   },
 ] as const satisfies readonly { id: string; items: readonly SkillItem[] }[];
 
