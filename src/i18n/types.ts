@@ -226,6 +226,9 @@ export interface Dictionary {
   skills: {
     categories: Record<SkillCategoryId, string>;
     terms: Record<SkillTermId, string>;
+    // Toggle of a collapsed skill row; {count} is the number of hidden skills.
+    showMore: string;
+    showLess: string;
   };
   footer: {
     builtWith: string;

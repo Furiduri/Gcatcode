@@ -1,5 +1,4 @@
 ---
-import Card from "../ui/Card.astro";
 import GradientText from "../ui/GradientText.astro";
 import Section from "../ui/Section.astro";
 import SectionHeading from "../ui/SectionHeading.astro";
@@ -14,22 +13,104 @@ interface Props {
   id: string;
   title: string;
   categories: SkillCategory[];
+  /** Accessible name of the "+N" toggle; `{count}` and `{category}` are filled in the browser. */
+  showMoreLabel: string;
+  showLessLabel: string;
 }
 
-const { id, title, categories } = Astro.props;
+const { id, title, categories, showMoreLabel, showLessLabel } = Astro.props;
 const headingId = `${id}-title`;
 ---
 
 <Section id={id} labelledby={headingId}>
   <SectionHeading id={headingId} accent={false} class="mb-8"><GradientText>{title}</GradientText></SectionHeading>
-  <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-    {categories.map((category) => (
-      <Card class="flex h-full flex-col">
-        <h3 class="mb-4 font-heading text-zinc-100">{category.title}</h3>
-        <div class="mt-auto flex flex-wrap gap-2">
-          {category.items.map((item) => <TechPill name={item} />)}
+  <div class="divide-y divide-white/10">
+    {categories.map((category, index) => {
+      const titleId = `${id}-category-${index}`;
+      return (
+        <div class="py-5 md:grid md:grid-cols-[13rem_1fr] md:items-start md:gap-6" data-skill-row>
+          <h3 id={titleId} class="mb-3 font-heading text-zinc-100 md:mb-0 md:pt-2">{category.title}</h3>
+          <ul class="flex flex-wrap gap-2" aria-labelledby={titleId} data-skill-list>
+            {category.items.map((item) => (
+              <li data-skill-item>
+                <TechPill name={item} />
+              </li>
+            ))}
+            <li hidden data-skill-toggle-item>
+              <button
+                type="button"
+                class="rounded-lg border border-brand-base/40 bg-brand-base/10 px-4 py-2 font-medium text-brand-neon transition-colors duration-300 hover:border-brand-base hover:bg-brand-base/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-neon"
+                aria-expanded="false"
+                data-skill-toggle
+                data-category={category.title}
+                data-show-more={showMoreLabel}
+                data-show-less={showLessLabel}
+              />
+            </li>
+          </ul>
         </div>
-      </Card>
-    ))}
+      );
+    })}
   </div>
 </Section>
+
+<script>
+  // Progressive enhancement: without JS every skill stays visible and wraps.
+  // With JS, each row shows only the skills that fit on one line, followed by
+  // a "+N" toggle that expands the full list.
+  function layoutRow(list: HTMLElement) {
+    const items = [...list.querySelectorAll<HTMLElement>("[data-skill-item]")];
+    const toggleItem = list.querySelector<HTMLElement>("[data-skill-toggle-item]");
+    const toggle = list.querySelector<HTMLButtonElement>("[data-skill-toggle]");
+    if (!toggleItem || !toggle || items.length === 0) return;
+
+    const expanded = toggle.getAttribute("aria-expanded") === "true";
+    items.forEach((item) => (item.hidden = false));
+    toggleItem.hidden = true;
+
+    const firstTop = items[0].offsetTop;
+    const overflows = items.some((item) => item.offsetTop > firstTop);
+    if (!overflows) return;
+
+    toggleItem.hidden = false;
+    if (expanded) {
+      toggle.textContent = toggle.dataset.showLess ?? "";
+      toggle.removeAttribute("aria-label");
+      return;
+    }
+
+    // Hide skills from the end until the "+N" toggle fits on the first line.
+    let hidden = 0;
+    for (let i = items.length - 1; i > 0; i--) {
+      items[i].hidden = true;
+      hidden++;
+      toggle.textContent = `+${hidden}`;
+      if (toggleItem.offsetTop === firstTop) break;
+    }
+    toggle.setAttribute(
+      "aria-label",
+      (toggle.dataset.showMore ?? "").replace("{count}", String(hidden)).replace("{category}", toggle.dataset.category ?? ""),
+    );
+  }
+
+  const lists = [...document.querySelectorAll<HTMLElement>("[data-skill-list]")];
+
+  lists.forEach((list) => {
+    const toggle = list.querySelector<HTMLButtonElement>("[data-skill-toggle]");
+    toggle?.addEventListener("click", () => {
+      const expanded = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!expanded));
+      layoutRow(list);
+    });
+  });
+
+  let lastWidth = 0;
+  const observer = new ResizeObserver(([entry]) => {
+    const width = Math.round(entry.contentRect.width);
+    if (width === lastWidth) return;
+    lastWidth = width;
+    lists.forEach(layoutRow);
+  });
+  const container = lists[0]?.closest("section");
+  if (container) observer.observe(container);
+</script>

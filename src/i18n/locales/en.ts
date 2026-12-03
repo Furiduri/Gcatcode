@@ -177,6 +177,8 @@ export default {
       qaIncidentPrevention: "QA & Incident Prevention",
       technicalDocumentation: "Technical Documentation",
     },
+    showMore: "Show {count} more {category} skills",
+    showLess: "Show less",
   },
   landing: {
     whatsappMessages: {

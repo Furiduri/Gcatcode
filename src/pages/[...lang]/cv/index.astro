@@ -72,7 +72,13 @@ const skillGroups = skillCategories.map((category) => ({
     <ExperienceSection id="experience" title={t.sections.experience} jobs={jobs} />
     <ProjectsSection id="projects" title={t.sections.featuredProjects} projects={projectSummaries} />
     <EducationSection id="education" title={t.sections.education} entries={educationEntries} />
-    <SkillsSection id="skills" title={t.sections.skills} categories={skillGroups} />
+    <SkillsSection
+      id="skills"
+      title={t.sections.skills}
+      categories={skillGroups}
+      showMoreLabel={t.skills.showMore}
+      showLessLabel={t.skills.showLess}
+    />
   </main>
 
   <Footer />
