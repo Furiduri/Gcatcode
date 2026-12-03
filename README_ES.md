@@ -67,6 +67,11 @@ Si deseas correr este proyecto de manera local, necesitas Node.js `>= 22.12.0`. 
 
 El sitio estará disponible por defecto en `http://localhost:4321/`, con las rutas de la tabla de secciones del sitio.
 
+4. Antes de abrir un pull request, corre los mismos checks que CI (lint, chequeo de tipos, tests y build):
+   ```bash
+   npm run verify
+   ```
+
 ## 🤝 Flujo de trabajo
 
 El trabajo sigue [`AGENTS.md`](./AGENTS.md): un issue por cambio, una rama por issue, Conventional Commits y un pull request que el maintainer revisa archivo por archivo antes de hacer merge.
