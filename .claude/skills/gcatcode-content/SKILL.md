@@ -101,7 +101,7 @@ component.
    before editing copy; read `src/data/*.ts` before editing facts.
 2. Make the change in every dictionary (and the shared data, if a fact changed);
    keep keys and array lengths identical.
-3. `npm run build` (it fails on dictionary drift); then check every locale of the
+3. `npm run verify` (the build fails on dictionary drift); then check every locale of the
    route in the preview (`/cv/` and `/en/cv/`, `/projects/` and
    `/en/projects/`), desktop
    and mobile width.

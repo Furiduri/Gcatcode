@@ -1,0 +1,13 @@
+title = "Gitleaks configuration for GCatCode"
+
+# Keep gitleaks' default rules. Without this, a config that only declares an
+# allowlist has no rules at all and the scan passes on anything.
+[extend]
+useDefault = true
+
+# When a false positive appears, allowlist it by its exact value only, never by
+# path or by a broad pattern:
+#
+# [allowlist]
+# description = "Exact values that are known not to be secrets"
+# regexes = ['''<exact value>''']

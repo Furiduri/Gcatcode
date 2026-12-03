@@ -17,7 +17,7 @@ Load when a session starts or resumes work on this repo: a new task, "continue",
 - You write the code, issues and PR bodies; the owner decides positioning, visual direction, what appears about their career and business, prices and terms.
 - Never edit files on `main` or on a branch that belongs to another issue.
 - Ask one question at a time, then stop.
-- Verify before asserting. `npm run build` (with the dictionary parity guard) is the only automated check; never imply more coverage.
+- Verify before asserting. `npm run verify` (lint, typecheck, Vitest, build with the dictionary parity guard) is what CI runs; there is no formatter check yet (#77). Never imply more coverage.
 - Every commit, push, PR and merge needs explicit confirmation. The agent never merges: a merge to `main` deploys to production.
 - A failing `All files viewed` check is expected until the maintainer reviews; never work around it.
 
@@ -42,7 +42,7 @@ Load when a session starts or resumes work on this repo: a new task, "continue",
 1. Sync: `git fetch origin --prune`, `git status -sb`, `git branch --show-current`, `gh pr list --state open`. Check `git rev-list --count HEAD..origin/main` is `0`; if not, apply the gate above.
 2. Find the issue: `gh issue list --search "<keywords>"`, then `gh issue view <N> --comments`. If missing, create it (`gcatcode-pr`).
 3. Branch from updated `main`: `git switch -c <type>/<N>-<short-desc>`.
-4. Work task by task from the issue's closing criteria. After each task: `npm run build` (skip only for docs/skills-only changes and say so); for visible changes run `.claude/launch.json` with `preview_start`, check console, network and both locales. Then commit that task alone (`gcatcode-pr`).
+4. Work task by task from the issue's closing criteria. After each task: `npm run verify` (skip only for docs/skills-only changes and say so); for visible changes run `.claude/launch.json` with `preview_start`, check console, network and both locales. Then commit that task alone (`gcatcode-pr`).
 5. When every task is done: sync with `origin/main` again, then open the PR (`gcatcode-pr`).
 6. Tell the user the PR is waiting for their file-by-file review (`Viewed`) and merge.
 

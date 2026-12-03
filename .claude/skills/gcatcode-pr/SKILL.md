@@ -38,7 +38,7 @@ Load before creating an issue, a branch, a commit, or a pull request in `Furidur
 
 | Change | Verification |
 |---|---|
-| `src/`, `public/`, build or Firebase config | `npm run build`; CI posts a Firebase preview URL, report it once `gh pr checks` shows it |
+| `src/`, `public/`, build or Firebase config | `npm run verify` (same as the `Verify` CI job); CI posts a Firebase preview URL, report it once `gh pr checks` shows it |
 | Visible change | Preview in ES and EN, desktop and mobile; say which |
 | Only docs, skills or `.claude/` | No build; say so. No preview URL is posted (path filter) |
 | ADR in the PR | `no_proposed_adrs` is required on `main`: the ADR must be `Aceptada` or `Rechazada` before merge |
