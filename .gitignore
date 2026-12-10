@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 # Local AI runtime state
 .atl/
+
+# Social generators work folder (tools/redes/render-dir.mjs)
+tools/redes/.render/
