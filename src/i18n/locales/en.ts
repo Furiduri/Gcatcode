@@ -115,6 +115,10 @@ export default {
       description: "Website for a Local Business. One-page site for a pizzeria in Chapalita that had been without a website for a while: it invites visitors to ask about the dish of the day on WhatsApp, with local SEO, its own domain and a vectorized logo.",
       tags: ["Astro", "Local SEO", "Local Business"],
     },
+    eclipse: {
+      description: "Website for Wellness Services. Psychology and shamanism site in Ciudad Granja, Zapopan: in-person and online services, videos in a gold-framed window and WhatsApp booking, with per-page SEO, its own domain and a brand identity.",
+      tags: ["Astro", "SEO", "Brand Identity"],
+    },
     gcatcode: {
       description: "Web Platforms & Portfolio. Built responsive web platforms using Astro, Tailwind CSS, and TypeScript, achieving high-performance Lighthouse metrics.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
@@ -456,6 +460,30 @@ export default {
       images: {
         desktop: "The crotona.mx home page on a computer",
         mobile: "The crotona.mx home page on a phone",
+      },
+    },
+    eclipse: {
+      eyebrow: "Case study",
+      title: "Eclipse: psychology and shamanism, from a Google search to WhatsApp",
+      intro: "We built the website of Eclipse, Carlos's psychology and shamanism practice in Ciudad Granja, Zapopan: from the brand identity to the domain and the launch.",
+      challengeLabel: "The challenge",
+      challenge: "Carlos needed people searching Google for psychology or alternative therapies to find him and message him directly. His services are very different from one another, they are offered in person and online, and they had to be explained calmly without losing the path to WhatsApp.",
+      solutionLabel: "What we built",
+      solution: "A fast, static site with its own identity, designed to build trust and lead visitors to WhatsApp:",
+      features: [
+        "Psychology, shamanism, Reiki and ceremony services, in person and online, with frequently asked questions and testimonials.",
+        "A section and a full page about Carlos, so visitors get to know him before writing.",
+        "Two videos in a window with an animated gold frame, and WhatsApp buttons at every step.",
+        "Per-page SEO: meta tags, structured data, a sharing image for each page and its own domain, eclipse-psch.com.",
+        "Identity kit: logo, gold and night-blue palette, 15 custom service icons and the Prata and Manrope typefaces.",
+      ],
+      resultLabel: "The result",
+      result: "Eclipse is now online on its own domain, with its services and videos in one place and a direct path from search to WhatsApp. It was delivered in December 2026 with a 30-day warranty.",
+      stackLabel: "Technologies",
+      linkLabel: "Visit eclipse-psch.com",
+      images: {
+        desktop: "The eclipse-psch.com home page on a computer",
+        mobile: "The eclipse-psch.com home page on a phone",
       },
     },
   },

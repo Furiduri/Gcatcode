@@ -9,6 +9,7 @@ const ROOT = new URL("../../", import.meta.url);
 // File name used by the templates -> source path from the repo root.
 const ASSETS = {
   "favicon.svg": "public/favicon.svg",
+  "eclipse-mobile.jpg": "src/assets/case-study/eclipse-mobile.jpg",
   "crotona-mobile.jpg": "src/assets/case-study/crotona-mobile.jpg",
   "creepy-boardday-mobile.jpg": "src/assets/case-study/creepy-boardday-mobile.jpg",
   "juegalajara-mobile.jpg": "src/assets/case-study/juegalajara-mobile.jpg",

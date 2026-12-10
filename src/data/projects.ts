@@ -6,6 +6,7 @@ export const projects = [
   { id: "juegalajara", title: "Juegalajara", link: "https://juegalajara.mx/" },
   { id: "creepyBoardDay", title: "Creepy BoardDay", link: "https://creepyboardday.web.app/" },
   { id: "crotona", title: "Crotona Pizza & Café", link: "https://crotona.mx/" },
+  { id: "eclipse", title: "Eclipse", link: "https://eclipse-psch.com/" },
   { id: "gcatcode", title: "GCatCode", link: "https://gcatcode.com/" },
 ] as const;
 

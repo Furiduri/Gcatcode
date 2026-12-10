@@ -115,6 +115,10 @@ export default {
       description: "Página web para negocio local. Sitio de una página para una pizzería de Chapalita que llevaba tiempo sin página web: invita a preguntar por WhatsApp por la comida del día, con SEO local, dominio propio y logo vectorizado.",
       tags: ["Astro", "SEO local", "Negocio local"],
     },
+    eclipse: {
+      description: "Página web para servicios de bienestar. Sitio de psicología y chamanismo en Ciudad Granja, Zapopan: servicios presenciales y en línea, videos en una ventana con marco dorado y citas por WhatsApp, con SEO por página, dominio propio e identidad de marca.",
+      tags: ["Astro", "SEO", "Identidad de marca"],
+    },
     gcatcode: {
       description: "Plataformas Web y Portafolio. Construcción de plataformas web responsivas utilizando Astro, Tailwind CSS y TypeScript, alcanzando métricas de alto rendimiento en Lighthouse.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
@@ -456,6 +460,30 @@ export default {
       images: {
         desktop: "Página de inicio de crotona.mx en una computadora",
         mobile: "Página de inicio de crotona.mx en un celular",
+      },
+    },
+    eclipse: {
+      eyebrow: "Caso real",
+      title: "Eclipse: psicología y chamanismo, de la búsqueda en Google al WhatsApp",
+      intro: "Hicimos la página web de Eclipse, el espacio de psicología y chamanismo de Carlos en Ciudad Granja, Zapopan: desde la identidad de marca hasta el dominio y la publicación.",
+      challengeLabel: "El reto",
+      challenge: "Carlos necesitaba que quien busca psicología o terapias alternativas en Google lo encontrara y pudiera escribirle directo. Sus servicios son muy distintos entre sí, se ofrecen en persona y en línea, y había que explicarlos con calma sin perder el camino al WhatsApp.",
+      solutionLabel: "Lo que construimos",
+      solution: "Un sitio estático y rápido, con identidad propia, pensado para generar confianza y llevar al visitante a WhatsApp:",
+      features: [
+        "Servicios de psicología, chamanismo, Reiki y ceremonias, en modalidad presencial y en línea, con preguntas frecuentes y testimonios.",
+        "La sección \"Quién te acompaña\" y una página sobre Carlos para conocerlo antes de escribirle.",
+        "Dos videos en una ventana con marco dorado animado, y botones de WhatsApp en cada paso.",
+        "SEO por página: metadatos, datos estructurados, imagen para compartir en cada página y su propio dominio eclipse-psch.com.",
+        "Kit de identidad: logo, paleta dorada y azul noche, 15 íconos de servicios hechos a la medida y tipografías Prata y Manrope.",
+      ],
+      resultLabel: "El resultado",
+      result: "Eclipse ya está en línea en su propio dominio, con sus servicios y sus videos en un solo lugar y un camino directo de la búsqueda al WhatsApp. Se entregó en diciembre de 2026 con 30 días de garantía.",
+      stackLabel: "Tecnologías",
+      linkLabel: "Visitar eclipse-psch.com",
+      images: {
+        desktop: "Página de inicio de eclipse-psch.com en una computadora",
+        mobile: "Página de inicio de eclipse-psch.com en un celular",
       },
     },
   },

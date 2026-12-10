@@ -27,7 +27,7 @@ To add a piece, add a set to the `sets` object of the matching script, reusing i
 | File used by the templates | Source |
 |---|---|
 | `favicon.svg` | `public/favicon.svg` |
-| `crotona-mobile.jpg`, `creepy-boardday-mobile.jpg`, `juegalajara-mobile.jpg` | `src/assets/case-study/` |
+| `eclipse-mobile.jpg`, `crotona-mobile.jpg`, `creepy-boardday-mobile.jpg`, `juegalajara-mobile.jpg` | `src/assets/case-study/` |
 | `gcatcode-mobile.png` | `tools/redes/assets/` (only used here) |
 | `outfit-latin-wght-normal.woff2`, `inter-latin-wght-normal.woff2` | `node_modules/@fontsource-variable/{outfit,inter}/files/` |
 
