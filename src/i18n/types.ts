@@ -183,6 +183,7 @@ export interface Dictionary {
     juegalajara: CaseStudyCopy;
     creepyBoardDay: CaseStudyCopy;
     crotona: CaseStudyCopy;
+    eclipse: CaseStudyCopy;
   };
   legal: {
     updatedLabel: string;

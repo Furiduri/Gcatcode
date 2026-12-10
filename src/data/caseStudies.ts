@@ -8,6 +8,8 @@ import creepyBoardDayDesktop from "../assets/case-study/creepy-boardday-desktop.
 import creepyBoardDayMobile from "../assets/case-study/creepy-boardday-mobile.jpg";
 import crotonaDesktop from "../assets/case-study/crotona-desktop.jpg";
 import crotonaMobile from "../assets/case-study/crotona-mobile.jpg";
+import eclipseDesktop from "../assets/case-study/eclipse-desktop.jpg";
+import eclipseMobile from "../assets/case-study/eclipse-mobile.jpg";
 
 export interface CaseStudyData {
   name: string;
@@ -17,6 +19,12 @@ export interface CaseStudyData {
 }
 
 export const caseStudies = {
+  eclipse: {
+    name: "Eclipse Psicología y Chamanismo",
+    url: "https://eclipse-psch.com/",
+    stack: ["Astro", "Tailwind CSS", "Firebase"],
+    screenshots: { desktop: eclipseDesktop, mobile: eclipseMobile },
+  },
   crotona: {
     name: "Crotona Pizza & Café",
     url: "https://crotona.mx/",
