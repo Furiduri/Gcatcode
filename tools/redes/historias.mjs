@@ -145,6 +145,8 @@ const JG = "--pc:#ff3ea5;--glow:rgba(255,62,165,.28);--glow2:rgba(255,62,165,.12
 const CB = "--pc:#f59331;--glow:rgba(245,147,49,.3);--glow2:rgba(245,147,49,.12)";
 // Crotona: the "lucciola" yellow of its own site (string lights on the terrace).
 const CR = "--pc:#f0c866;--glow:rgba(240,200,102,.26);--glow2:rgba(240,200,102,.1)";
+// Eclipse: the gold of its own brand palette.
+const EC = "--pc:#c68e38;--glow:rgba(198,142,56,.3);--glow2:rgba(198,142,56,.12)";
 const GC = "--pc:#00bf63;--glow:rgba(0,191,99,.3);--glow2:rgba(126,217,87,.12)";
 // Public sites: the hero leaves room bottom-right for Instagram's link sticker,
 // pointed at by a "Visítala aquí" hint.
@@ -184,28 +186,34 @@ const projSet = {
     <div class="phone" style="right:150px;top:0;transform:rotate(7deg);box-shadow:0 40px 90px rgba(0,0,0,.35)"><img src="gcatcode-mobile.png" alt=""></div></div>
     </body></html>`,
   // Newest case first, right after the cover.
-  "02": projectHero(CR, "Negocio local", "Crotona Pizza & Café", "crotona-mobile.jpg",
+  "02": projectHero(EC, "Bienestar", "Eclipse", "eclipse-mobile.jpg",
+    "Psicología y chamanismo en Ciudad Granja, Zapopan. Servicios, videos y citas por WhatsApp en un solo sitio.",
+    ["Astro", "SEO", "Firebase"], "eclipse-psch.com"),
+  "03": result(EC, "Eclipse", "De la búsqueda en Google al WhatsApp",
+    "Muchos servicios distintos, difíciles de explicar en un solo mensaje.",
+    ["Su propio dominio, con SEO para que lo encuentren en Google.", "Servicios y videos en una sola página.", "Citas por WhatsApp, en persona o en línea."]),
+  "04": projectHero(CR, "Negocio local", "Crotona Pizza & Café", "crotona-mobile.jpg",
     "Pizzería con terraza en Chapalita. Volvió a tener página web, pensada para que le escribas por WhatsApp.",
     ["Astro", "SEO local", "Firebase"], "crotona.mx"),
-  "03": result(CR, "Crotona", "De vuelta en internet",
+  "05": result(CR, "Crotona", "De vuelta en internet",
     "Llevaba tiempo sin página: su horario y su carta eran difíciles de encontrar.",
     ["Botones de WhatsApp con el mensaje ya escrito.", "Horario con aviso de «abierto ahora».", "SEO local en su propio dominio: crotona.mx."]),
-  "04": projectHero(JG, "Plataforma web", "Juegalajara", "juegalajara-mobile.jpg",
+  "06": projectHero(JG, "Plataforma web", "Juegalajara", "juegalajara-mobile.jpg",
     "La comunidad de juegos de mesa de Guadalajara en un solo lugar: eventos, sedes aliadas y grupos.",
     ["Astro", "Firebase", "Bilingüe"], "juegalajara.mx"),
-  "05": result(JG, "Juegalajara", "De chats dispersos a un solo panel",
+  "07": result(JG, "Juegalajara", "De chats dispersos a un solo panel",
     "Eventos, sedes y grupos regados entre chats y redes.",
     ["Panel de administración con inicio de sesión.", "Eventos recurrentes sin volver a capturarlos.", "Agenda del día para compartir como imagen."]),
-  "06": projectHero(CB, "Sitio de evento", "Creepy BoardDay", "creepy-boardday-mobile.jpg",
+  "08": projectHero(CB, "Sitio de evento", "Creepy BoardDay", "creepy-boardday-mobile.jpg",
     "El evento de Halloween de Juegalajara y el manual del juego de roles ocultos creado para esa noche.",
     ["Astro", "TypeScript", "Firebase"], "creepyboardday.web.app"),
-  "07": result(CB, "Creepy BoardDay", "De la invitación al manual, en un enlace",
+  "09": result(CB, "Creepy BoardDay", "De la invitación al manual, en un enlace",
     "Fecha, sede, precio, reglas y roles sin un lugar único.",
     ["Reserva por WhatsApp e Instagram con cuenta regresiva.", "Itinerario que marca en vivo lo que está pasando.", "Manual con buscador de roles desde un código QR."]),
-  "08": projectHero(GC, "Sitio de negocio", "GCatcode", "gcatcode-mobile.png",
+  "10": projectHero(GC, "Sitio de negocio", "GCatcode", "gcatcode-mobile.png",
     "Nuestro propio sitio: servicios, precios claros y un CV interactivo, en español e inglés.",
     ["Astro", "Tailwind CSS", "TypeScript"], "gcatcode.com"),
-  "09": page("dark", `
+  "11": page("dark", `
     <div class="lbl" style="color:var(--pc);margin-top:0">GCatcode · Por dentro</div>
     <h2 style="margin-top:20px">Claro para ti, cuidadoso con tus datos</h2>
     <div class="cards">${[
@@ -215,7 +223,7 @@ const projSet = {
       "Cada cambio se revisa en una vista previa antes de publicarse.",
     ].map((t) => `<div class="card"><div class="i">${I.check}</div>${t}</div>`).join("")}</div>`,
     { vars: GC }),
-  "10": page("green", `<div style="margin-top:-380px"><h1>¿El siguiente<br>es el tuyo?</h1>
+  "12": page("green", `<div style="margin-top:-380px"><h1>¿El siguiente<br>es el tuyo?</h1>
     <p class="sub" style="color:rgba(9,9,11,.75)">Cuéntanos qué le quita tiempo a tu negocio. La primera cita es gratis, de hasta [[minutes]] minutos.</p></div>`,
     { right: `<div class="pill">Proyectos</div>`, extra: `<div class="sticker"><span class="c">${I.arrow}</span><span>Escríbenos por WhatsApp</span></div>` }),
 };
