@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=block" rel="stylesheet">
+<style>
+  :root {
+    --brand: #00bf63;
+    --brand-dark: #33974e;
+    --neon: #7ed957;
+    --ink: #18181b;
+    --muted: #52525b;
+    --line: #e4e4e7;
+    --night: #09090b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1240px; background: #fff; }
+  body { font-family: 'Inter', sans-serif; color: var(--ink); font-size: 22px; line-height: 1.45; }
+  h2, .label, th, .brand-name, .doc-title { font-family: 'Outfit', sans-serif; }
+
+  header { position: relative; background: var(--night); color: #fafafa; padding: 72px 90px 64px; overflow: hidden; display: flex; justify-content: space-between; gap: 40px; }
+  .brush { position: absolute; right: -30px; top: 76px; width: 600px; height: 112px; }
+  .brand { position: relative; display: flex; align-items: center; gap: 22px; }
+  .brand svg { width: 128px; height: 128px; }
+  .brand-name { font-size: 70px; font-weight: 900; letter-spacing: -1px; line-height: 1; }
+  .tagline { color: var(--neon); font-size: 24px; margin-top: 10px; white-space: nowrap; }
+  .contact { position: relative; margin-top: 34px; color: #d4d4d8; font-size: 20px; line-height: 1.6; }
+  .doc { position: relative; text-align: right; }
+  .doc-title { font-size: 42px; white-space: nowrap; font-weight: 800; letter-spacing: 3px; color: #fff; line-height: 1.1; padding-top: 30px; }
+  .doc-number { font-family: 'Outfit', sans-serif; font-size: 30px; font-weight: 700; color: #fff; margin-top: 34px; }
+  .doc-dates { margin-top: 18px; color: #d4d4d8; font-size: 20px; line-height: 1.6; }
+
+  main { padding: 64px 90px 56px; }
+  section + section { margin-top: 52px; }
+  .label { font-size: 22px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+  .parties { display: grid; grid-template-columns: 1fr 1.35fr; gap: 60px; }
+  .parties p { color: var(--muted); }
+  .parties strong { color: var(--ink); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { font-size: 20px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-align: left; padding: 0 0 18px; border-bottom: 3px solid var(--brand); }
+  td { padding: 20px 24px 20px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td:last-child { padding-right: 0; }
+  table tr:last-child td { border-bottom: 3px solid var(--brand); }
+  td .name { font-weight: 600; }
+  td .detail { color: var(--muted); font-size: 18px; }
+  td.mono { font-size: 18px; color: var(--muted); word-break: break-word; }
+  .status { display: inline-block; white-space: nowrap; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 17px; letter-spacing: 0.5px; padding: 4px 12px; border-radius: 999px; background: #dcfce7; color: #166534; }
+  .status.pending { background: #fef3c7; color: #92400e; }
+  .col-status { width: 190px; }
+
+  .lists { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .lists ul { padding-left: 24px; color: var(--muted); font-size: 19px; }
+  .lists li { margin-bottom: 10px; }
+  .note { background: #f0fdf4; border-left: 6px solid var(--brand); padding: 22px 28px; border-radius: 6px; color: var(--muted); font-size: 19px; }
+  .note strong { color: var(--ink); }
+
+  .signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-top: 90px; }
+  .sign { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .sign .role { font-family: 'Outfit', sans-serif; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 18px; color: var(--brand-dark); }
+  .sign .who { font-weight: 600; margin-top: 4px; }
+  .sign .org { color: var(--muted); font-size: 19px; }
+
+  footer { text-align: center; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 23px; padding: 0 90px 64px; }
+  footer em { font-style: normal; color: var(--brand-dark); }
+</style>
+</head>
+<body>
+<header>
+  <svg class="brush" viewBox="0 0 720 150" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#00bf63" fill-opacity="0.85" d="M18 38 C120 18 260 30 380 22 C500 14 620 26 720 20 L720 132 C610 140 500 124 380 134 C250 144 140 128 30 136 C44 118 8 104 26 88 C6 76 30 60 18 38 Z"/>
+    <path fill="#7ed957" fill-opacity="0.35" d="M60 20 C200 6 420 12 720 4 L720 24 C430 30 220 22 70 34 Z"/>
+  </svg>
+  <div>
+    <div class="brand">{{logo}}<div><div class="brand-name">GCatcode</div><div class="tagline">Soluciones tecnológicas a tu medida.</div></div></div>
+    <div class="contact">Zapopan, Jalisco, México · gcatcode.com<br>+52 (33) 2173 9884 | contacto@gcatcode.com</div>
+  </div>
+  <div class="doc">
+    <div class="doc-title">ACTA DE ENTREGA</div>
+    <div class="doc-number">N.º {{numero}}</div>
+    <div class="doc-dates">Fecha: {{fecha}}<br>Cotización: {{referencia}}</div>
+  </div>
+</header>
+
+<main>
+  <section class="parties">
+    <div>
+      <div class="label">Cliente</div>
+      {{cliente}}
+    </div>
+    <div>
+      <div class="label">{{proyecto_titulo}}</div>
+      <p>{{proyecto_descripcion}}</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Entregables</div>
+    <table>
+      <thead><tr><th>Entregable</th><th class="col-status">Estado</th></tr></thead>
+      <tbody>{{entregables}}</tbody>
+    </table>
+  </section>
+
+  <section>
+    <div class="label">Accesos y titularidad</div>
+    <table>
+      <thead><tr><th>Servicio</th><th>Titular / cuenta</th><th>Condiciones</th></tr></thead>
+      <tbody>{{accesos}}</tbody>
+    </table>
+  </section>
+
+  <section class="lists">
+    <div>
+      <div class="label">Responsabilidades del cliente</div>
+      <ul>{{responsabilidades}}</ul>
+    </div>
+    <div>
+      <div class="label">Garantía y soporte</div>
+      <ul>{{garantia}}</ul>
+    </div>
+  </section>
+
+  <section class="note">{{nota}}</section>
+
+  {{firmas}}
+</main>
+
+<footer>Si tienes alguna pregunta sobre esta entrega, escríbenos a <em>contacto@gcatcode.com</em> o por WhatsApp al <em>+52 (33) 2173 9884</em>.</footer>
+<script>
+  // generar_acta.py reads the title to size the screenshot to the full page.
+  document.fonts.ready.then(() => { document.title = String(document.documentElement.scrollHeight); });
+</script>
+</body>
+</html>

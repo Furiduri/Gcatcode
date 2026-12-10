@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=block" rel="stylesheet">
+<style>
+  :root {
+    --brand: #00bf63;
+    --brand-dark: #33974e;
+    --neon: #7ed957;
+    --ink: #18181b;
+    --muted: #52525b;
+    --line: #e4e4e7;
+    --night: #09090b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1240px; background: #fff; }
+  body { font-family: 'Inter', sans-serif; color: var(--ink); font-size: 22px; line-height: 1.45; }
+  h2, .label, th, .total, .brand-name, .doc-title { font-family: 'Outfit', sans-serif; }
+
+  header { position: relative; background: var(--night); color: #fafafa; padding: 72px 90px 64px; overflow: hidden; display: flex; justify-content: space-between; gap: 40px; }
+  .brush { position: absolute; right: -30px; top: 76px; width: 520px; height: 112px; }
+  .brand { position: relative; display: flex; align-items: center; gap: 22px; }
+  .brand svg { width: 128px; height: 128px; }
+  .brand-name { font-size: 70px; font-weight: 900; letter-spacing: -1px; line-height: 1; }
+  .tagline { color: var(--neon); font-size: 24px; margin-top: 10px; }
+  .contact { position: relative; margin-top: 34px; color: #d4d4d8; font-size: 20px; line-height: 1.6; }
+  .doc { position: relative; text-align: right; }
+  .doc-title { font-size: 46px; font-weight: 800; letter-spacing: 3px; color: #fff; line-height: 1.1; padding-top: 30px; }
+  .doc-number { font-family: 'Outfit', sans-serif; font-size: 30px; font-weight: 700; color: #fff; margin-top: 34px; }
+  .doc-dates { margin-top: 18px; color: #d4d4d8; font-size: 20px; line-height: 1.6; }
+
+  main { padding: 64px 90px 56px; }
+  .label { font-size: 22px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 12px; }
+  .parties { display: grid; grid-template-columns: 1fr 1.35fr; gap: 60px; }
+  .parties p { color: var(--muted); }
+  .parties strong { color: var(--ink); }
+  .includes { margin-top: 8px; padding-left: 26px; color: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; margin-top: 56px; }
+  th { font-size: 20px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-align: right; padding: 0 0 18px; border-bottom: 3px solid var(--brand); }
+  th:first-child, td:first-child { text-align: left; }
+  td { padding: 22px 0; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+  table tr:last-child td { border-bottom: 3px solid var(--brand); }
+  td .name { font-weight: 600; }
+  td .detail { color: var(--muted); font-size: 18px; }
+  .num { width: 150px; }
+
+  .summary { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 44px; align-items: start; }
+  .pay { background: #f0fdf4; border-left: 6px solid var(--brand); padding: 26px 30px; border-radius: 6px; }
+  .pay-row { display: flex; justify-content: space-between; font-weight: 600; margin-top: 6px; }
+  .pay small { display: block; color: var(--muted); font-size: 18px; margin-top: 12px; }
+  .totals { font-family: 'Outfit', sans-serif; font-size: 23px; font-weight: 600; }
+  .totals .row { display: flex; justify-content: space-between; gap: 24px; padding: 5px 0; }
+  .totals .discount { color: var(--brand-dark); }
+  .totals .muted { color: var(--muted); font-weight: 500; }
+  .total small { font-size: 18px; font-weight: 600; color: var(--muted); margin-left: 10px; }
+  .total { display: flex; justify-content: space-between; gap: 16px; font-size: 42px; font-weight: 800; border-top: 3px solid var(--brand); margin-top: 12px; padding-top: 14px;  white-space: nowrap; }
+
+  .terms { margin-top: 52px; }
+  .terms ul { columns: 2; column-gap: 60px; padding-left: 24px; color: var(--muted); font-size: 19px; }
+  .terms li { break-inside: avoid; margin-bottom: 10px; }
+
+
+  footer { text-align: center; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 23px; padding: 0 90px 64px; }
+  footer em { font-style: normal; color: var(--brand-dark); }
+</style>
+</head>
+<body>
+<header>
+  <svg class="brush" viewBox="0 0 720 150" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#00bf63" fill-opacity="0.85" d="M18 38 C120 18 260 30 380 22 C500 14 620 26 720 20 L720 132 C610 140 500 124 380 134 C250 144 140 128 30 136 C44 118 8 104 26 88 C6 76 30 60 18 38 Z"/>
+    <path fill="#7ed957" fill-opacity="0.35" d="M60 20 C200 6 420 12 720 4 L720 24 C430 30 220 22 70 34 Z"/>
+  </svg>
+  <div>
+    <div class="brand">{{logo}}<div><div class="brand-name">GCatcode</div><div class="tagline">Soluciones tecnológicas a tu medida.</div></div></div>
+    <div class="contact">Zapopan, Jalisco, México · gcatcode.com<br>+52 (33) 2173 9884 | contacto@gcatcode.com</div>
+  </div>
+  <div class="doc">
+    <div class="doc-title">COTIZACIÓN</div>
+    <div class="doc-number">N.º {{numero}}</div>
+    <div class="doc-dates">Fecha: {{fecha}}<br>Válida hasta: {{vigencia}}</div>
+  </div>
+</header>
+
+<main>
+  <section class="parties">
+    <div>
+      <div class="label">{{cliente_etiqueta}}</div>
+      {{cliente}}
+    </div>
+    <div>
+      <div class="label">{{proyecto_titulo}}</div>
+      <p>{{proyecto_descripcion}}</p>
+      {{proyecto_incluye}}
+    </div>
+  </section>
+
+  <table>
+    <thead><tr><th>Descripción</th><th class="num">{{columna_cantidad}}</th><th class="num">Precio</th><th class="num">Importe</th></tr></thead>
+    <tbody>{{filas}}</tbody>
+  </table>
+
+  <section class="summary">
+    <div class="pay">
+      <div class="label">Forma de pago</div>
+      {{pago}}
+    </div>
+    <div class="totals">{{totales}}</div>
+  </section>
+
+  <section class="terms">
+    <div class="label">Términos y condiciones</div>
+    <ul>{{condiciones}}</ul>
+  </section>
+
+</main>
+
+<footer>Si tienes alguna pregunta sobre esta cotización, escríbenos a <em>contacto@gcatcode.com</em> o por WhatsApp al <em>+52 (33) 2173 9884</em>.</footer>
+<script>
+  // generar.py reads the title to size the screenshot to the full page.
+  document.fonts.ready.then(() => { document.title = String(document.documentElement.scrollHeight); });
+</script>
+</body>
+</html>
