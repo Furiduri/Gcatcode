@@ -4,6 +4,7 @@
 // order; `/projects/#<id>` opens that project.
 import Layout from "../../../layouts/Layout.astro";
 import Header from "../../../components/Header.astro";
+import SiteAnnouncement from "../../../components/SiteAnnouncement.astro";
 import Footer from "../../../components/Footer.astro";
 import ProjectMosaic, { type MosaicItem } from "../../../components/projects/ProjectMosaic.astro";
 import PageHeader from "../../../components/ui/PageHeader.astro";
@@ -77,6 +78,7 @@ const jsonLd = {
   <Header variant="landing" />
 
   <main class="min-h-[70vh] pt-[88px]">
+    <SiteAnnouncement />
     <Section labelledby="projects-title">
       <PageHeader id="projects-title" title={page.heading} intro={page.intro} />
       <ProjectMosaic id="projects-mosaic" items={items} layout="page" expandable backLabel={page.backToAll} />

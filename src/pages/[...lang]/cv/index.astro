@@ -3,6 +3,7 @@
 // dictionary, formats the copy and composes the cv/ sections.
 import Layout from "../../../layouts/Layout.astro";
 import Header from "../../../components/Header.astro";
+import SiteAnnouncement from "../../../components/SiteAnnouncement.astro";
 import Footer from "../../../components/Footer.astro";
 import CvHero from "../../../components/cv/CvHero.astro";
 import EducationSection from "../../../components/cv/EducationSection.astro";
@@ -61,6 +62,7 @@ const skillGroups = skillCategories.map((category) => ({
   <Header />
 
   <main class="pt-20">
+    <SiteAnnouncement class="max-md:mt-10" />
     <CvHero
       copy={formatDeep(t.hero, values)}
       name={profileName}

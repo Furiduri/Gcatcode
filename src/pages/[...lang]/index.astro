@@ -3,6 +3,7 @@
 // the copy, builds the links and composes the sections.
 import Layout from "../../layouts/Layout.astro";
 import Header from "../../components/Header.astro";
+import SiteAnnouncement from "../../components/SiteAnnouncement.astro";
 import Footer from "../../components/Footer.astro";
 import FaqSection from "../../components/landing/FaqSection.astro";
 import FinalCtaSection from "../../components/landing/FinalCtaSection.astro";
@@ -62,6 +63,7 @@ const photoAuthors = Object.values(landingPhotos).map((photo) => ({ name: photo.
   <Header variant="landing" />
 
   <main class="pt-20">
+    <SiteAnnouncement />
     <LandingHero
       copy={l.hero}
       photo={landingPhotos.hero}

@@ -1,3 +1,4 @@
+import type { AnnouncementId } from "../data/announcements";
 import type { EducationId } from "../data/education";
 import type { ExperienceId } from "../data/experience";
 import type { ProjectId } from "../data/projects";
@@ -27,6 +28,11 @@ interface FaqItem {
 }
 
 // Copy of a case study section, shared by every page that shows it.
+export interface AnnouncementCopy {
+  message: string;
+  linkLabel: string;
+}
+
 export interface CaseStudyCopy {
   eyebrow: string;
   title: string;
@@ -184,7 +190,9 @@ export interface Dictionary {
     creepyBoardDay: CaseStudyCopy;
     crotona: CaseStudyCopy;
     eclipse: CaseStudyCopy;
+    giftTree: CaseStudyCopy;
   };
+  announcements: Record<AnnouncementId, AnnouncementCopy>;
   legal: {
     updatedLabel: string;
     updatedDate: string;
