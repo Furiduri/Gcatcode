@@ -7,6 +7,7 @@ export const projects = [
   { id: "creepyBoardDay", title: "Creepy BoardDay", link: "https://creepyboardday.web.app/" },
   { id: "crotona", title: "Crotona Pizza & Café", link: "https://crotona.mx/" },
   { id: "eclipse", title: "Eclipse", link: "https://eclipse-psch.com/" },
+  { id: "giftTree", title: "GiftTree", link: "https://gift-tree.gcatcode.com/" },
   { id: "gcatcode", title: "GCatCode", link: "https://gcatcode.com/" },
 ] as const;
 

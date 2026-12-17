@@ -10,6 +10,8 @@ import crotonaDesktop from "../assets/case-study/crotona-desktop.jpg";
 import crotonaMobile from "../assets/case-study/crotona-mobile.jpg";
 import eclipseDesktop from "../assets/case-study/eclipse-desktop.jpg";
 import eclipseMobile from "../assets/case-study/eclipse-mobile.jpg";
+import giftTreeDesktop from "../assets/case-study/gifttree-desktop.jpg";
+import giftTreeMobile from "../assets/case-study/gifttree-mobile.jpg";
 
 export interface CaseStudyData {
   name: string;
@@ -19,6 +21,12 @@ export interface CaseStudyData {
 }
 
 export const caseStudies = {
+  giftTree: {
+    name: "GiftTree",
+    url: "https://gift-tree.gcatcode.com/",
+    stack: ["Astro", "Vue", "Three.js", "Firebase"],
+    screenshots: { desktop: giftTreeDesktop, mobile: giftTreeMobile },
+  },
   eclipse: {
     name: "Eclipse Psicología y Chamanismo",
     url: "https://eclipse-psch.com/",

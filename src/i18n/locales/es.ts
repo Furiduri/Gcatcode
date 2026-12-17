@@ -119,6 +119,10 @@ export default {
       description: "Página web para servicios de bienestar. Sitio de psicología y chamanismo en Ciudad Granja, Zapopan: servicios presenciales y en línea, videos en una ventana con marco dorado y citas por WhatsApp, con SEO por página, dominio propio e identidad de marca.",
       tags: ["Astro", "SEO", "Identidad de marca"],
     },
+    giftTree: {
+      description: "Aplicación web interactiva. Árbol de Navidad en 3D que cada persona personaliza y comparte con un enlace: sus amigos le dejan regalos con mensajes y emojis que se abren el 25 de diciembre. Bilingüe, con varios escenarios y temas.",
+      tags: ["Three.js", "Vue", "3D"],
+    },
     gcatcode: {
       description: "Plataformas Web y Portafolio. Construcción de plataformas web responsivas utilizando Astro, Tailwind CSS y TypeScript, alcanzando métricas de alto rendimiento en Lighthouse.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
@@ -484,6 +488,30 @@ export default {
       images: {
         desktop: "Página de inicio de eclipse-psch.com en una computadora",
         mobile: "Página de inicio de eclipse-psch.com en un celular",
+      },
+    },
+    giftTree: {
+      eyebrow: "Proyecto propio",
+      title: "GiftTree: un arbolito de Navidad en 3D lleno de buenos deseos",
+      intro: "Creamos GiftTree, una aplicación web para armar tu propio árbol de Navidad en 3D, compartirlo y recibir regalos de tus amigos que se abren hasta Navidad.",
+      challengeLabel: "El reto",
+      challenge: "Queríamos una forma distinta de mandar buenos deseos en diciembre: algo visual y divertido, que funcionara desde cualquier celular sin descargar nada ni crear una cuenta, y que guardara la sorpresa hasta el 25 de diciembre.",
+      solutionLabel: "Lo que construimos",
+      solution: "Una aplicación web con una escena 3D en el navegador y datos protegidos en el servidor:",
+      features: [
+        "Árbol en 3D personalizable: temas, escenarios, adornos y figuras para la punta, con iluminación realista.",
+        "Un enlace para compartir el árbol; tus amigos dejan regalos en 3D con un mensaje y un emoji.",
+        "Los regalos se abren el 25 de diciembre según la hora de cada visitante.",
+        "Acceso del dueño con un código privado, sin cuentas ni contraseñas.",
+        "Español e inglés, e imagen para compartir generada para cada árbol.",
+      ],
+      resultLabel: "El resultado",
+      result: "GiftTree está en línea desde diciembre de 2026 en gift-tree.gcatcode.com. Es gratis: crea tu arbolito y compártelo antes de Navidad.",
+      stackLabel: "Tecnologías",
+      linkLabel: "Visitar gift-tree.gcatcode.com",
+      images: {
+        desktop: "Página de inicio de GiftTree en una computadora, con un árbol de Navidad en 3D",
+        mobile: "Página de inicio de GiftTree en un celular, con un árbol de Navidad en 3D",
       },
     },
   },

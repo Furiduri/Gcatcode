@@ -184,6 +184,7 @@ export interface Dictionary {
     creepyBoardDay: CaseStudyCopy;
     crotona: CaseStudyCopy;
     eclipse: CaseStudyCopy;
+    giftTree: CaseStudyCopy;
   };
   legal: {
     updatedLabel: string;

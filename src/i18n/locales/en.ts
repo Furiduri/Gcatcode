@@ -119,6 +119,10 @@ export default {
       description: "Website for Wellness Services. Psychology and shamanism site in Ciudad Granja, Zapopan: in-person and online services, videos in a gold-framed window and WhatsApp booking, with per-page SEO, its own domain and a brand identity.",
       tags: ["Astro", "SEO", "Brand Identity"],
     },
+    giftTree: {
+      description: "Interactive Web App. A 3D Christmas tree that each person customizes and shares with a link: their friends leave gifts with messages and emojis that open on December 25. Bilingual, with several scenes and themes.",
+      tags: ["Three.js", "Vue", "3D"],
+    },
     gcatcode: {
       description: "Web Platforms & Portfolio. Built responsive web platforms using Astro, Tailwind CSS, and TypeScript, achieving high-performance Lighthouse metrics.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
@@ -484,6 +488,30 @@ export default {
       images: {
         desktop: "The eclipse-psch.com home page on a computer",
         mobile: "The eclipse-psch.com home page on a phone",
+      },
+    },
+    giftTree: {
+      eyebrow: "Own product",
+      title: "GiftTree: a 3D Christmas tree full of good wishes",
+      intro: "We built GiftTree, a web app to build your own 3D Christmas tree, share it and receive gifts from your friends that stay closed until Christmas.",
+      challengeLabel: "The challenge",
+      challenge: "We wanted a different way to send good wishes in December: something visual and fun, that works from any phone without downloading anything or creating an account, and that keeps the surprise until December 25.",
+      solutionLabel: "What we built",
+      solution: "A web app with a 3D scene in the browser and data protected on the server:",
+      features: [
+        "A customizable 3D tree: themes, scenes, ornaments and tree toppers, with realistic lighting.",
+        "A link to share the tree; friends leave 3D gifts with a message and an emoji.",
+        "Gifts open on December 25 according to each visitor's local time.",
+        "Owner access with a private code, with no accounts or passwords.",
+        "Spanish and English, and a sharing image generated for each tree.",
+      ],
+      resultLabel: "The result",
+      result: "GiftTree has been online since December 2026 at gift-tree.gcatcode.com. It is free: create your tree and share it before Christmas.",
+      stackLabel: "Technologies",
+      linkLabel: "Visit gift-tree.gcatcode.com",
+      images: {
+        desktop: "The GiftTree home page on a computer, with a 3D Christmas tree",
+        mobile: "The GiftTree home page on a phone, with a 3D Christmas tree",
       },
     },
   },
