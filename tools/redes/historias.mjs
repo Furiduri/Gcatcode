@@ -147,12 +147,14 @@ const CB = "--pc:#f59331;--glow:rgba(245,147,49,.3);--glow2:rgba(245,147,49,.12)
 const CR = "--pc:#f0c866;--glow:rgba(240,200,102,.26);--glow2:rgba(240,200,102,.1)";
 // Eclipse: the gold of its own brand palette.
 const EC = "--pc:#c68e38;--glow:rgba(198,142,56,.3);--glow2:rgba(198,142,56,.12)";
+// GiftTree: the red of its Christmas ornaments.
+const GT = "--pc:#e5383b;--glow:rgba(229,56,59,.3);--glow2:rgba(229,56,59,.12)";
 const GC = "--pc:#00bf63;--glow:rgba(0,191,99,.3);--glow2:rgba(126,217,87,.12)";
 // Public sites: the hero leaves room bottom-right for Instagram's link sticker,
 // pointed at by a "Visítala aquí" hint.
 const visit = `<div style="position:absolute;left:96px;top:1430px;display:flex;align-items:center;gap:22px;font-family:Outfit;font-weight:800;font-size:46px">
   Visítala aquí<span style="width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--pc);color:#09090b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="width:46px;height:46px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span></div>`;
-const projectHero = (vars, kicker, name, img, text, tags, url) => page("dark", `
+const projectHero = (vars, kicker, name, img, text, tags, url, pill = "Caso real") => page("dark", `
   <div style="position:absolute;top:30px;left:0;right:0">
   <div style="display:flex;gap:56px;align-items:center">
     <div class="phone" style="width:370px;height:801px;flex:none;transform:rotate(-5deg);box-shadow:0 40px 100px var(--glow)"><img src="${img}" alt=""></div>
@@ -164,7 +166,7 @@ const projectHero = (vars, kicker, name, img, text, tags, url) => page("dark", `
   </div>
   <div class="tags" style="margin-top:56px">${tags.map((t) => `<span>${t}</span>`).join("")}<span style="background:transparent;color:var(--pc);border:2px solid var(--pc)">${url}</span></div>
   </div>`,
-  { vars, right: `<div class="pill" style="color:var(--pc)">Caso real</div>`, extra: visit });
+  { vars, right: `<div class="pill" style="color:var(--pc)">${pill}</div>`, extra: visit });
 const result = (vars, name, title, before, after) => page("dark", `
   <div class="lbl" style="color:var(--pc);margin-top:0">${name} · Resultado</div>
   <h2 style="margin-top:20px">${title}</h2>
@@ -186,34 +188,40 @@ const projSet = {
     <div class="phone" style="right:150px;top:0;transform:rotate(7deg);box-shadow:0 40px 90px rgba(0,0,0,.35)"><img src="gcatcode-mobile.png" alt=""></div></div>
     </body></html>`,
   // Newest case first, right after the cover.
-  "02": projectHero(EC, "Bienestar", "Eclipse", "eclipse-mobile.jpg",
+  "02": projectHero(GT, "App web", "GiftTree", "gifttree-mobile.jpg",
+    "Arma tu árbol de Navidad en 3D, compártelo con un enlace y recibe regalos que se abren el 25 de diciembre.",
+    ["Three.js", "Vue", "Firebase"], "gift-tree.gcatcode.com", "Proyecto propio"),
+  "03": result(GT, "GiftTree", "Buenos deseos que se abren en Navidad",
+    "Los buenos deseos de diciembre se pierden entre los mensajes del chat.",
+    ["Tu árbol en 3D, desde el celular y sin crear cuenta.", "Tus amigos dejan regalos con un mensaje y un emoji.", "Se abren el 25 de diciembre: la sorpresa se guarda."]),
+  "04": projectHero(EC, "Bienestar", "Eclipse", "eclipse-mobile.jpg",
     "Psicología y chamanismo en Ciudad Granja, Zapopan. Servicios, videos y citas por WhatsApp en un solo sitio.",
     ["Astro", "SEO", "Firebase"], "eclipse-psch.com"),
-  "03": result(EC, "Eclipse", "De la búsqueda en Google al WhatsApp",
+  "05": result(EC, "Eclipse", "De la búsqueda en Google al WhatsApp",
     "Muchos servicios distintos, difíciles de explicar en un solo mensaje.",
     ["Su propio dominio, con SEO para que lo encuentren en Google.", "Servicios y videos en una sola página.", "Citas por WhatsApp, en persona o en línea."]),
-  "04": projectHero(CR, "Negocio local", "Crotona Pizza & Café", "crotona-mobile.jpg",
+  "06": projectHero(CR, "Negocio local", "Crotona Pizza & Café", "crotona-mobile.jpg",
     "Pizzería con terraza en Chapalita. Volvió a tener página web, pensada para que le escribas por WhatsApp.",
     ["Astro", "SEO local", "Firebase"], "crotona.mx"),
-  "05": result(CR, "Crotona", "De vuelta en internet",
+  "07": result(CR, "Crotona", "De vuelta en internet",
     "Llevaba tiempo sin página: su horario y su carta eran difíciles de encontrar.",
     ["Botones de WhatsApp con el mensaje ya escrito.", "Horario con aviso de «abierto ahora».", "SEO local en su propio dominio: crotona.mx."]),
-  "06": projectHero(JG, "Plataforma web", "Juegalajara", "juegalajara-mobile.jpg",
+  "08": projectHero(JG, "Plataforma web", "Juegalajara", "juegalajara-mobile.jpg",
     "La comunidad de juegos de mesa de Guadalajara en un solo lugar: eventos, sedes aliadas y grupos.",
     ["Astro", "Firebase", "Bilingüe"], "juegalajara.mx"),
-  "07": result(JG, "Juegalajara", "De chats dispersos a un solo panel",
+  "09": result(JG, "Juegalajara", "De chats dispersos a un solo panel",
     "Eventos, sedes y grupos regados entre chats y redes.",
     ["Panel de administración con inicio de sesión.", "Eventos recurrentes sin volver a capturarlos.", "Agenda del día para compartir como imagen."]),
-  "08": projectHero(CB, "Sitio de evento", "Creepy BoardDay", "creepy-boardday-mobile.jpg",
+  "10": projectHero(CB, "Sitio de evento", "Creepy BoardDay", "creepy-boardday-mobile.jpg",
     "El evento de Halloween de Juegalajara y el manual del juego de roles ocultos creado para esa noche.",
     ["Astro", "TypeScript", "Firebase"], "creepyboardday.web.app"),
-  "09": result(CB, "Creepy BoardDay", "De la invitación al manual, en un enlace",
+  "11": result(CB, "Creepy BoardDay", "De la invitación al manual, en un enlace",
     "Fecha, sede, precio, reglas y roles sin un lugar único.",
     ["Reserva por WhatsApp e Instagram con cuenta regresiva.", "Itinerario que marca en vivo lo que está pasando.", "Manual con buscador de roles desde un código QR."]),
-  "10": projectHero(GC, "Sitio de negocio", "GCatcode", "gcatcode-mobile.png",
+  "12": projectHero(GC, "Sitio de negocio", "GCatcode", "gcatcode-mobile.png",
     "Nuestro propio sitio: servicios, precios claros y un CV interactivo, en español e inglés.",
     ["Astro", "Tailwind CSS", "TypeScript"], "gcatcode.com"),
-  "11": page("dark", `
+  "13": page("dark", `
     <div class="lbl" style="color:var(--pc);margin-top:0">GCatcode · Por dentro</div>
     <h2 style="margin-top:20px">Claro para ti, cuidadoso con tus datos</h2>
     <div class="cards">${[
@@ -223,7 +231,7 @@ const projSet = {
       "Cada cambio se revisa en una vista previa antes de publicarse.",
     ].map((t) => `<div class="card"><div class="i">${I.check}</div>${t}</div>`).join("")}</div>`,
     { vars: GC }),
-  "12": page("green", `<div style="margin-top:-380px"><h1>¿El siguiente<br>es el tuyo?</h1>
+  "14": page("green", `<div style="margin-top:-380px"><h1>¿El siguiente<br>es el tuyo?</h1>
     <p class="sub" style="color:rgba(9,9,11,.75)">Cuéntanos qué le quita tiempo a tu negocio. La primera cita es gratis, de hasta [[minutes]] minutos.</p></div>`,
     { right: `<div class="pill">Proyectos</div>`, extra: `<div class="sticker"><span class="c">${I.arrow}</span><span>Escríbenos por WhatsApp</span></div>` }),
 };
