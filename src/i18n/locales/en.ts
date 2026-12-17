@@ -515,6 +515,12 @@ export default {
       },
     },
   },
+  announcements: {
+    giftTree: {
+      message: "New: create your 3D Christmas tree and collect good wishes that open on December 25.",
+      linkLabel: "Create my tree",
+    },
+  },
   legal: {
     updatedLabel: "Last updated:",
     updatedDate: "October 28, 2026",

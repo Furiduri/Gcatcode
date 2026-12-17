@@ -515,6 +515,12 @@ export default {
       },
     },
   },
+  announcements: {
+    giftTree: {
+      message: "Nuevo: crea tu arbolito de Navidad en 3D y recibe buenos deseos que se abren el 25 de diciembre.",
+      linkLabel: "Crear mi arbolito",
+    },
+  },
   legal: {
     updatedLabel: "Última actualización:",
     updatedDate: "28 de octubre de 2026",

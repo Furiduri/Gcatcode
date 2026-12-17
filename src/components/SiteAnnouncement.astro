@@ -1,0 +1,31 @@
+---
+import AnnouncementBanner from "./ui/AnnouncementBanner.astro";
+import { announcements, findActiveAnnouncement } from "../data/announcements";
+import { resolveLocale, useTranslations } from "../i18n/utils";
+
+// `class` lets a page offset the strip when its header is taller than the
+// page's top padding (the CV header wraps to two rows on small screens).
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+
+// Site shell piece, like Header: it reads the locale itself and renders the
+// first announcement still active at build time, if any. Pages place it as the
+// first child of <main>, right under the fixed header.
+const t = useTranslations(resolveLocale(Astro.currentLocale));
+const id = findActiveAnnouncement(new Date());
+const announcement = id ? { ...announcements[id], ...t.announcements[id] } : undefined;
+---
+
+{announcement && (
+  <AnnouncementBanner
+    message={announcement.message}
+    linkLabel={announcement.linkLabel}
+    href={announcement.href}
+    endsAt={announcement.endsAt}
+    newTabLabel={t.landing.newTabNote}
+    class={className}
+  />
+)}
