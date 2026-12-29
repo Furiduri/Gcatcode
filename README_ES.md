@@ -70,7 +70,7 @@ Si deseas correr este proyecto de manera local, necesitas Node.js `>= 22.12.0`. 
 
 El sitio estará disponible por defecto en `http://localhost:4321/`, con las rutas de la tabla de secciones del sitio.
 
-4. Antes de abrir un pull request, corre los mismos checks que CI (lint, formato, chequeo de tipos, tests y build; `npm run format` corrige el formato):
+4. Antes de abrir un pull request, corre los mismos checks que CI (lint, formato, chequeo de tipos, tests, build y una revisión de las páginas construidas; `npm run format` corrige el formato):
    ```bash
    npm run verify
    ```
