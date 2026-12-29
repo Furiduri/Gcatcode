@@ -595,7 +595,7 @@ export default {
   },
   legal: {
     updatedLabel: "Última actualización:",
-    updatedDate: "28 de octubre de 2026",
+    updatedDate: { terms: "28 de octubre de 2026", privacy: "29 de diciembre de 2026" },
     prevailNote:
       "Este documento también está disponible en inglés. En caso de discrepancia entre versiones, prevalece la versión en español.",
     backHome: "Volver al inicio",
@@ -920,8 +920,19 @@ export default {
           ],
         },
         {
-          title: "Uso de cookies y tecnologías de rastreo",
-          blocks: ["Este sitio no utiliza cookies, herramientas de analítica ni otras tecnologías de rastreo."],
+          title: "Uso de cookies y herramientas de analítica",
+          blocks: [
+            "Este sitio no utiliza cookies.",
+            "Usamos Cloudflare Web Analytics, un servicio de Cloudflare, para saber cuántas visitas recibe el sitio y qué tan rápido carga. Cuando abres una página, tu navegador envía a Cloudflare los siguientes datos:",
+            [
+              "La página que visitas y el sitio desde el que llegaste.",
+              "El país desde el que te conectas.",
+              "El tipo de dispositivo, el navegador y el sistema operativo.",
+              "Los tiempos de carga de la página.",
+            ],
+            "Consultamos esta información como estadísticas y no la usamos para identificarte. Según Cloudflare, el servicio no usa cookies ni crea una huella digital de los visitantes a partir de su dirección IP o de su navegador.",
+            "Si no quieres que se envíen estos datos, puedes bloquear JavaScript o usar un bloqueador de contenido en tu navegador: el sitio se puede leer igual.",
+          ],
         },
         {
           title: "Cambios al aviso de privacidad",

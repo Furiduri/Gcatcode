@@ -2,7 +2,7 @@
 import Button from "./Button.astro";
 
 // Seasonal announcement strip shown under the fixed header. The build already
-// skips expired announcements; the inline script hides this one on the client
+// skips expired announcements; the script hides this one on the client
 // once `endsAt` has passed, because a static build can outlive the date.
 interface Props {
   message: string;
@@ -26,11 +26,9 @@ const { message, linkLabel, href, endsAt, newTabLabel } = Astro.props;
     </Button>
   </div>
 </aside>
-<script is:inline>
-  (function () {
-    const banner = document.currentScript && document.currentScript.previousElementSibling;
-    if (!banner) return;
-    const endsAt = Date.parse(banner.getAttribute("data-announcement-ends") || "");
+<script>
+  document.querySelectorAll<HTMLElement>("[data-announcement-ends]").forEach((banner) => {
+    const endsAt = Date.parse(banner.dataset.announcementEnds ?? "");
     if (!Number.isNaN(endsAt) && Date.now() >= endsAt) banner.remove();
-  })();
+  });
 </script>

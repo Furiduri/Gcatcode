@@ -26,6 +26,9 @@ export default defineConfig({
   ],
 
   vite: {
+    // Small scripts and styles stay in their own files: the Content-Security-Policy
+    // in firebase.json blocks anything inline.
+    build: { assetsInlineLimit: 0 },
     plugins: [tailwindcss()],
   },
 });

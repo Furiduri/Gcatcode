@@ -7,13 +7,14 @@ import type { Dictionary, LegalDocument } from "../../i18n/types";
 // passes the formatted document, the shared labels and the links.
 interface Props {
   document: LegalDocument;
-  labels: Pick<Dictionary["legal"], "updatedLabel" | "updatedDate" | "prevailNote" | "backHome">;
+  labels: Pick<Dictionary["legal"], "updatedLabel" | "prevailNote" | "backHome">;
   // ISO date of the last revision, for the <time> element.
   updatedIso: string;
+  updatedDate: string;
   homeHref: string;
 }
 
-const { document, labels, updatedIso, homeHref } = Astro.props;
+const { document, labels, updatedIso, updatedDate, homeHref } = Astro.props;
 ---
 
 <article class="max-w-3xl mx-auto">
@@ -22,7 +23,7 @@ const { document, labels, updatedIso, homeHref } = Astro.props;
       <GradientText>{document.heading}</GradientText>
     </h1>
     <p class="text-sm text-zinc-300 m-0">
-      {labels.updatedLabel} <time datetime={updatedIso}>{labels.updatedDate}</time>
+      {labels.updatedLabel} <time datetime={updatedIso}>{updatedDate}</time>
     </p>
     <p class="text-sm text-zinc-300 mt-2">{labels.prevailNote}</p>
     <p class="text-lg text-zinc-300 mt-6">{document.intro}</p>

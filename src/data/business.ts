@@ -37,9 +37,9 @@ export const business = {
   clientRetentionYears: 5,
 } as const;
 
-// ISO date of the last revision of the terms and the privacy notice; the
-// human-readable date lives in each dictionary (`legal.updatedDate`).
-export const legalLastUpdated = "2026-10-28";
+// ISO dates of the last revision of each legal page; the human-readable dates
+// live in each dictionary (`legal.updatedDate`).
+export const legalLastUpdated = { terms: "2026-10-28", privacy: "2026-12-29" } as const;
 
 // WhatsApp click-to-chat link with a prefilled message.
 export function whatsappUrl(message: string): string {

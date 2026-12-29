@@ -19,8 +19,7 @@ export interface NotFoundVariant {
 }
 
 // One 404 page for every locale: Firebase Hosting serves the same 404.html for
-// any missing path. The first variant is visible by default; an inline script
-// shows the variant whose path prefix matches the requested URL.
+// any missing path. The first variant is visible by default; a script shows the variant whose path prefix matches the requested URL.
 interface Props {
   variants: NotFoundVariant[];
 }
@@ -60,15 +59,14 @@ const { variants } = Astro.props;
   </main>
 ))}
 
-<script is:inline>
-  (() => {
-    const variants = [...document.querySelectorAll("[data-not-found]")];
-    const match = variants.find(
-      (variant) => variant.dataset.pathPrefix && location.pathname.startsWith(variant.dataset.pathPrefix),
-    );
-    if (!match) return;
+<script>
+  const variants = [...document.querySelectorAll<HTMLElement>("[data-not-found]")];
+  const match = variants.find(
+    ({ dataset }) => dataset.pathPrefix && window.location.pathname.startsWith(dataset.pathPrefix),
+  );
+  if (match) {
     for (const variant of variants) variant.hidden = variant !== match;
     document.documentElement.lang = match.lang;
-    document.title = match.dataset.title;
-  })();
+    document.title = match.dataset.title ?? document.title;
+  }
 </script>
