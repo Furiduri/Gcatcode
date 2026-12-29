@@ -1,5 +1,5 @@
 import { getRelativeLocaleUrl } from "astro:i18n";
-import { defaultLocale, locales, type Locale } from "./config";
+import { defaultLocale, intlLocaleByLocale, locales, type Locale } from "./config";
 import type { Dictionary } from "./types";
 
 // Every file in ./locales is a dictionary named after its locale code.
@@ -79,6 +79,32 @@ export function formatDeep<T>(value: T, values: Record<string, string | number>)
     return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, formatDeep(item, values)])) as T;
   }
   return value;
+}
+
+// Long date in the locale's language, from an ISO date ("2026-10-28").
+export function formatDate(isoDate: string, locale: Locale): string {
+  // A date without time is midnight UTC: another zone could show the day before.
+  return new Intl.DateTimeFormat(intlLocaleByLocale[locale], { dateStyle: "long", timeZone: "UTC" }).format(
+    new Date(isoDate),
+  );
+}
+
+export interface Duration {
+  value: number;
+  unit: "minute" | "hour" | "week" | "month";
+}
+
+// Durations with their unit in the locale's language, ready to use as placeholders.
+export function formatDurations<Key extends string>(
+  durations: Record<Key, Duration>,
+  locale: Locale,
+): Record<Key, string> {
+  return Object.fromEntries(
+    Object.entries<Duration>(durations).map(([key, { value, unit }]) => [
+      key,
+      new Intl.NumberFormat(intlLocaleByLocale[locale], { style: "unit", unit, unitDisplay: "long" }).format(value),
+    ]),
+  ) as Record<Key, string>;
 }
 
 // Path of the current page without its locale prefix, e.g. "/en/cv/projects/" -> "cv/projects".

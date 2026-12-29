@@ -3,9 +3,17 @@ import Layout from "../../../layouts/Layout.astro";
 import Header from "../../../components/Header.astro";
 import Footer from "../../../components/Footer.astro";
 import LegalDocument from "../../../components/legal/LegalDocument.astro";
-import { businessPlaceholders, legalLastUpdated } from "../../../data/business";
+import { businessPlaceholders, legalLastUpdated, termsDurations } from "../../../data/business";
 import type { Locale } from "../../../i18n/config";
-import { format, formatDeep, getLocaleStaticPaths, getLocalizedUrl, useTranslations } from "../../../i18n/utils";
+import {
+  format,
+  formatDate,
+  formatDeep,
+  formatDurations,
+  getLocaleStaticPaths,
+  getLocalizedUrl,
+  useTranslations,
+} from "../../../i18n/utils";
 
 export function getStaticPaths() {
   return getLocaleStaticPaths();
@@ -17,6 +25,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+const values = { ...businessPlaceholders, ...formatDurations(termsDurations, lang) };
 ---
 
 <Layout title={t.meta.terms.title} description={format(t.meta.terms.description, businessPlaceholders)}>
@@ -24,10 +33,10 @@ const t = useTranslations(lang);
 
   <main class="pt-32 pb-8 container">
     <LegalDocument
-      document={formatDeep(t.legal.terms, businessPlaceholders)}
+      document={formatDeep(t.legal.terms, values)}
       labels={t.legal}
       updatedIso={legalLastUpdated.terms}
-      updatedDate={t.legal.updatedDate.terms}
+      updatedDate={formatDate(legalLastUpdated.terms, lang)}
       homeHref={getLocalizedUrl(lang)}
     />
   </main>

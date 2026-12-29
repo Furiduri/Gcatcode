@@ -210,7 +210,6 @@ export interface Dictionary {
   announcements: Record<AnnouncementId, AnnouncementCopy>;
   legal: {
     updatedLabel: string;
-    updatedDate: { terms: string; privacy: string };
     prevailNote: string;
     backHome: string;
     terms: LegalDocument;

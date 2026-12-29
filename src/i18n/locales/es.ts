@@ -595,7 +595,6 @@ export default {
   },
   legal: {
     updatedLabel: "Última actualización:",
-    updatedDate: { terms: "28 de octubre de 2026", privacy: "29 de diciembre de 2026" },
     prevailNote:
       "Este documento también está disponible en inglés. En caso de discrepancia entre versiones, prevalece la versión en español.",
     backHome: "Volver al inicio",
@@ -652,7 +651,7 @@ export default {
           title: "Pago, reprogramación y cancelación de sesiones",
           blocks: [
             "Para confirmar una sesión de asesoría, capacitación o soporte técnico se paga un anticipo del {deposit} % de su costo total. El resto se paga al terminar la sesión.",
-            "Cada sesión tiene una duración mínima de 1 hora y se cobra por horas completas. Del tiempo que exceda la última hora completa:",
+            "Cada sesión tiene una duración mínima de {sessionMinimum} y se cobra por horas completas. Del tiempo que exceda la última hora completa:",
             [
               "Hasta {graceMinutes} minutos no se cobran.",
               "Más de {graceMinutes} minutos se cobran como una hora adicional.",
@@ -665,7 +664,7 @@ export default {
               "Para reprogramar, el monto pagado debe alcanzar el {lateTopUp} % del costo total de la sesión. Si ya lo alcanza, no pagas nada adicional. Este pago se descuenta del total de la sesión.",
               "Se permite hasta {maxLateReschedules} veces por sesión. Una solicitud adicional se considera cancelación con menos de {noticeHours} horas de anticipación.",
             ],
-            "La nueva fecha no puede estar a más de un mes de la fecha original de la sesión. Si no aceptamos la nueva fecha, puedes elegir otra dentro de ese plazo o cancelar: sin penalización si ninguna reprogramación anterior se hizo con menos de {noticeHours} horas de anticipación; en caso contrario, se retiene el anticipo.",
+            "La nueva fecha no puede estar a más de {rescheduleWindow} de la fecha original de la sesión. Si no aceptamos la nueva fecha, puedes elegir otra dentro de ese plazo o cancelar: sin penalización si ninguna reprogramación anterior se hizo con menos de {noticeHours} horas de anticipación; en caso contrario, se retiene el anticipo.",
             "Cancelación:",
             [
               "Con {noticeHours} horas o más de anticipación: reembolsamos el total de lo pagado.",
@@ -723,7 +722,7 @@ export default {
             "Precios:",
             [
               "Se cotizan por actividad (análisis, diseño, desarrollo y pruebas) con la tarifa de ${rate} MXN por hora, IVA incluido. El desarrollo incluye SEO básico y la optimización de los recursos gráficos.",
-              "Cada página informativa adicional cuesta ${staticExtraPage} MXN, IVA incluido (una hora de análisis y una de desarrollo).",
+              "Cada página informativa adicional cuesta ${staticExtraPage} MXN, IVA incluido ({extraPageAnalysis} de análisis y {extraPageDevelopment} de desarrollo).",
               "Las promociones vigentes se rigen por la sección «Promociones».",
             ],
             "Pagos:",
@@ -734,9 +733,9 @@ export default {
             ],
             "Entrega:",
             [
-              "Debes entregarnos el material gráfico y la información del negocio que requiera el sitio en un plazo no mayor a un mes a partir del pago del anticipo. Si no lo entregas en ese plazo, el proyecto se considera abandonado y cancelado, y el anticipo no se reembolsa.",
-              "Las revisiones no tienen límite mientras sean cambios mínimos: corrección de textos, posición de elementos gráficos o cambio de archivos que proporciones, como fotografías o logos. Un cambio mínimo toma hasta 30 minutos y no requiere análisis; los cambios que requieren análisis o más tiempo se cobran como soporte, a ${rate} MXN por hora, IVA incluido.",
-              "El desarrollo dura como mínimo 1 semana. Puede extenderse con aviso previo y depende del tiempo que tardes en enviarnos el material solicitado.",
+              "Debes entregarnos el material gráfico y la información del negocio que requiera el sitio en un plazo no mayor a {materialDeadline} a partir del pago del anticipo. Si no lo entregas en ese plazo, el proyecto se considera abandonado y cancelado, y el anticipo no se reembolsa.",
+              "Las revisiones no tienen límite mientras sean cambios mínimos: corrección de textos, posición de elementos gráficos o cambio de archivos que proporciones, como fotografías o logos. Un cambio mínimo toma hasta {minorChange} y no requiere análisis; los cambios que requieren análisis o más tiempo se cobran como soporte, a ${rate} MXN por hora, IVA incluido.",
+              "El desarrollo dura como mínimo {staticMinimum}. Puede extenderse con aviso previo y depende del tiempo que tardes en enviarnos el material solicitado.",
               "Los avances se publican en servidores de {brand} para tu revisión.",
               "Una vez liquidado el proyecto, publicamos el sitio en el servidor que elijas y te entregamos el sitio compilado.",
             ],

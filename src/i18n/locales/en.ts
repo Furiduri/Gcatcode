@@ -591,7 +591,6 @@ export default {
   },
   legal: {
     updatedLabel: "Last updated:",
-    updatedDate: { terms: "October 28, 2026", privacy: "December 29, 2026" },
     prevailNote:
       "This is an English translation of the Spanish original. In case of any discrepancy between versions, the Spanish version prevails.",
     backHome: "Back to home",
@@ -648,7 +647,7 @@ export default {
           title: "Session payment, rescheduling and cancellation",
           blocks: [
             "To confirm an advisory, training or technical support session, you pay a deposit of {deposit}% of its total cost. The rest is paid when the session ends.",
-            "Each session lasts at least 1 hour and is charged in full hours. For time beyond the last full hour:",
+            "Each session lasts at least {sessionMinimum} and is charged in full hours. For time beyond the last full hour:",
             [
               "Up to {graceMinutes} minutes are not charged.",
               "More than {graceMinutes} minutes are charged as an additional hour.",
@@ -661,7 +660,7 @@ export default {
               "To reschedule, the amount paid must reach {lateTopUp}% of the session's total cost. If it already does, you pay nothing additional. This payment is deducted from the session total.",
               "Allowed up to {maxLateReschedules} times per session. An additional request is treated as a cancellation less than {noticeHours} hours in advance.",
             ],
-            "The new date cannot be more than one month after the session's original date. If we do not accept the new date, you may choose another one within that period or cancel: with no penalty if no previous rescheduling was made less than {noticeHours} hours in advance; otherwise, the deposit is retained.",
+            "The new date cannot be more than {rescheduleWindow} after the session's original date. If we do not accept the new date, you may choose another one within that period or cancel: with no penalty if no previous rescheduling was made less than {noticeHours} hours in advance; otherwise, the deposit is retained.",
             "Cancellation:",
             [
               "{noticeHours} hours or more in advance: we refund everything paid.",
@@ -719,7 +718,7 @@ export default {
             "Prices:",
             [
               "They are quoted per activity (analysis, design, development and testing) at the rate of ${rate} MXN per hour, VAT (IVA) included. Development includes basic SEO and the optimization of graphic assets.",
-              "Each additional informational page costs ${staticExtraPage} MXN, VAT (IVA) included (one hour of analysis and one of development).",
+              "Each additional informational page costs ${staticExtraPage} MXN, VAT (IVA) included ({extraPageAnalysis} of analysis and {extraPageDevelopment} of development).",
               "Current promotions are governed by the “Promotions” section.",
             ],
             "Payments:",
@@ -730,9 +729,9 @@ export default {
             ],
             "Delivery:",
             [
-              "You provide the graphic material and business information the site requires within one month of paying the deposit. If you do not provide it within that period, the project is considered abandoned and cancelled, and the deposit is not refunded.",
-              "Revisions are unlimited as long as they are minor changes: text corrections, the position of graphic elements or replacing files you provide, such as photos or logos. A minor change takes up to 30 minutes and requires no analysis; changes that require analysis or more time are charged as support, at ${rate} MXN per hour, VAT (IVA) included.",
-              "Development takes at least 1 week. It may be extended with prior notice and depends on how long you take to send us the requested material.",
+              "You provide the graphic material and business information the site requires within {materialDeadline} of paying the deposit. If you do not provide it within that period, the project is considered abandoned and cancelled, and the deposit is not refunded.",
+              "Revisions are unlimited as long as they are minor changes: text corrections, the position of graphic elements or replacing files you provide, such as photos or logos. A minor change takes up to {minorChange} and requires no analysis; changes that require analysis or more time are charged as support, at ${rate} MXN per hour, VAT (IVA) included.",
+              "Development takes at least {staticMinimum}. It may be extended with prior notice and depends on how long you take to send us the requested material.",
               "Progress is published on {brand} servers for your review.",
               "Once the project is paid in full, we publish the site on the server of your choice and deliver the compiled site.",
             ],
