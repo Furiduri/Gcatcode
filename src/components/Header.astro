@@ -1,79 +1,95 @@
 ---
 import BrandLink from "./ui/BrandLink.astro";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
+import MobileMenu, { type NavLink } from "./MobileMenu.astro";
 import Button from "./ui/Button.astro";
 import GradientText from "./ui/GradientText.astro";
 import { businessPlaceholders, whatsappUrl } from "../data/business";
-import { format, getLocalizedUrl, resolveLocale, useTranslations } from "../i18n/utils";
+import { format, getLocalizedUrl, getUnlocalizedPath, resolveLocale, useTranslations } from "../i18n/utils";
 
 interface Props {
-  // "cv": personal CV navigation. "landing": GCatcode business navigation
-  // (landing and legal pages).
+  // "cv": personal brand and site pages. "landing": GCatcode brand, landing
+  // sections, site pages and the free call button (every business page).
   variant?: "cv" | "landing";
 }
 
 const { variant = "cv" } = Astro.props;
+const isLanding = variant === "landing";
 const currentLocale = resolveLocale(Astro.currentLocale);
 const t = useTranslations(currentLocale);
 
-const cvUrl = getLocalizedUrl(currentLocale, "cv");
-const projectsUrl = getLocalizedUrl(currentLocale, "projects");
 const landingUrl = getLocalizedUrl(currentLocale);
-// Absolute anchors so the same links work from the legal pages.
-const landingLinks = [
-  { href: `${landingUrl}#services`, label: t.nav.services },
-  { href: `${landingUrl}#method`, label: t.nav.method },
-  { href: `${landingUrl}#case-study`, label: t.nav.caseStudy },
-  { href: `${landingUrl}#websites`, label: t.nav.websites },
-  { href: `${landingUrl}#faq`, label: t.nav.faq },
+const currentPath = getUnlocalizedPath(Astro.url.pathname);
+const pageLink = (path: string, label: string): NavLink => ({
+  href: getLocalizedUrl(currentLocale, path),
+  label,
+  current: path === currentPath,
+});
+
+const pageLinks = [
+  pageLink("projects", t.nav.projects),
+  pageLink("academy", t.nav.academy),
+  pageLink("cv", t.nav.about),
 ];
+// Absolute anchors so the same links work from every page.
+const leadLinks: NavLink[] = isLanding
+  ? [
+      { href: `${landingUrl}#services`, label: t.nav.services },
+      { href: `${landingUrl}#method`, label: t.nav.method },
+      { href: `${landingUrl}#websites`, label: t.nav.websites },
+      { href: `${landingUrl}#faq`, label: t.nav.faq },
+    ]
+  : [{ href: landingUrl, label: t.nav.home }];
 const freeCallUrl = whatsappUrl(format(t.landing.whatsappMessages.freeCall, businessPlaceholders));
-const linkClass = "text-zinc-100 font-semibold hover:text-brand-base transition-colors";
 ---
 
 <header
   class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-white/10 py-4 transition-all"
 >
-  {variant === "landing" ? (
-    <div class="container flex justify-between items-center gap-4">
+  <div class="container flex justify-between items-center gap-2 sm:gap-4">
+    {isLanding ? (
       <BrandLink href={landingUrl} label={t.nav.brandHome} logoAlt="" logoSize={44}>
         <span>G<GradientText>Catcode</GradientText></span>
       </BrandLink>
-      <nav aria-label={t.nav.mainNav} class="hidden lg:block">
-        <ul class="flex gap-6 list-none m-0 p-0">
-          {landingLinks.map(({ href, label }) => (
-            <li><a class={linkClass} href={href}>{label}</a></li>
-          ))}
-        </ul>
-      </nav>
-      <div class="flex items-center gap-3">
-        <LanguageSwitcher />
+    ) : (
+      <BrandLink href={getLocalizedUrl(currentLocale, "cv")} logoAlt="" logoSize={44}>
+        <span class="whitespace-nowrap">Jorge <GradientText>Perez</GradientText></span>
+      </BrandLink>
+    )}
+    <nav aria-label={t.nav.mainNav} class:list={["hidden", isLanding ? "lg:block" : "md:block"]}>
+      <ul class:list={["flex list-none m-0 p-0", isLanding ? "gap-4 text-sm xl:gap-6 xl:text-base" : "gap-6"]}>
+        {[...leadLinks, ...pageLinks].map(({ href, label, current }) => (
+          <li>
+            <a
+              href={href}
+              aria-current={current ? "page" : undefined}
+              class:list={[
+                "whitespace-nowrap font-semibold hover:text-brand-base transition-colors",
+                current ? "text-brand-neon" : "text-zinc-100",
+              ]}>{label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div class="flex items-center gap-2 sm:gap-3">
+      <!-- Below 375px there is no room for the switcher: it moves to the menu. -->
+      <div class="max-[374px]:hidden"><LanguageSwitcher /></div>
+      {isLanding && (
         <span class="hidden sm:inline-flex">
           <Button href={freeCallUrl} size="sm" newTabLabel={t.landing.newTabNote}>{t.nav.contactCta}</Button>
         </span>
-      </div>
-    </div>
-  ) : (
-    <Fragment>
-      <div class="container flex justify-center  md:justify-between items-center">
-        <BrandLink href={cvUrl} logoAlt="Logo" logoSize={50}>
-          Jorge <GradientText>Perez</GradientText>
-        </BrandLink>
-        <div class="hidden md:flex items-center gap-4 md:gap-8">
-          <ul class="hidden md:flex gap-8 list-none m-0 p-0">
-            <li><a class={linkClass} href={cvUrl}>{t.nav.home}</a></li>
-            <li><a class={linkClass} href={projectsUrl}>{t.nav.projects}</a></li>
-            <li><LanguageSwitcher /></li>
-          </ul>
+      )}
+      <MobileMenu
+        label={t.nav.menu}
+        navLabel={t.nav.mainNav}
+        groups={[pageLinks, leadLinks]}
+        class={isLanding ? "lg:hidden" : "md:hidden"}
+      >
+        <div class="mt-4 flex flex-col items-start gap-4 sm:hidden">
+          {isLanding && <Button href={freeCallUrl} newTabLabel={t.landing.newTabNote} class="w-full">{t.nav.contactCta}</Button>}
+          <div class="min-[375px]:hidden"><LanguageSwitcher /></div>
         </div>
-      </div>
-      <div id="mobile-menu" class="md:hidden w-full px-4 mt-2">
-        <ul class="list-none flex gap-8 items-center justify-center">
-          <li><a class={linkClass} href={cvUrl}>{t.nav.home}</a></li>
-          <li><a class={linkClass} href={projectsUrl}>{t.nav.projects}</a></li>
-          <li><LanguageSwitcher /></li>
-        </ul>
-      </div>
-    </Fragment>
-  )}
+      </MobileMenu>
+    </div>
+  </div>
 </header>

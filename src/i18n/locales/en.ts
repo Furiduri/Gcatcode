@@ -10,6 +10,10 @@ export default {
       title: "Projects and case studies | GCatcode",
       description: "Websites and platforms built by GCatcode in Guadalajara, such as Crotona Pizza & Café and Juegalajara: the challenge, what we built and the result of each project.",
     },
+    academy: {
+      title: "Academy: learn with us | GCatcode",
+      description: "Learn a topic step by step with free interactive sites by GCatcode: explanations, cases and exercises to practice, no sign-up.",
+    },
     landing: {
       title: "GCatcode | Websites in Guadalajara to grow your business",
       description: "We help your business grow with websites and apps in Guadalajara and Zapopan: from startups to established companies, on your budget, with a free first meeting.",
@@ -30,12 +34,14 @@ export default {
   nav: {
     home: "Home",
     projects: "Projects",
+    academy: "Academy",
+    about: "About me",
+    menu: "Menu",
     switchLanguage: "Change language",
     mainNav: "Main navigation",
     brandHome: "GCatcode, go to home page",
     services: "Services",
     method: "Method",
-    caseStudy: "Case studies",
     websites: "Websites",
     faq: "FAQ",
     contactCta: "Free meeting",
@@ -133,6 +139,22 @@ export default {
     intro: "Everything we have built so far: websites for local businesses, platforms for communities and our own apps. Pick one to see its details.",
     backToAll: "Back to all projects",
     visitLabel: "Visit the project",
+  },
+  academy: {
+    title: "Academy",
+    intro: "Topics we wanted to understand in depth, explained step by step so you can learn them too. Free, no sign-up.",
+    openLabel: "Start with {name}",
+    sites: {
+      fdeAcademy: {
+        title: "Learn how software is sold to a company",
+        description: "For engineers who work close to the customer, or want to. Follow one complete sale, with exercises and a simulator where you make the decisions. In Spanish.",
+        questions: {
+          role: "What does a Forward Deployed Engineer do that a consultant does not?",
+          meddpicc: "What do you know about your customer, and what are you assuming?",
+          pilot: "Why can a good pilot end without a contract?",
+        },
+      },
+    },
   },
   education: {
     graduatedLabel: "Graduated",

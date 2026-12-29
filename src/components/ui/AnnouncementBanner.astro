@@ -10,15 +10,14 @@ interface Props {
   href: string;
   endsAt: string;
   newTabLabel: string;
-  class?: string;
 }
 
-const { message, linkLabel, href, endsAt, newTabLabel, class: className } = Astro.props;
+const { message, linkLabel, href, endsAt, newTabLabel } = Astro.props;
 ---
 
 <aside
   data-announcement-ends={endsAt}
-  class:list={["border-b border-brand-base/30 bg-brand-base/10", className]}
+  class="border-b border-brand-base/30 bg-brand-base/10"
 >
   <div class="container flex flex-col items-center justify-center gap-3 py-3 text-center sm:flex-row sm:gap-5 sm:text-left">
     <p class="m-0 flex items-center gap-2 text-sm font-semibold text-zinc-100 sm:text-base">

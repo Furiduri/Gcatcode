@@ -10,6 +10,10 @@ export default {
       title: "Proyectos y casos reales | GCatcode",
       description: "Páginas web y plataformas hechas por GCatcode en Guadalajara, como Crotona Pizza & Café y Juegalajara: el reto, lo que construimos y el resultado de cada proyecto.",
     },
+    academy: {
+      title: "Academy: aprende con nosotros | GCatcode",
+      description: "Aprende un tema paso a paso con sitios interactivos y gratuitos de GCatcode: explicaciones, casos y ejercicios para practicar, sin registro.",
+    },
     landing: {
       title: "GCatcode | Páginas web en Guadalajara para crecer tu negocio",
       description: "Hacemos crecer tu negocio con páginas web y apps en Guadalajara y Zapopan: del emprendimiento a la empresa, a tu presupuesto y con la primera cita gratis.",
@@ -30,12 +34,14 @@ export default {
   nav: {
     home: "Inicio",
     projects: "Proyectos",
+    academy: "Academy",
+    about: "Sobre mí",
+    menu: "Menú",
     switchLanguage: "Cambiar idioma",
     mainNav: "Navegación principal",
     brandHome: "GCatcode, ir al inicio",
     services: "Servicios",
     method: "Método",
-    caseStudy: "Casos reales",
     websites: "Sitios web",
     faq: "Preguntas",
     contactCta: "Cita gratis",
@@ -133,6 +139,22 @@ export default {
     intro: "Todo lo que hemos construido hasta ahora: páginas web para negocios locales, plataformas para comunidades y apps propias. Elige uno para ver el detalle.",
     backToAll: "Volver a todos los proyectos",
     visitLabel: "Visitar el proyecto",
+  },
+  academy: {
+    title: "Academy",
+    intro: "Temas que quisimos entender a fondo, explicados paso a paso para que tú también los aprendas. Gratis y sin registro.",
+    openLabel: "Empezar con {name}",
+    sites: {
+      fdeAcademy: {
+        title: "Aprende cómo se le vende software a una empresa",
+        description: "Para ingenieros que trabajan cerca del cliente, o que quieren hacerlo. Sigue una venta completa, con ejercicios y un simulador donde decides tú.",
+        questions: {
+          role: "¿Qué hace un Forward Deployed Engineer que no hace un consultor?",
+          meddpicc: "¿Qué sabes de tu cliente y qué solo supones?",
+          pilot: "¿Por qué un buen piloto puede quedarse sin contrato?",
+        },
+      },
+    },
   },
   education: {
     graduatedLabel: "Graduado",

@@ -1,0 +1,70 @@
+---
+import Icon from "./Icon.astro";
+
+// Burger menu for the widths where the header has no room for its links.
+// Native <details>, so it opens without JavaScript and announces its state;
+// the script only adds the closing shortcuts. The panel is positioned against
+// the fixed header. The default slot holds extra actions under the links.
+export interface NavLink {
+  href: string;
+  label: string;
+  current?: boolean;
+}
+
+interface Props {
+  label: string;
+  navLabel: string;
+  // Each group is a list of links; a line separates the groups.
+  groups: NavLink[][];
+  class?: string;
+}
+
+const { label, navLabel, groups, class: className } = Astro.props;
+---
+
+<details data-mobile-menu class:list={["group", className]}>
+  <summary
+    class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg text-zinc-100 transition-colors hover:text-brand-neon [&::-webkit-details-marker]:hidden"
+  >
+    <Icon name="bars" class="h-7 w-7 group-open:hidden" />
+    <Icon name="close" class="hidden h-7 w-7 group-open:block" />
+    <span class="sr-only">{label}</span>
+  </summary>
+  <div class="absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto border-b border-white/10 bg-zinc-950 shadow-2xl shadow-black/60">
+    <nav aria-label={navLabel} class="container py-4">
+      {groups.map((links, index) => (
+        <ul class:list={["m-0 list-none p-0", index > 0 && "mt-2 border-t border-white/10 pt-2"]}>
+          {links.map(({ href, label: linkLabel, current }) => (
+            <li>
+              <a
+                href={href}
+                aria-current={current ? "page" : undefined}
+                class:list={[
+                  "block py-3 text-lg font-semibold hover:text-brand-neon",
+                  current ? "text-brand-neon" : "text-zinc-100",
+                ]}>{linkLabel}</a>
+            </li>
+          ))}
+        </ul>
+      ))}
+      <slot />
+    </nav>
+  </div>
+</details>
+
+<script>
+  document.querySelectorAll<HTMLDetailsElement>("[data-mobile-menu]").forEach((menu) => {
+    // A link to a section of the current page does not reload it.
+    menu.addEventListener("click", (event) => {
+      if ((event.target as Element).closest("a")) menu.open = false;
+    });
+    document.addEventListener("click", (event) => {
+      if (!menu.contains(event.target as Node)) menu.open = false;
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !menu.open) return;
+      menu.open = false;
+      menu.querySelector("summary")?.focus();
+    });
+  });
+</script>
