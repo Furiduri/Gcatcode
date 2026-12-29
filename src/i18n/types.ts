@@ -1,8 +1,17 @@
 import type { AnnouncementId } from "../data/announcements";
 import type { EducationId } from "../data/education";
 import type { ExperienceId } from "../data/experience";
+import type { AcademySiteId } from "../data/academy";
 import type { ProjectId } from "../data/projects";
 import type { SkillCategoryId, SkillTermId } from "../data/skills";
+
+// Copy of one Academy learning site.
+export interface AcademySiteCopy {
+  description: string;
+  features: string[];
+  linkLabel: string;
+  images: { desktop: string; mobile: string };
+}
 
 // A legal document section: each block is a paragraph (string) or a bullet
 // list (string[]). Strings may use the business `{placeholders}`.
@@ -57,6 +66,8 @@ export interface Dictionary {
     home: { title: string; description: string };
     // The projects page (/projects).
     projects: { title: string; description: string };
+    // The Academy page (/academy).
+    academy: { title: string; description: string };
     landing: { title: string; description: string };
     terms: { title: string; description: string };
     privacy: { title: string; description: string };
@@ -66,13 +77,17 @@ export interface Dictionary {
   nav: {
     home: string;
     projects: string;
+    academy: string;
+    // Link to the CV.
+    about: string;
+    // Burger button on small screens.
+    menu: string;
     switchLanguage: string;
     // Landing navigation (also used on the legal pages).
     mainNav: string;
     brandHome: string;
     services: string;
     method: string;
-    caseStudy: string;
     websites: string;
     faq: string;
     contactCta: string;
@@ -226,6 +241,12 @@ export interface Dictionary {
     backToAll: string;
     // Link to a project that has no case study.
     visitLabel: string;
+  };
+  // Academy page (/academy): the learning sites.
+  academy: {
+    title: string;
+    intro: string;
+    sites: Record<AcademySiteId, AcademySiteCopy>;
   };
   education: {
     graduatedLabel: string;

@@ -18,7 +18,7 @@ component.
 
 - **One template per route; copy lives in dictionaries.** Each route has a
   single template under `src/pages/[...lang]/` (`index.astro` for the GCatcode
-  landing, `projects/`, `terminos/`, `privacidad/`, `cv/`) whose
+  landing, `projects/`, `academy/`, `terminos/`, `privacidad/`, `cv/`) whose
   `getStaticPaths` emits one page per configured locale. Route slugs are not
   translated. The default locale is Spanish (`es`, unprefixed: `/`, `/cv/`);
   English lives under `/en/` (`/en/`, `/en/cv/`). Visible copy lives in

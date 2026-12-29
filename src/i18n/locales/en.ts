@@ -10,6 +10,10 @@ export default {
       title: "Projects and case studies | GCatcode",
       description: "Websites and platforms built by GCatcode in Guadalajara, such as Crotona Pizza & Café and Juegalajara: the challenge, what we built and the result of each project.",
     },
+    academy: {
+      title: "Academy: learning sites | GCatcode",
+      description: "Free interactive sites that GCatcode builds to learn a topic, such as FDE Academy: B2B sales for Forward Deployed Engineers. In Spanish.",
+    },
     landing: {
       title: "GCatcode | Websites in Guadalajara to grow your business",
       description: "We help your business grow with websites and apps in Guadalajara and Zapopan: from startups to established companies, on your budget, with a free first meeting.",
@@ -30,12 +34,14 @@ export default {
   nav: {
     home: "Home",
     projects: "Projects",
+    academy: "Academy",
+    about: "About me",
+    menu: "Menu",
     switchLanguage: "Change language",
     mainNav: "Main navigation",
     brandHome: "GCatcode, go to home page",
     services: "Services",
     method: "Method",
-    caseStudy: "Case studies",
     websites: "Websites",
     faq: "FAQ",
     contactCta: "Free meeting",
@@ -133,6 +139,25 @@ export default {
     intro: "Everything we have built so far: websites for local businesses, platforms for communities and our own apps. Pick one to see its details.",
     backToAll: "Back to all projects",
     visitLabel: "Visit the project",
+  },
+  academy: {
+    title: "Academy",
+    intro: "When we want to learn a topic, we build a site to study it and leave it open for anyone who wants to learn it too.",
+    sites: {
+      fdeAcademy: {
+        description: "B2B sales for Forward Deployed Engineers, the engineers who write code inside a sale. It follows one fictional case from the first email to production. The site is in Spanish.",
+        features: [
+          "Five modules, each with a lab and a quiz",
+          "A deal simulator where you make the decisions",
+          "Glossary, review and cited sources",
+        ],
+        linkLabel: "Open FDE Academy",
+        images: {
+          desktop: "FDE Academy home page on a computer, with the seven stages of a sale",
+          mobile: "FDE Academy home page on a phone",
+        },
+      },
+    },
   },
   education: {
     graduatedLabel: "Graduated",

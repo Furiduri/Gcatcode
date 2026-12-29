@@ -27,6 +27,7 @@ El sitio está diseñado para ser rápido, accesible y optimizado para motores d
 | Landing de GCatcode | `/` | `/en/` |
 | CV | `/cv/` | `/en/cv/` |
 | Proyectos | `/projects/` | `/en/projects/` |
+| Academy (sitios para aprender) | `/academy/` | `/en/academy/` |
 | Términos y condiciones | `/terminos/` | `/en/terminos/` |
 | Aviso de privacidad | `/privacidad/` | `/en/privacidad/` |
 
