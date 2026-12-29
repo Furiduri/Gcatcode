@@ -13,6 +13,11 @@ const Tag = `h${level}` as "h1" | "h2" | "h3";
 ---
 
 <Tag id={id} class:list={["text-zinc-50", className]}>
-  {accent && <span aria-hidden="true" class="mb-5 block h-1 w-12 rounded-full bg-gradient-to-r from-brand-base to-brand-neon"></span>}
+  {accent && (
+    <span
+      aria-hidden="true"
+      class="mb-5 block h-1 w-12 rounded-full bg-gradient-to-r from-brand-base to-brand-neon"
+    ></span>
+  )}
   <slot />
 </Tag>

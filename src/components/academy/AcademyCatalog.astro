@@ -20,11 +20,7 @@ const { sites } = Astro.props;
 
 <div class="grid gap-6 lg:grid-cols-2">
   {sites.map(({ id, site, copy, openLabel }) => (
-    <article
-      id={id}
-      aria-labelledby={`${id}-title`}
-      class="@container scroll-mt-24 lg:first:nth-last-[odd]:col-span-2"
-    >
+    <article id={id} aria-labelledby={`${id}-title`} class="@container scroll-mt-24 lg:first:nth-last-[odd]:col-span-2">
       <Card padded={false} class="h-full overflow-hidden">
         <div class="@3xl:grid @3xl:grid-cols-2 @3xl:items-center">
           <!-- Same destination as the button, so it is hidden from assistive
@@ -39,7 +35,9 @@ const { sites } = Astro.props;
             />
           </a>
           <div class="p-6 md:p-8">
-            <h2 id={`${id}-title`} class="text-2xl md:text-3xl">{copy.title}</h2>
+            <h2 id={`${id}-title`} class="text-2xl md:text-3xl">
+              {copy.title}
+            </h2>
             <p class="mb-8 text-lg text-zinc-300">{copy.description}</p>
             <Button href={site.url}>{openLabel}</Button>
           </div>

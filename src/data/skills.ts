@@ -73,11 +73,28 @@ export const skillCategories = [
   },
   {
     id: "integrations",
-    items: ["MES", "SAP", "Okta", "Windows Identity", "OAuth2 / OIDC", "JWT", { term: "sharedLibraries" }, { term: "semver" }],
+    items: [
+      "MES",
+      "SAP",
+      "Okta",
+      "Windows Identity",
+      "OAuth2 / OIDC",
+      "JWT",
+      { term: "sharedLibraries" },
+      { term: "semver" },
+    ],
   },
   {
     id: "ai",
-    items: ["Claude Code", { term: "aiAgents" }, { term: "aiSdlc" }, { term: "promptEngineering" }, { term: "rapidPrototyping" }, { term: "agile" }, { term: "selfLearning" }],
+    items: [
+      "Claude Code",
+      { term: "aiAgents" },
+      { term: "aiSdlc" },
+      { term: "promptEngineering" },
+      { term: "rapidPrototyping" },
+      { term: "agile" },
+      { term: "selfLearning" },
+    ],
   },
   {
     id: "cloud",
@@ -85,11 +102,28 @@ export const skillCategories = [
   },
   {
     id: "frontend",
-    items: ["TypeScript", "JavaScript (ES6+)", "Vue 3", "Astro", "Angular", { term: "reactPersonal" }, "Tailwind CSS", "Bootstrap", "HTML5/CSS3"],
+    items: [
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Vue 3",
+      "Astro",
+      "Angular",
+      { term: "reactPersonal" },
+      "Tailwind CSS",
+      "Bootstrap",
+      "HTML5/CSS3",
+    ],
   },
   {
     id: "testing",
-    items: ["Unit Testing (xUnit/NUnit)", { term: "e2eTesting" }, { term: "codeReview" }, { term: "qaIncidentPrevention" }, { term: "technicalDocumentation" }, "ADRs"],
+    items: [
+      "Unit Testing (xUnit/NUnit)",
+      { term: "e2eTesting" },
+      { term: "codeReview" },
+      { term: "qaIncidentPrevention" },
+      { term: "technicalDocumentation" },
+      "ADRs",
+    ],
   },
 ] as const satisfies readonly { id: string; items: readonly SkillItem[] }[];
 

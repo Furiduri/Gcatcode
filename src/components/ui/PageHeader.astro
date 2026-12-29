@@ -11,5 +11,7 @@ interface Props {
 const { id, title, intro } = Astro.props;
 ---
 
-<h1 id={id}><GradientText>{title}</GradientText></h1>
+<h1 id={id}>
+  <GradientText>{title}</GradientText>
+</h1>
 {intro && <p class="mb-12 max-w-[600px] text-lg text-zinc-300">{intro}</p>}

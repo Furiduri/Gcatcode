@@ -46,9 +46,7 @@ function assertDictionaryParity(): void {
     return findMissingPaths(reference, dictionary, "").map((path) => `"${locale}": missing ${path}`);
   });
   if (problems.length > 0) {
-    throw new Error(
-      `[i18n] Dictionaries are out of parity with "${defaultLocale}":\n  - ${problems.join("\n  - ")}`,
-    );
+    throw new Error(`[i18n] Dictionaries are out of parity with "${defaultLocale}":\n  - ${problems.join("\n  - ")}`);
   }
 }
 
@@ -78,9 +76,7 @@ export function formatDeep<T>(value: T, values: Record<string, string | number>)
   if (typeof value === "string") return format(value, values) as unknown as T;
   if (Array.isArray(value)) return value.map((item) => formatDeep(item, values)) as unknown as T;
   if (value !== null && typeof value === "object") {
-    return Object.fromEntries(
-      Object.entries(value).map(([key, item]) => [key, formatDeep(item, values)]),
-    ) as T;
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, formatDeep(item, values)])) as T;
   }
   return value;
 }

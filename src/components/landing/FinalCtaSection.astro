@@ -33,12 +33,19 @@ const { copy, photo, ctaHref, email, emailHref, newTabLabel } = Astro.props;
       alt=""
       class="absolute inset-0 -z-10 h-full w-full object-cover"
     />
-    <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-t from-zinc-950 via-zinc-950/85 to-zinc-950/70"></div>
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 -z-10 bg-gradient-to-t from-zinc-950 via-zinc-950/85 to-zinc-950/70"
+    ></div>
     <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-r from-brand-base/20 to-transparent"></div>
     <div class="px-6 py-16 text-center md:px-12 md:py-24">
-      <SectionHeading id="final-cta-title" accent={false} class="text-3xl md:text-5xl">{copy.title}</SectionHeading>
+      <SectionHeading id="final-cta-title" accent={false} class="text-3xl md:text-5xl">
+        {copy.title}
+      </SectionHeading>
       <p class="mx-auto mb-10 max-w-2xl text-lg text-zinc-100 md:text-xl">{copy.text}</p>
-      <Button href={ctaHref} icon="chat" newTabLabel={newTabLabel}>{copy.cta}</Button>
+      <Button href={ctaHref} icon="chat" newTabLabel={newTabLabel}>
+        {copy.cta}
+      </Button>
       <p class="mb-0 mt-8 text-zinc-100">
         {copy.emailLabel} <TextLink href={emailHref}>{email}</TextLink>
       </p>

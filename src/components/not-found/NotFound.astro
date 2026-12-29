@@ -39,7 +39,9 @@ const { variants } = Astro.props;
   >
     <Glow class="left-1/2 top-1/4 -translate-x-1/2 bg-brand-base/15" />
     <BrandLink href={homeHref} label={copy.brandHome} logoAlt="" logoSize={44}>
-      <span>G<GradientText>Catcode</GradientText></span>
+      <span>
+        G<GradientText>Catcode</GradientText>
+      </span>
     </BrandLink>
     <p aria-hidden="true" class="relative mb-0 mt-12 font-heading text-8xl font-black leading-none md:text-9xl">
       <GradientText>404</GradientText>
@@ -48,7 +50,9 @@ const { variants } = Astro.props;
     <p class="relative mx-auto max-w-xl text-lg text-zinc-300">{copy.text}</p>
     <div class="relative mt-8 flex flex-col justify-center gap-4 sm:flex-row">
       <Button href={homeHref}>{copy.homeCta}</Button>
-      <Button href={cvHref} variant="secondary">{copy.cvCta}</Button>
+      <Button href={cvHref} variant="secondary">
+        {copy.cvCta}
+      </Button>
     </div>
     <p class="relative mb-0 mt-8" lang={otherLanguage.lang}>
       <TextLink href={otherLanguage.href}>{copy.otherLanguage}</TextLink>

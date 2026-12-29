@@ -18,7 +18,9 @@ const { document, labels, updatedIso, homeHref } = Astro.props;
 
 <article class="max-w-3xl mx-auto">
   <header class="mb-12">
-    <h1 class="text-4xl md:text-5xl"><GradientText>{document.heading}</GradientText></h1>
+    <h1 class="text-4xl md:text-5xl">
+      <GradientText>{document.heading}</GradientText>
+    </h1>
     <p class="text-sm text-zinc-300 m-0">
       {labels.updatedLabel} <time datetime={updatedIso}>{labels.updatedDate}</time>
     </p>
@@ -39,7 +41,9 @@ const { document, labels, updatedIso, homeHref } = Astro.props;
                 <p class="m-0">{block}</p>
               ) : (
                 <ul class="list-disc pl-6 m-0 space-y-2">
-                  {block.map((item) => <li>{item}</li>)}
+                  {block.map((item) => (
+                    <li>{item}</li>
+                  ))}
                 </ul>
               ),
             )}

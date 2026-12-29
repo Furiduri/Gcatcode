@@ -8,4 +8,7 @@ interface Props {
 const { class: className } = Astro.props;
 ---
 
-<div aria-hidden="true" class:list={["pointer-events-none absolute h-[30rem] w-[30rem] rounded-full blur-[120px]", className]}></div>
+<div
+  aria-hidden="true"
+  class:list={["pointer-events-none absolute h-[30rem] w-[30rem] rounded-full blur-[120px]", className]}
+></div>

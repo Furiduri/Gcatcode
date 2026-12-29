@@ -44,7 +44,12 @@ const items: MosaicItem[] = orderedIds.map((id) => {
   }
   return {
     ...base,
-    detail: { kind: "summary", description: t.projects[id].description, link: project.link, linkLabel: page.visitLabel },
+    detail: {
+      kind: "summary",
+      description: t.projects[id].description,
+      link: project.link,
+      linkLabel: page.visitLabel,
+    },
   };
 });
 

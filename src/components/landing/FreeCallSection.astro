@@ -22,26 +22,38 @@ const headingId = `${id}-title`;
 <Section id={id} labelledby={headingId}>
   <div class="grid grid-cols-1 gap-6 lg:grid-cols-5">
     <Card tone="highlight" class="lg:col-span-3">
-      <span class="mb-4 inline-block rounded-full bg-brand-neon px-3 py-1 text-sm font-bold text-zinc-950">{copy.badge}</span>
-      <SectionHeading id={headingId} accent={false}>{copy.title}</SectionHeading>
+      <span class="mb-4 inline-block rounded-full bg-brand-neon px-3 py-1 text-sm font-bold text-zinc-950">
+        {copy.badge}
+      </span>
+      <SectionHeading id={headingId} accent={false}>
+        {copy.title}
+      </SectionHeading>
       <p class="mb-6 text-lg text-zinc-200">{copy.text}</p>
       <CheckList items={copy.details} layout="inline" class="mb-8 text-zinc-100" />
-      <Button href={freeCallHref} newTabLabel={newTabLabel}>{copy.cta}</Button>
+      <Button href={freeCallHref} newTabLabel={newTabLabel}>
+        {copy.cta}
+      </Button>
     </Card>
     <Card class="flex flex-col lg:col-span-2">
       <h3 class="text-2xl">{copy.advisory.title}</h3>
       <p class="mb-4">
-        <span class="block text-sm font-semibold uppercase tracking-wide text-zinc-300">{copy.advisory.pricePrefix}</span>
+        <span class="block text-sm font-semibold uppercase tracking-wide text-zinc-300">
+          {copy.advisory.pricePrefix}
+        </span>
         <span class="font-heading text-4xl font-black text-zinc-50">{copy.advisory.price}</span>
         <span class="text-zinc-300"> {copy.advisory.unit}</span>
         <span class="block text-sm font-semibold text-brand-neon">{copy.advisory.taxNote}</span>
       </p>
       <p class="mb-3 text-zinc-300">{copy.advisory.intro}</p>
       <ul class="mb-4 list-disc space-y-2 pl-5 text-zinc-200 marker:text-brand-neon">
-        {copy.advisory.examples.map((example) => <li>{example}</li>)}
+        {copy.advisory.examples.map((example) => (
+          <li>{example}</li>
+        ))}
       </ul>
       <p class="mb-8 text-sm text-zinc-300">{copy.advisory.scopeNote}</p>
-      <Button href={advisoryHref} variant="secondary" newTabLabel={newTabLabel} class="mt-auto">{copy.advisory.cta}</Button>
+      <Button href={advisoryHref} variant="secondary" newTabLabel={newTabLabel} class="mt-auto">
+        {copy.advisory.cta}
+      </Button>
     </Card>
   </div>
 </Section>

@@ -23,13 +23,17 @@ const headingId = `${id}-title`;
 ---
 
 <Section id={id} labelledby={headingId}>
-  <SectionHeading id={headingId} accent={false} class="mb-8"><GradientText>{title}</GradientText></SectionHeading>
+  <SectionHeading id={headingId} accent={false} class="mb-8">
+    <GradientText>{title}</GradientText>
+  </SectionHeading>
   <div class="divide-y divide-white/10">
     {categories.map((category, index) => {
       const titleId = `${id}-category-${index}`;
       return (
         <div class="py-5 md:grid md:grid-cols-[13rem_1fr] md:items-start md:gap-6" data-skill-row>
-          <h3 id={titleId} class="mb-3 font-heading text-zinc-100 md:mb-0 md:pt-2">{category.title}</h3>
+          <h3 id={titleId} class="mb-3 font-heading text-zinc-100 md:mb-0 md:pt-2">
+            {category.title}
+          </h3>
           <ul class="flex flex-wrap gap-2" aria-labelledby={titleId} data-skill-list>
             {category.items.map((item) => (
               <li data-skill-item>
@@ -89,7 +93,9 @@ const headingId = `${id}-title`;
     }
     toggle.setAttribute(
       "aria-label",
-      (toggle.dataset.showMore ?? "").replace("{count}", String(hidden)).replace("{category}", toggle.dataset.category ?? ""),
+      (toggle.dataset.showMore ?? "")
+        .replace("{count}", String(hidden))
+        .replace("{category}", toggle.dataset.category ?? ""),
     );
   }
 

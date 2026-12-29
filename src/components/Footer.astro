@@ -31,7 +31,9 @@ const generalWhatsappUrl = whatsappUrl(format(t.landing.whatsappMessages.general
     {variant === "landing" ? (
       <Fragment>
         <div>
-          <p class="font-heading font-black text-2xl text-zinc-100 mb-1">G<GradientText>Catcode</GradientText></p>
+          <p class="font-heading font-black text-2xl text-zinc-100 mb-1">
+            G<GradientText>Catcode</GradientText>
+          </p>
           <p class="mb-1">{t.footer.tagline}</p>
           <p class="flex items-center justify-center gap-1 text-sm">
             <Icon name="mapPin" class="w-4 h-4" />
@@ -40,7 +42,12 @@ const generalWhatsappUrl = whatsappUrl(format(t.landing.whatsappMessages.general
         </div>
         <ul class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-8 list-none m-0 p-0">
           <li>
-            <a href={generalWhatsappUrl} target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-zinc-300 hover:text-brand-neon">
+            <a
+              href={generalWhatsappUrl}
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-2 text-zinc-300 hover:text-brand-neon"
+            >
               <Icon name="chat" class="w-5 h-5" />
               {t.footer.whatsapp}: {business.phoneDisplay}
               <span class="sr-only"> {t.landing.newTabNote}</span>
@@ -60,7 +67,11 @@ const generalWhatsappUrl = whatsappUrl(format(t.landing.whatsappMessages.general
     <nav aria-label={t.footer.legalNav}>
       <ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 list-none m-0 p-0 text-sm">
         {siteLinks.map(({ href, label }) => (
-          <li><a href={href} class="text-zinc-300 hover:text-brand-neon">{label}</a></li>
+          <li>
+            <a href={href} class="text-zinc-300 hover:text-brand-neon">
+              {label}
+            </a>
+          </li>
         ))}
       </ul>
     </nav>

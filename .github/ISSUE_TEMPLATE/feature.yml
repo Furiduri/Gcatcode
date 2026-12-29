@@ -1,7 +1,7 @@
 name: Feature
 description: A new capability or a visible improvement.
-title: 'feat(<scope>): <summary>'
-labels: ['type:feat']
+title: "feat(<scope>): <summary>"
+labels: ["type:feat"]
 body:
   - type: textarea
     id: context
