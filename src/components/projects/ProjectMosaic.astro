@@ -67,7 +67,7 @@ function glyphRain(seed: string, rows = 9, cols = 22): string {
 // Tiles grow to fill their row, so any number of projects (and any open
 // tile) leaves no empty cell: screenshots take about half a row, the others a
 // third.
-const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "30%" : "45%");
+const isWide = (item: MosaicItem) => layout === "page" && item.image !== undefined;
 ---
 
 <div
@@ -83,8 +83,7 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
       id={expandable ? item.id : undefined}
       data-default={expandable && index === 0 ? "" : undefined}
       aria-labelledby={`${item.id}-tile-title`}
-      style={`--tile-basis: ${tileBasis(item)}`}
-      class="tile group relative min-w-0 scroll-mt-24 bg-zinc-950"
+      class:list={["tile group relative min-w-0 scroll-mt-24 bg-zinc-950", { "tile-wide": isWide(item) }]}
     >
       <a
         href={item.href}
@@ -220,7 +219,11 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
 
   @media (min-width: 48rem) {
     .tile {
-      flex-basis: var(--tile-basis);
+      flex-basis: 30%;
+    }
+
+    .tile-wide {
+      flex-basis: 45%;
     }
   }
 
