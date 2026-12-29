@@ -20,14 +20,19 @@ const languageLinks = locales.map((locale) => ({
 >
   {languageLinks.map(({ locale, href, active }, index) => (
     <Fragment>
-      {index > 0 && <span class="text-zinc-300" aria-hidden="true">/</span>}
+      {index > 0 && (
+        <span class="text-zinc-300" aria-hidden="true">
+          /
+        </span>
+      )}
       <a
         href={href}
         hreflang={hreflangByLocale[locale]}
         aria-current={active ? "true" : undefined}
         class={`transition-colors duration-300 hover:no-underline ${active ? "text-brand-neon" : "text-zinc-300 hover:text-zinc-50"}`}
-        >{locale.toUpperCase()}</a
       >
+        {locale.toUpperCase()}
+      </a>
     </Fragment>
   ))}
 </div>

@@ -4,27 +4,33 @@ export default {
   meta: {
     home: {
       title: "Jorge Osvaldo Perez Mendoza | Portfolio & CV",
-      description: "Licensed Software Development Engineer with {years}+ years of experience delivering high-performance backend systems, web APIs, and enterprise cloud solutions.",
+      description:
+        "Licensed Software Development Engineer with {years}+ years of experience delivering high-performance backend systems, web APIs, and enterprise cloud solutions.",
     },
     projects: {
       title: "Projects and case studies | GCatcode",
-      description: "Websites and platforms built by GCatcode in Guadalajara, such as Crotona Pizza & Café and Juegalajara: the challenge, what we built and the result of each project.",
+      description:
+        "Websites and platforms built by GCatcode in Guadalajara, such as Crotona Pizza & Café and Juegalajara: the challenge, what we built and the result of each project.",
     },
     academy: {
       title: "Academy: learn with us | GCatcode",
-      description: "Learn a topic step by step with free interactive sites by GCatcode: explanations, cases and exercises to practice, no sign-up.",
+      description:
+        "Learn a topic step by step with free interactive sites by GCatcode: explanations, cases and exercises to practice, no sign-up.",
     },
     landing: {
       title: "GCatcode | Websites in Guadalajara to grow your business",
-      description: "We help your business grow with websites and apps in Guadalajara and Zapopan: from startups to established companies, on your budget, with a free first meeting.",
+      description:
+        "We help your business grow with websites and apps in Guadalajara and Zapopan: from startups to established companies, on your budget, with a free first meeting.",
     },
     terms: {
       title: "Terms and Conditions | GCatcode",
-      description: "Terms and conditions for GCatcode services: VAT-inclusive pricing, cycle-based development, {warrantyDays}-day warranty and governing law.",
+      description:
+        "Terms and conditions for GCatcode services: VAT-inclusive pricing, cycle-based development, {warrantyDays}-day warranty and governing law.",
     },
     privacy: {
       title: "Privacy Notice | GCatcode",
-      description: "GCatcode's comprehensive privacy notice: what personal data we collect, what we use it for and how to exercise your ARCO rights.",
+      description:
+        "GCatcode's comprehensive privacy notice: what personal data we collect, what we use it for and how to exercise your ARCO rights.",
     },
     shareImageAlt: {
       business: "GCatcode logo with the text: Websites in Guadalajara to grow your business",
@@ -102,52 +108,63 @@ export default {
   },
   projects: {
     petMePhone: {
-      description: "AI-Powered Mobile App. Built an Android task overlay application applying the full AI Engineering lifecycle (requirements synthesis, asset generation, code architecture, testing, and policy compliance).",
+      description:
+        "AI-Powered Mobile App. Built an Android task overlay application applying the full AI Engineering lifecycle (requirements synthesis, asset generation, code architecture, testing, and policy compliance).",
       tags: ["Android", "AI", "Mobile"],
     },
     jalapenoLab: {
-      description: "Jalapeño Store. A collective designed to give Latin American board games the showcase they deserve, boosting the local industry by connecting authors, stores, and players. Acting as Event Manager and Coordinator.",
+      description:
+        "Jalapeño Store. A collective designed to give Latin American board games the showcase they deserve, boosting the local industry by connecting authors, stores, and players. Acting as Event Manager and Coordinator.",
       tags: ["Event Management", "Community Building", "Board Games"],
     },
     juegalajara: {
-      description: "Platform & Community. Lead developer and manager of the Juegalajara website. Organizing committee member in charge of community operations, as well as coordinating and managing social events.",
+      description:
+        "Platform & Community. Lead developer and manager of the Juegalajara website. Organizing committee member in charge of community operations, as well as coordinating and managing social events.",
       tags: ["Frontend", "Community", "Event Management"],
     },
     creepyBoardDay: {
-      description: "Event Site & Game Manual. Built the site for Juegalajara's Halloween event and the manual for the hidden-role game created for that night, with WhatsApp booking, a live schedule and a role finder.",
+      description:
+        "Event Site & Game Manual. Built the site for Juegalajara's Halloween event and the manual for the hidden-role game created for that night, with WhatsApp booking, a live schedule and a role finder.",
       tags: ["Astro", "Events", "Board Games"],
     },
     crotona: {
-      description: "Website for a Local Business. One-page site for a pizzeria in Chapalita that had been without a website for a while: it invites visitors to ask about the dish of the day on WhatsApp, with local SEO, its own domain and a vectorized logo.",
+      description:
+        "Website for a Local Business. One-page site for a pizzeria in Chapalita that had been without a website for a while: it invites visitors to ask about the dish of the day on WhatsApp, with local SEO, its own domain and a vectorized logo.",
       tags: ["Astro", "Local SEO", "Local Business"],
     },
     eclipse: {
-      description: "Website for Wellness Services. Psychology and shamanism site in Ciudad Granja, Zapopan: in-person and online services, videos in a gold-framed window and WhatsApp booking, with per-page SEO, its own domain and a brand identity.",
+      description:
+        "Website for Wellness Services. Psychology and shamanism site in Ciudad Granja, Zapopan: in-person and online services, videos in a gold-framed window and WhatsApp booking, with per-page SEO, its own domain and a brand identity.",
       tags: ["Astro", "SEO", "Brand Identity"],
     },
     giftTree: {
-      description: "Interactive Web App. A 3D Christmas tree that each person customizes and shares with a link: their friends leave gifts with messages and emojis that open on December 25. Bilingual, with several scenes and themes.",
+      description:
+        "Interactive Web App. A 3D Christmas tree that each person customizes and shares with a link: their friends leave gifts with messages and emojis that open on December 25. Bilingual, with several scenes and themes.",
       tags: ["Three.js", "Vue", "3D"],
     },
     gcatcode: {
-      description: "Web Platforms & Portfolio. Built responsive web platforms using Astro, Tailwind CSS, and TypeScript, achieving high-performance Lighthouse metrics.",
+      description:
+        "Web Platforms & Portfolio. Built responsive web platforms using Astro, Tailwind CSS, and TypeScript, achieving high-performance Lighthouse metrics.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
     },
   },
   projectsPage: {
     heading: "Projects",
-    intro: "Everything we have built so far: websites for local businesses, platforms for communities and our own apps. Pick one to see its details.",
+    intro:
+      "Everything we have built so far: websites for local businesses, platforms for communities and our own apps. Pick one to see its details.",
     backToAll: "Back to all projects",
     visitLabel: "Visit the project",
   },
   academy: {
     title: "Academy",
-    intro: "Topics we wanted to understand in depth, explained step by step so you can learn them too. Free, no sign-up.",
+    intro:
+      "Topics we wanted to understand in depth, explained step by step so you can learn them too. Free, no sign-up.",
     openLabel: "Start with {name}",
     sites: {
       fdeAcademy: {
         title: "Learn how software is sold to a company",
-        description: "For engineers who work close to the customer, or want to. Follow one complete sale, with exercises and a simulator where you make the decisions. In Spanish.",
+        description:
+          "For engineers who work close to the customer, or want to. Follow one complete sale, with exercises and a simulator where you make the decisions. In Spanish.",
         questions: {
           role: "What does a Forward Deployed Engineer do that a consultant does not?",
           meddpicc: "What do you know about your customer, and what are you assuming?",
@@ -212,7 +229,8 @@ export default {
   },
   landing: {
     whatsappMessages: {
-      general: "Hi, GCatcode. I'm interested in optimizing my business with technology and would like to talk about my case.",
+      general:
+        "Hi, GCatcode. I'm interested in optimizing my business with technology and would like to talk about my case.",
       freeCall: "Hi, GCatcode. I'd like to book the free {minutes}-minute meeting to talk about my business.",
       advisory: "Hi, GCatcode. I'm interested in the hourly technical advisory. Could you give me more information?",
       website: "Hi, GCatcode. I'm interested in an informational website for my business. Could you send me a quote?",
@@ -221,7 +239,8 @@ export default {
     hero: {
       eyebrow: "Custom websites and software in Guadalajara",
       title: "Your business should grow, not get stuck on repetitive tasks.",
-      subtitle: "We build the technology you need to make the most of your time. Forget complicated, expensive software: at GCatcode we design digital solutions tailored to you and your budget, step by step, with results from the very first delivery.",
+      subtitle:
+        "We build the technology you need to make the most of your time. Forget complicated, expensive software: at GCatcode we design digital solutions tailored to you and your budget, step by step, with results from the very first delivery.",
       primaryCta: "I want to optimize my business",
       secondaryCta: "Book your free meeting",
       note: "First meeting free and with no commitment, up to {minutes} minutes, online or in person in Zapopan and Guadalajara.",
@@ -268,7 +287,8 @@ export default {
     },
     method: {
       title: "A method designed for your peace of mind and your budget.",
-      intro: "We don't sell you a huge, uncertain project. We work in short, clear cycles, with fast development and continuous delivery, so you see results and stay in control of your investment.",
+      intro:
+        "We don't sell you a huge, uncertain project. We work in short, clear cycles, with fast development and continuous delivery, so you see results and stay in control of your investment.",
       points: {
         cycles: {
           title: "Fast deliveries ({cycleWeeks}-week cycles)",
@@ -286,12 +306,14 @@ export default {
     },
     projects: {
       title: "Projects that are already live.",
-      intro: "Websites and platforms we built for businesses and communities in Guadalajara. Open one to see the challenge, what we built and the result.",
+      intro:
+        "Websites and platforms we built for businesses and communities in Guadalajara. Open one to see the challenge, what we built and the result.",
       viewAll: "See all projects",
     },
     trust: {
       title: "Your information and your business are safe.",
-      intro: "We use Artificial Intelligence to develop faster and reduce costs, but quality and security are guaranteed by human expertise.",
+      intro:
+        "We use Artificial Intelligence to develop faster and reduce costs, but quality and security are guaranteed by human expertise.",
       privacy: {
         title: "We take care of your data",
         text: "We work in secure environments and handle your information in accordance with our",
@@ -309,7 +331,8 @@ export default {
     },
     websites: {
       title: "Websites",
-      intro: "Present your business online with a clear, fast informational site that fits any screen. You know the price from the start and review every step before it goes live.",
+      intro:
+        "Present your business online with a clear, fast informational site that fits any screen. You know the price from the start and review every step before it goes live.",
       card: {
         title: "Informational website",
         pricePrefix: "From",
@@ -355,7 +378,8 @@ export default {
           "Training your team of up to {attendees} people on your business's digital tools.",
           "Solving general technical problems with the software you already use.",
         ],
-        scopeNote: "Rate for sessions of up to {attendees} people on widely used platforms. For larger groups or enterprise systems, we send you a written quote before we start.",
+        scopeNote:
+          "Rate for sessions of up to {attendees} people on widely used platforms. For larger groups or enterprise systems, we send you a written quote before we start.",
         cta: "Request advisory",
       },
     },
@@ -368,27 +392,33 @@ export default {
         },
         inPerson: {
           question: "Do you meet in person?",
-          answer: "Yes, in Zapopan and Guadalajara, with no travel charge. In other locations, we quote the session with travel expenses included. We also meet online by video call.",
+          answer:
+            "Yes, in Zapopan and Guadalajara, with no travel charge. In other locations, we quote the session with travel expenses included. We also meet online by video call.",
         },
         websitePrice: {
           question: "How much does an informational website cost?",
-          answer: "From ${staticFrom} MXN, VAT (IVA) included, with a landing page, an “About” section, terms and conditions and a catalog of products or services, built for mobile and desktop, with basic SEO. Each additional page costs ${staticExtraPage} MXN. It starts with a {staticDeposit}% deposit, and the balance is paid before publishing.",
+          answer:
+            "From ${staticFrom} MXN, VAT (IVA) included, with a landing page, an “About” section, terms and conditions and a catalog of products or services, built for mobile and desktop, with basic SEO. Each additional page costs ${staticExtraPage} MXN. It starts with a {staticDeposit}% deposit, and the balance is paid before publishing.",
         },
         advisoryPrice: {
           question: "How much does the advisory cost?",
-          answer: "Advisory, training and technical support start at ${rate} MXN per hour, VAT (IVA) included. That base rate applies to sessions of up to {attendees} people on widely used platforms. For larger groups or enterprise or specialized systems, we send you a written quote before we start.",
+          answer:
+            "Advisory, training and technical support start at ${rate} MXN per hour, VAT (IVA) included. That base rate applies to sessions of up to {attendees} people on widely used platforms. For larger groups or enterprise or specialized systems, we send you a written quote before we start.",
         },
         projectPayment: {
           question: "How is a project paid?",
-          answer: "Per module, not per hour. The first module starts with a {deposit}% deposit and is paid off on delivery; the following ones are paid before they start. Each module is delivered working, in {cycleWeeks}-week cycles ({cycleDays} business days).",
+          answer:
+            "Per module, not per hour. The first module starts with a {deposit}% deposit and is paid off on delivery; the following ones are paid before they start. Each module is delivered working, in {cycleWeeks}-week cycles ({cycleDays} business days).",
         },
         warranty: {
           question: "What does the warranty cover?",
-          answer: "During the {warrantyDays} days after each development module or static website is delivered, we fix defects in what we delivered at no cost. It does not cover new features, scope changes, failures caused by third-party modifications or changes to third-party platforms.",
+          answer:
+            "During the {warrantyDays} days after each development module or static website is delivered, we fix defects in what we delivered at no cost. It does not cover new features, scope changes, failures caused by third-party modifications or changes to third-party platforms.",
         },
         ai: {
           question: "Do you use AI with my data?",
-          answer: "We use Artificial Intelligence to develop faster, but everything goes through human review before it is delivered to you. Your data is handled in accordance with our privacy notice.",
+          answer:
+            "We use Artificial Intelligence to develop faster, but everything goes through human review before it is delivered to you. Your data is handled in accordance with our privacy notice.",
         },
       },
       termsLink: "Read the terms and conditions",
@@ -422,9 +452,11 @@ export default {
     juegalajara: {
       eyebrow: "Case study",
       title: "Juegalajara: Guadalajara's board game community, all in one place",
-      intro: "We built Juegalajara's web platform from start to finish. We also know the community from the inside: we take part in coordinating it, with events, digital outreach and alliances with the state and other partners.",
+      intro:
+        "We built Juegalajara's web platform from start to finish. We also know the community from the inside: we take part in coordinating it, with events, digital outreach and alliances with the state and other partners.",
       challengeLabel: "The challenge",
-      challenge: "Community information (events, partner venues and game groups) was scattered across chats and social media, making it hard to know what was being played, when and where.",
+      challenge:
+        "Community information (events, partner venues and game groups) was scattered across chats and social media, making it hard to know what was being played, when and where.",
       solutionLabel: "What we built",
       solution: "A bilingual web platform (Spanish and English) that brings everything together in one place:",
       features: [
@@ -434,7 +466,8 @@ export default {
         "Separate staging and production environments to publish changes safely.",
       ],
       resultLabel: "The result",
-      result: "The community has a clear, up-to-date point of reference, and the organizing team manages the information from a single panel instead of relying on scattered messages.",
+      result:
+        "The community has a clear, up-to-date point of reference, and the organizing team manages the information from a single panel instead of relying on scattered messages.",
       stackLabel: "Technologies",
       linkLabel: "Visit juegalajara.mx",
       images: {
@@ -445,9 +478,11 @@ export default {
     creepyBoardDay: {
       eyebrow: "Case study",
       title: "Creepy BoardDay: a Halloween board game night, from the invitation to the game manual",
-      intro: "We built the site for Juegalajara's Halloween event at Leyendas Music Club and the manual for the hidden-role game created for that night.",
+      intro:
+        "We built the site for Juegalajara's Halloween event at Leyendas Music Club and the manual for the hidden-role game created for that night.",
       challengeLabel: "The challenge",
-      challenge: "The event needed one place with the date, venue, price, schedule and how to book. It also needed an exclusive game whose rules and roles players could look up on their phones during the night.",
+      challenge:
+        "The event needed one place with the date, venue, price, schedule and how to book. It also needed an exclusive game whose rules and roles players could look up on their phones during the night.",
       solutionLabel: "What we built",
       solution: "A fast static site, with all its content in a single data file that is validated at build time:",
       features: [
@@ -457,7 +492,8 @@ export default {
         "Structured data for search engines, optimized images and accessible navigation that works without JavaScript.",
       ],
       resultLabel: "The result",
-      result: "Attendees have all the event information and the game rules behind a single link, from the invitation to the final count.",
+      result:
+        "Attendees have all the event information and the game rules behind a single link, from the invitation to the final count.",
       stackLabel: "Technologies",
       linkLabel: "Visit creepyboardday.web.app",
       images: {
@@ -468,19 +504,23 @@ export default {
     crotona: {
       eyebrow: "Case study",
       title: "Crotona Pizza & Café: back online, with a direct path to WhatsApp",
-      intro: "We built the website of Crotona Pizza & Café, a pizzeria with a terrace in Chapalita, Guadalajara: from the analysis and the digital identity to the domain and the launch.",
+      intro:
+        "We built the website of Crotona Pizza & Café, a pizzeria with a terrace in Chapalita, Guadalajara: from the analysis and the digital identity to the domain and the launch.",
       challengeLabel: "The challenge",
-      challenge: "The business had been without a website for a while. People searching for it online could not find its hours, location or menu, and its best hook, a dish of the day that is not on the menu, was known only to regulars.",
+      challenge:
+        "The business had been without a website for a while. People searching for it online could not find its hours, location or menu, and its best hook, a dish of the day that is not on the menu, was known only to regulars.",
       solutionLabel: "What we built",
-      solution: "A fast, static one-page site designed to get visitors to write on WhatsApp and come to the restaurant:",
+      solution:
+        "A fast, static one-page site designed to get visitors to write on WhatsApp and come to the restaurant:",
       features: [
         "WhatsApp buttons with the message already written, a different one per button to know where each chat comes from.",
-        "Menu, terrace gallery, map and opening hours with an \"open now\" notice based on Guadalajara time.",
+        'Menu, terrace gallery, map and opening hours with an "open now" notice based on Guadalajara time.',
         "Local SEO: meta tags, restaurant structured data with opening hours and a sitemap, on its own domain, crotona.mx.",
         "A logo vectorized from the original, icons, a social sharing image and an identity guide.",
       ],
       resultLabel: "The result",
-      result: "Crotona has its own website again, with a direct path from search to WhatsApp. The project was paid at the regular price, with no promotions, so the source code belongs to the client.",
+      result:
+        "Crotona has its own website again, with a direct path from search to WhatsApp. The project was paid at the regular price, with no promotions, so the source code belongs to the client.",
       stackLabel: "Technologies",
       linkLabel: "Visit crotona.mx",
       images: {
@@ -491,9 +531,11 @@ export default {
     eclipse: {
       eyebrow: "Case study",
       title: "Eclipse: psychology and shamanism, from a Google search to WhatsApp",
-      intro: "We built the website of Eclipse, Carlos's psychology and shamanism practice in Ciudad Granja, Zapopan: from the brand identity to the domain and the launch.",
+      intro:
+        "We built the website of Eclipse, Carlos's psychology and shamanism practice in Ciudad Granja, Zapopan: from the brand identity to the domain and the launch.",
       challengeLabel: "The challenge",
-      challenge: "Carlos needed people searching Google for psychology or alternative therapies to find him and message him directly. His services are very different from one another, they are offered in person and online, and they had to be explained calmly without losing the path to WhatsApp.",
+      challenge:
+        "Carlos needed people searching Google for psychology or alternative therapies to find him and message him directly. His services are very different from one another, they are offered in person and online, and they had to be explained calmly without losing the path to WhatsApp.",
       solutionLabel: "What we built",
       solution: "A fast, static site with its own identity, designed to build trust and lead visitors to WhatsApp:",
       features: [
@@ -504,7 +546,8 @@ export default {
         "Identity kit: logo, gold and night-blue palette, 15 custom service icons and the Prata and Manrope typefaces.",
       ],
       resultLabel: "The result",
-      result: "Eclipse is now online on its own domain, with its services and videos in one place and a direct path from search to WhatsApp. It was delivered in December 2026 with a 30-day warranty.",
+      result:
+        "Eclipse is now online on its own domain, with its services and videos in one place and a direct path from search to WhatsApp. It was delivered in December 2026 with a 30-day warranty.",
       stackLabel: "Technologies",
       linkLabel: "Visit eclipse-psch.com",
       images: {
@@ -515,9 +558,11 @@ export default {
     giftTree: {
       eyebrow: "Own product",
       title: "GiftTree: a 3D Christmas tree full of good wishes",
-      intro: "We built GiftTree, a web app to build your own 3D Christmas tree, share it and receive gifts from your friends that stay closed until Christmas.",
+      intro:
+        "We built GiftTree, a web app to build your own 3D Christmas tree, share it and receive gifts from your friends that stay closed until Christmas.",
       challengeLabel: "The challenge",
-      challenge: "We wanted a different way to send good wishes in December: something visual and fun, that works from any phone without downloading anything or creating an account, and that keeps the surprise until December 25.",
+      challenge:
+        "We wanted a different way to send good wishes in December: something visual and fun, that works from any phone without downloading anything or creating an account, and that keeps the surprise until December 25.",
       solutionLabel: "What we built",
       solution: "A web app with a 3D scene in the browser and data protected on the server:",
       features: [
@@ -528,7 +573,8 @@ export default {
         "Spanish and English, and a sharing image generated for each tree.",
       ],
       resultLabel: "The result",
-      result: "GiftTree has been online since December 2026 at gift-tree.gcatcode.com. It is free: create your tree and share it before Christmas.",
+      result:
+        "GiftTree has been online since December 2026 at gift-tree.gcatcode.com. It is free: create your tree and share it before Christmas.",
       stackLabel: "Technologies",
       linkLabel: "Visit gift-tree.gcatcode.com",
       images: {
@@ -546,11 +592,13 @@ export default {
   legal: {
     updatedLabel: "Last updated:",
     updatedDate: "October 28, 2026",
-    prevailNote: "This is an English translation of the Spanish original. In case of any discrepancy between versions, the Spanish version prevails.",
+    prevailNote:
+      "This is an English translation of the Spanish original. In case of any discrepancy between versions, the Spanish version prevails.",
     backHome: "Back to home",
     terms: {
       heading: "Terms and Conditions",
-      intro: "These terms and conditions govern the hiring of the services offered under the {brand} brand. By requesting or hiring any of our services, you accept these terms.",
+      intro:
+        "These terms and conditions govern the hiring of the services offered under the {brand} brand. By requesting or hiring any of our services, you accept these terms.",
       sections: [
         {
           title: "Provider identification",
@@ -769,9 +817,7 @@ export default {
         },
         {
           title: "Contact",
-          blocks: [
-            "For any questions about these terms, write to us at {email} or by WhatsApp at {phone}.",
-          ],
+          blocks: ["For any questions about these terms, write to us at {email} or by WhatsApp at {phone}."],
         },
         {
           title: "Governing law and jurisdiction",
@@ -785,7 +831,8 @@ export default {
     },
     privacy: {
       heading: "Privacy Notice",
-      intro: "In compliance with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties, published in the Official Gazette of the Federation (DOF) on March 20, 2025, we inform you how we handle your personal data.",
+      intro:
+        "In compliance with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties, published in the Official Gazette of the Federation (DOF) on March 20, 2025, we inform you how we handle your personal data.",
       sections: [
         {
           title: "Data controller",
@@ -870,9 +917,7 @@ export default {
         },
         {
           title: "Cookies and tracking technologies",
-          blocks: [
-            "This site does not use cookies, analytics tools or other tracking technologies.",
-          ],
+          blocks: ["This site does not use cookies, analytics tools or other tracking technologies."],
         },
         {
           title: "Changes to this privacy notice",

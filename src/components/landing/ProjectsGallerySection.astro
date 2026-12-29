@@ -25,7 +25,9 @@ const headingId = `${id}-title`;
       <SectionHeading id={headingId}>{copy.title}</SectionHeading>
       <p class="m-0 text-lg text-zinc-300">{copy.intro}</p>
     </div>
-    <Button href={viewAllHref} variant="secondary" class="shrink-0">{copy.viewAll}</Button>
+    <Button href={viewAllHref} variant="secondary" class="shrink-0">
+      {copy.viewAll}
+    </Button>
   </div>
   <ProjectMosaic id={`${id}-mosaic`} items={items} layout="teaser" headingLevel={3} />
 </Section>

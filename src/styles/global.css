@@ -12,31 +12,36 @@
 @theme {
   --color-brand-base: #00bf63;
   --color-brand-neon: #7ed957;
-  --font-sans: 'Inter Variable', sans-serif;
-  --font-heading: 'Outfit Variable', sans-serif;
+  --font-sans: "Inter Variable", sans-serif;
+  --font-heading: "Outfit Variable", sans-serif;
 }
 
 @layer base {
   body {
     @apply bg-zinc-950 text-zinc-100 font-sans antialiased leading-relaxed selection:bg-brand-neon/30 selection:text-brand-neon;
   }
-  
-  h1, h2, h3, h4, h5, h6 {
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-heading text-zinc-100 mb-4;
   }
-  
+
   h1 {
     @apply text-5xl md:text-6xl font-black tracking-tight;
   }
-  
+
   h2 {
     @apply text-3xl md:text-4xl font-bold tracking-tight;
   }
-  
+
   a {
     @apply text-brand-base transition-all duration-300;
   }
-  
+
   a:hover {
     @apply text-brand-neon drop-shadow-[0_0_8px_rgba(126,217,87,0.4)];
   }

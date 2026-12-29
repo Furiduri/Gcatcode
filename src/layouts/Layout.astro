@@ -81,9 +81,11 @@ const defaultAlternate = new URL(getLocalizedUrl(defaultLocale, unlocalizedPath)
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content="GCatcode" />
     <meta property="og:locale" content={ogLocaleByLocale[locale]} />
-    {locales.filter((alternateLocale) => alternateLocale !== locale).map((alternateLocale) => (
-      <meta property="og:locale:alternate" content={ogLocaleByLocale[alternateLocale]} />
-    ))}
+    {locales
+      .filter((alternateLocale) => alternateLocale !== locale)
+      .map((alternateLocale) => (
+        <meta property="og:locale:alternate" content={ogLocaleByLocale[alternateLocale]} />
+      ))}
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -108,7 +110,7 @@ const defaultAlternate = new URL(getLocalizedUrl(defaultLocale, unlocalizedPath)
       <div class="absolute bottom-0 left-0 right-0 top-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#4f4f4f2e_1px,transparent_1px)] bg-[size:14px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
       <div class="absolute left-0 right-0 top-0 -z-10 m-auto h-[310px] w-[310px] rounded-full bg-brand-base opacity-20 blur-[100px]"></div>
     </div>
-    
+
     <div class="relative z-10">
       <slot />
     </div>

@@ -23,9 +23,7 @@ const { label, navLabel, groups, class: className } = Astro.props;
 ---
 
 <details data-mobile-menu class:list={["group", className]}>
-  <summary
-    class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg text-zinc-100 transition-colors hover:text-brand-neon [&::-webkit-details-marker]:hidden"
-  >
+  <summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg text-zinc-100 transition-colors hover:text-brand-neon [&::-webkit-details-marker]:hidden">
     <Icon name="bars" class="h-7 w-7 group-open:hidden" />
     <Icon name="close" class="hidden h-7 w-7 group-open:block" />
     <span class="sr-only">{label}</span>
@@ -42,7 +40,10 @@ const { label, navLabel, groups, class: className } = Astro.props;
                 class:list={[
                   "block py-3 text-lg font-semibold hover:text-brand-neon",
                   current ? "text-brand-neon" : "text-zinc-100",
-                ]}>{linkLabel}</a>
+                ]}
+              >
+                {linkLabel}
+              </a>
             </li>
           ))}
         </ul>

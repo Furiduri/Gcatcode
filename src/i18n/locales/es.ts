@@ -4,27 +4,33 @@ export default {
   meta: {
     home: {
       title: "Jorge Osvaldo Perez Mendoza | Portafolio y CV",
-      description: "Ingeniero en Desarrollo de Software con licencia profesional y más de {years} años de experiencia creando sistemas backend de alto rendimiento, APIs web y soluciones empresariales en la nube.",
+      description:
+        "Ingeniero en Desarrollo de Software con licencia profesional y más de {years} años de experiencia creando sistemas backend de alto rendimiento, APIs web y soluciones empresariales en la nube.",
     },
     projects: {
       title: "Proyectos y casos reales | GCatcode",
-      description: "Páginas web y plataformas hechas por GCatcode en Guadalajara, como Crotona Pizza & Café y Juegalajara: el reto, lo que construimos y el resultado de cada proyecto.",
+      description:
+        "Páginas web y plataformas hechas por GCatcode en Guadalajara, como Crotona Pizza & Café y Juegalajara: el reto, lo que construimos y el resultado de cada proyecto.",
     },
     academy: {
       title: "Academy: aprende con nosotros | GCatcode",
-      description: "Aprende un tema paso a paso con sitios interactivos y gratuitos de GCatcode: explicaciones, casos y ejercicios para practicar, sin registro.",
+      description:
+        "Aprende un tema paso a paso con sitios interactivos y gratuitos de GCatcode: explicaciones, casos y ejercicios para practicar, sin registro.",
     },
     landing: {
       title: "GCatcode | Páginas web en Guadalajara para crecer tu negocio",
-      description: "Hacemos crecer tu negocio con páginas web y apps en Guadalajara y Zapopan: del emprendimiento a la empresa, a tu presupuesto y con la primera cita gratis.",
+      description:
+        "Hacemos crecer tu negocio con páginas web y apps en Guadalajara y Zapopan: del emprendimiento a la empresa, a tu presupuesto y con la primera cita gratis.",
     },
     terms: {
       title: "Términos y condiciones | GCatcode",
-      description: "Términos y condiciones de los servicios de GCatcode: precios con IVA incluido, desarrollo por ciclos, garantía de {warrantyDays} días y legislación aplicable.",
+      description:
+        "Términos y condiciones de los servicios de GCatcode: precios con IVA incluido, desarrollo por ciclos, garantía de {warrantyDays} días y legislación aplicable.",
     },
     privacy: {
       title: "Aviso de privacidad | GCatcode",
-      description: "Aviso de privacidad integral de GCatcode: qué datos personales recabamos, para qué los usamos y cómo ejercer tus derechos ARCO.",
+      description:
+        "Aviso de privacidad integral de GCatcode: qué datos personales recabamos, para qué los usamos y cómo ejercer tus derechos ARCO.",
     },
     shareImageAlt: {
       business: "Logo de GCatcode con el texto: Páginas web en Guadalajara para crecer tu negocio",
@@ -102,52 +108,63 @@ export default {
   },
   projects: {
     petMePhone: {
-      description: "Aplicación Móvil con IA. Desarrollo de aplicación de overlay para tareas en Android aplicando el ciclo completo de Ingeniería de IA (síntesis de requerimientos, generación de assets, arquitectura de código, pruebas y cumplimiento normativo).",
+      description:
+        "Aplicación Móvil con IA. Desarrollo de aplicación de overlay para tareas en Android aplicando el ciclo completo de Ingeniería de IA (síntesis de requerimientos, generación de assets, arquitectura de código, pruebas y cumplimiento normativo).",
       tags: ["Android", "IA", "Móvil"],
     },
     jalapenoLab: {
-      description: "Jalapeño Store. Colectivo diseñado para dar a los juegos latinoamericanos el escaparate que merecen, impulsando la industria local al conectar autores, tiendas y jugadores. Participo como gestor y coordinador de eventos.",
+      description:
+        "Jalapeño Store. Colectivo diseñado para dar a los juegos latinoamericanos el escaparate que merecen, impulsando la industria local al conectar autores, tiendas y jugadores. Participo como gestor y coordinador de eventos.",
       tags: ["Gestión de Eventos", "Comunidad", "Juegos de Mesa"],
     },
     juegalajara: {
-      description: "Plataforma y Comunidad. Desarrollador principal y gestor del sitio web oficial. Miembro del comité organizador encargado del funcionamiento de la comunidad, así como de la coordinación y gestión de eventos sociales.",
+      description:
+        "Plataforma y Comunidad. Desarrollador principal y gestor del sitio web oficial. Miembro del comité organizador encargado del funcionamiento de la comunidad, así como de la coordinación y gestión de eventos sociales.",
       tags: ["Frontend", "Comunidad", "Gestión de Eventos"],
     },
     creepyBoardDay: {
-      description: "Sitio de evento y manual de juego. Desarrollo del sitio del evento de Halloween de Juegalajara y del manual del juego de roles ocultos creado para esa noche, con reserva por WhatsApp, itinerario en tiempo real y buscador de roles.",
+      description:
+        "Sitio de evento y manual de juego. Desarrollo del sitio del evento de Halloween de Juegalajara y del manual del juego de roles ocultos creado para esa noche, con reserva por WhatsApp, itinerario en tiempo real y buscador de roles.",
       tags: ["Astro", "Eventos", "Juegos de Mesa"],
     },
     crotona: {
-      description: "Página web para negocio local. Sitio de una página para una pizzería de Chapalita que llevaba tiempo sin página web: invita a preguntar por WhatsApp por la comida del día, con SEO local, dominio propio y logo vectorizado.",
+      description:
+        "Página web para negocio local. Sitio de una página para una pizzería de Chapalita que llevaba tiempo sin página web: invita a preguntar por WhatsApp por la comida del día, con SEO local, dominio propio y logo vectorizado.",
       tags: ["Astro", "SEO local", "Negocio local"],
     },
     eclipse: {
-      description: "Página web para servicios de bienestar. Sitio de psicología y chamanismo en Ciudad Granja, Zapopan: servicios presenciales y en línea, videos en una ventana con marco dorado y citas por WhatsApp, con SEO por página, dominio propio e identidad de marca.",
+      description:
+        "Página web para servicios de bienestar. Sitio de psicología y chamanismo en Ciudad Granja, Zapopan: servicios presenciales y en línea, videos en una ventana con marco dorado y citas por WhatsApp, con SEO por página, dominio propio e identidad de marca.",
       tags: ["Astro", "SEO", "Identidad de marca"],
     },
     giftTree: {
-      description: "Aplicación web interactiva. Árbol de Navidad en 3D que cada persona personaliza y comparte con un enlace: sus amigos le dejan regalos con mensajes y emojis que se abren el 25 de diciembre. Bilingüe, con varios escenarios y temas.",
+      description:
+        "Aplicación web interactiva. Árbol de Navidad en 3D que cada persona personaliza y comparte con un enlace: sus amigos le dejan regalos con mensajes y emojis que se abren el 25 de diciembre. Bilingüe, con varios escenarios y temas.",
       tags: ["Three.js", "Vue", "3D"],
     },
     gcatcode: {
-      description: "Plataformas Web y Portafolio. Construcción de plataformas web responsivas utilizando Astro, Tailwind CSS y TypeScript, alcanzando métricas de alto rendimiento en Lighthouse.",
+      description:
+        "Plataformas Web y Portafolio. Construcción de plataformas web responsivas utilizando Astro, Tailwind CSS y TypeScript, alcanzando métricas de alto rendimiento en Lighthouse.",
       tags: ["Astro", "Tailwind CSS", "TypeScript"],
     },
   },
   projectsPage: {
     heading: "Proyectos",
-    intro: "Todo lo que hemos construido hasta ahora: páginas web para negocios locales, plataformas para comunidades y apps propias. Elige uno para ver el detalle.",
+    intro:
+      "Todo lo que hemos construido hasta ahora: páginas web para negocios locales, plataformas para comunidades y apps propias. Elige uno para ver el detalle.",
     backToAll: "Volver a todos los proyectos",
     visitLabel: "Visitar el proyecto",
   },
   academy: {
     title: "Academy",
-    intro: "Temas que quisimos entender a fondo, explicados paso a paso para que tú también los aprendas. Gratis y sin registro.",
+    intro:
+      "Temas que quisimos entender a fondo, explicados paso a paso para que tú también los aprendas. Gratis y sin registro.",
     openLabel: "Empezar con {name}",
     sites: {
       fdeAcademy: {
         title: "Aprende cómo se le vende software a una empresa",
-        description: "Para ingenieros que trabajan cerca del cliente, o que quieren hacerlo. Sigue una venta completa, con ejercicios y un simulador donde decides tú.",
+        description:
+          "Para ingenieros que trabajan cerca del cliente, o que quieren hacerlo. Sigue una venta completa, con ejercicios y un simulador donde decides tú.",
         questions: {
           role: "¿Qué hace un Forward Deployed Engineer que no hace un consultor?",
           meddpicc: "¿Qué sabes de tu cliente y qué solo supones?",
@@ -213,22 +230,26 @@ export default {
   landing: {
     whatsappMessages: {
       general: "Hola, GCatcode. Me interesa optimizar mi negocio con tecnología y me gustaría platicar sobre mi caso.",
-      freeCall: "Hola, GCatcode. Me gustaría agendar la cita gratuita de {minutes} minutos para platicar sobre mi negocio.",
+      freeCall:
+        "Hola, GCatcode. Me gustaría agendar la cita gratuita de {minutes} minutos para platicar sobre mi negocio.",
       advisory: "Hola, GCatcode. Me interesa la asesoría técnica por hora. ¿Me pueden dar más información?",
-      website: "Hola, GCatcode. Me interesa una página web informativa para mi negocio. ¿Me pueden enviar una cotización?",
+      website:
+        "Hola, GCatcode. Me interesa una página web informativa para mi negocio. ¿Me pueden enviar una cotización?",
     },
     newTabNote: "(abre WhatsApp en una pestaña nueva)",
     hero: {
       eyebrow: "Páginas web y software a tu medida en Guadalajara",
       title: "Tu negocio debería crecer, no estancarse en tareas repetitivas.",
-      subtitle: "Creamos la tecnología que necesitas para optimizar tu tiempo. Olvídate del software complicado y caro: en GCatcode diseñamos soluciones digitales a tu medida y a tu presupuesto, paso a paso, con resultados desde la primera entrega.",
+      subtitle:
+        "Creamos la tecnología que necesitas para optimizar tu tiempo. Olvídate del software complicado y caro: en GCatcode diseñamos soluciones digitales a tu medida y a tu presupuesto, paso a paso, con resultados desde la primera entrega.",
       primaryCta: "Quiero optimizar mi negocio",
       secondaryCta: "Agenda tu cita gratis",
       note: "Primera cita gratis y sin compromiso, de hasta {minutes} minutos, en línea o presencial en Zapopan y Guadalajara.",
     },
     problem: {
       title: "¿Te suena familiar?",
-      intro: "Muchos negocios, desde emprendimientos hasta empresas en crecimiento, pierden horas cada semana por las mismas razones:",
+      intro:
+        "Muchos negocios, desde emprendimientos hasta empresas en crecimiento, pierden horas cada semana por las mismas razones:",
       items: [
         {
           title: "Tareas manuales que se repiten",
@@ -268,7 +289,8 @@ export default {
     },
     method: {
       title: "Un método pensado para tu tranquilidad y tu presupuesto.",
-      intro: "No te vendemos un proyecto enorme e incierto. Trabajamos por ciclos cortos y claros, con desarrollo rápido y entregas continuas, para que veas resultados y mantengas el control de tu inversión.",
+      intro:
+        "No te vendemos un proyecto enorme e incierto. Trabajamos por ciclos cortos y claros, con desarrollo rápido y entregas continuas, para que veas resultados y mantengas el control de tu inversión.",
       points: {
         cycles: {
           title: "Entregas rápidas (ciclos de {cycleWeeks} semanas)",
@@ -286,12 +308,14 @@ export default {
     },
     projects: {
       title: "Proyectos que ya están en línea.",
-      intro: "Páginas y plataformas que hicimos para negocios y comunidades de Guadalajara. Abre uno para ver el reto, lo que construimos y el resultado.",
+      intro:
+        "Páginas y plataformas que hicimos para negocios y comunidades de Guadalajara. Abre uno para ver el reto, lo que construimos y el resultado.",
       viewAll: "Ver todos los proyectos",
     },
     trust: {
       title: "Tu información y tu negocio están seguros.",
-      intro: "Usamos Inteligencia Artificial para desarrollar más rápido y reducir costos, pero la calidad y la seguridad las garantiza la experiencia humana.",
+      intro:
+        "Usamos Inteligencia Artificial para desarrollar más rápido y reducir costos, pero la calidad y la seguridad las garantiza la experiencia humana.",
       privacy: {
         title: "Cuidamos tus datos",
         text: "Trabajamos en entornos seguros y tratamos tu información conforme a nuestro",
@@ -309,7 +333,8 @@ export default {
     },
     websites: {
       title: "Sitios web",
-      intro: "Presenta tu negocio en internet con un sitio informativo claro, rápido y adaptado a cualquier pantalla. Sabes el precio desde el inicio y revisas cada avance antes de publicarlo.",
+      intro:
+        "Presenta tu negocio en internet con un sitio informativo claro, rápido y adaptado a cualquier pantalla. Sabes el precio desde el inicio y revisas cada avance antes de publicarlo.",
       card: {
         title: "Página web informativa",
         pricePrefix: "Desde",
@@ -355,7 +380,8 @@ export default {
           "Capacitar a tu equipo de hasta {attendees} personas en las herramientas digitales de tu negocio.",
           "Resolver problemas técnicos generales con el software que ya usas.",
         ],
-        scopeNote: "Tarifa para sesiones de hasta {attendees} personas sobre plataformas de uso común. Para grupos más grandes o sistemas empresariales, te enviamos una cotización por escrito antes de empezar.",
+        scopeNote:
+          "Tarifa para sesiones de hasta {attendees} personas sobre plataformas de uso común. Para grupos más grandes o sistemas empresariales, te enviamos una cotización por escrito antes de empezar.",
         cta: "Solicitar asesoría",
       },
     },
@@ -368,27 +394,33 @@ export default {
         },
         inPerson: {
           question: "¿Atienden en persona?",
-          answer: "Sí, en Zapopan y Guadalajara, sin costo de traslado. En otras localidades, cotizamos la sesión con los viáticos incluidos. También atendemos en línea por videollamada.",
+          answer:
+            "Sí, en Zapopan y Guadalajara, sin costo de traslado. En otras localidades, cotizamos la sesión con los viáticos incluidos. También atendemos en línea por videollamada.",
         },
         websitePrice: {
           question: "¿Cuánto cuesta una página web informativa?",
-          answer: "Desde ${staticFrom} MXN, IVA incluido, con landing page, sección «Acerca de», términos y condiciones y catálogo de productos o servicios, adaptada a celular y computadora, con SEO básico. Cada página adicional cuesta ${staticExtraPage} MXN. Se inicia con un anticipo del {staticDeposit} % y el saldo se paga antes de publicar.",
+          answer:
+            "Desde ${staticFrom} MXN, IVA incluido, con landing page, sección «Acerca de», términos y condiciones y catálogo de productos o servicios, adaptada a celular y computadora, con SEO básico. Cada página adicional cuesta ${staticExtraPage} MXN. Se inicia con un anticipo del {staticDeposit} % y el saldo se paga antes de publicar.",
         },
         advisoryPrice: {
           question: "¿Cuánto cuesta la asesoría?",
-          answer: "La asesoría, capacitación y soporte técnico cuestan desde ${rate} MXN por hora, IVA incluido. Esa tarifa base aplica a sesiones de hasta {attendees} personas sobre plataformas de uso común. Para grupos más grandes o sistemas empresariales o especializados, te enviamos una cotización por escrito antes de empezar.",
+          answer:
+            "La asesoría, capacitación y soporte técnico cuestan desde ${rate} MXN por hora, IVA incluido. Esa tarifa base aplica a sesiones de hasta {attendees} personas sobre plataformas de uso común. Para grupos más grandes o sistemas empresariales o especializados, te enviamos una cotización por escrito antes de empezar.",
         },
         projectPayment: {
           question: "¿Cómo se paga un proyecto?",
-          answer: "Por módulo, no por horas. El primer módulo inicia con un anticipo del {deposit} % y se liquida a su entrega; los siguientes se pagan antes de iniciarlos. Cada módulo se entrega funcionando, en ciclos de {cycleWeeks} semanas ({cycleDays} días hábiles).",
+          answer:
+            "Por módulo, no por horas. El primer módulo inicia con un anticipo del {deposit} % y se liquida a su entrega; los siguientes se pagan antes de iniciarlos. Cada módulo se entrega funcionando, en ciclos de {cycleWeeks} semanas ({cycleDays} días hábiles).",
         },
         warranty: {
           question: "¿Qué cubre la garantía?",
-          answer: "Durante los {warrantyDays} días siguientes a la entrega de cada módulo de desarrollo o página web estática, corregimos sin costo los defectos en lo entregado. No cubre funciones nuevas, cambios de alcance, fallas causadas por modificaciones de terceros ni cambios en plataformas de terceros.",
+          answer:
+            "Durante los {warrantyDays} días siguientes a la entrega de cada módulo de desarrollo o página web estática, corregimos sin costo los defectos en lo entregado. No cubre funciones nuevas, cambios de alcance, fallas causadas por modificaciones de terceros ni cambios en plataformas de terceros.",
         },
         ai: {
           question: "¿Usan IA con mis datos?",
-          answer: "Usamos Inteligencia Artificial para desarrollar más rápido, pero todo pasa por revisión humana antes de entregártelo. Tus datos se tratan conforme a nuestro aviso de privacidad.",
+          answer:
+            "Usamos Inteligencia Artificial para desarrollar más rápido, pero todo pasa por revisión humana antes de entregártelo. Tus datos se tratan conforme a nuestro aviso de privacidad.",
         },
       },
       termsLink: "Consulta los términos y condiciones",
@@ -422,9 +454,11 @@ export default {
     juegalajara: {
       eyebrow: "Caso real",
       title: "Juegalajara: la comunidad de juegos de mesa de Guadalajara, en un solo lugar",
-      intro: "Desarrollamos de principio a fin la plataforma web de Juegalajara. Además, conocemos la comunidad desde dentro: participamos en su coordinación, con eventos, difusión digital y alianzas con el estado y otros aliados.",
+      intro:
+        "Desarrollamos de principio a fin la plataforma web de Juegalajara. Además, conocemos la comunidad desde dentro: participamos en su coordinación, con eventos, difusión digital y alianzas con el estado y otros aliados.",
       challengeLabel: "El reto",
-      challenge: "La información de la comunidad (eventos, sedes aliadas y grupos de juego) estaba dispersa entre chats y redes sociales, y era difícil saber qué, cuándo y dónde se jugaba.",
+      challenge:
+        "La información de la comunidad (eventos, sedes aliadas y grupos de juego) estaba dispersa entre chats y redes sociales, y era difícil saber qué, cuándo y dónde se jugaba.",
       solutionLabel: "Lo que construimos",
       solution: "Una plataforma web bilingüe (español e inglés) que reúne todo en un mismo sitio:",
       features: [
@@ -434,7 +468,8 @@ export default {
         "Ambientes separados de pruebas y producción para publicar cambios con seguridad.",
       ],
       resultLabel: "El resultado",
-      result: "La comunidad tiene un punto de referencia claro y actualizado, y el equipo organizador administra la información desde un solo panel, sin depender de mensajes dispersos.",
+      result:
+        "La comunidad tiene un punto de referencia claro y actualizado, y el equipo organizador administra la información desde un solo panel, sin depender de mensajes dispersos.",
       stackLabel: "Tecnologías",
       linkLabel: "Visitar juegalajara.mx",
       images: {
@@ -445,11 +480,14 @@ export default {
     creepyBoardDay: {
       eyebrow: "Caso real",
       title: "Creepy BoardDay: una noche de Halloween con juegos de mesa, de la invitación al manual del juego",
-      intro: "Desarrollamos el sitio del evento de Halloween de Juegalajara en Leyendas Music Club y el manual del juego de roles ocultos creado para esa noche.",
+      intro:
+        "Desarrollamos el sitio del evento de Halloween de Juegalajara en Leyendas Music Club y el manual del juego de roles ocultos creado para esa noche.",
       challengeLabel: "El reto",
-      challenge: "El evento necesitaba un lugar con la fecha, la sede, el precio, el itinerario y la forma de reservar. También necesitaba un juego exclusivo cuyas reglas y roles los participantes pudieran consultar desde el celular durante la noche.",
+      challenge:
+        "El evento necesitaba un lugar con la fecha, la sede, el precio, el itinerario y la forma de reservar. También necesitaba un juego exclusivo cuyas reglas y roles los participantes pudieran consultar desde el celular durante la noche.",
       solutionLabel: "Lo que construimos",
-      solution: "Un sitio estático y rápido, con todo el contenido en un solo archivo de datos que se valida al compilar:",
+      solution:
+        "Un sitio estático y rápido, con todo el contenido en un solo archivo de datos que se valida al compilar:",
       features: [
         "Reserva directa por WhatsApp e Instagram, con cuenta regresiva y un itinerario que marca en tiempo real lo que está pasando.",
         "Manual del jugador con buscador de roles y preguntas frecuentes, al que se llega con el código QR del sobre.",
@@ -457,7 +495,8 @@ export default {
         "Datos estructurados para buscadores, imágenes optimizadas y una navegación accesible que funciona sin JavaScript.",
       ],
       resultLabel: "El resultado",
-      result: "Los asistentes tienen toda la información del evento y las reglas del juego en un mismo enlace, desde la invitación hasta el conteo final.",
+      result:
+        "Los asistentes tienen toda la información del evento y las reglas del juego en un mismo enlace, desde la invitación hasta el conteo final.",
       stackLabel: "Tecnologías",
       linkLabel: "Visitar creepyboardday.web.app",
       images: {
@@ -468,19 +507,23 @@ export default {
     crotona: {
       eyebrow: "Caso real",
       title: "Crotona Pizza & Café: de vuelta en internet, con un camino directo al WhatsApp",
-      intro: "Hicimos la página web de Crotona Pizza & Café, una pizzería con terraza en Chapalita, Guadalajara: desde el análisis y la identidad digital hasta el dominio y la publicación.",
+      intro:
+        "Hicimos la página web de Crotona Pizza & Café, una pizzería con terraza en Chapalita, Guadalajara: desde el análisis y la identidad digital hasta el dominio y la publicación.",
       challengeLabel: "El reto",
-      challenge: "El negocio llevaba tiempo sin página web. Quien lo buscaba en internet no encontraba su horario, su ubicación ni su carta, y su mejor gancho, la comida del día que no aparece en el menú, solo lo conocían los clientes de siempre.",
+      challenge:
+        "El negocio llevaba tiempo sin página web. Quien lo buscaba en internet no encontraba su horario, su ubicación ni su carta, y su mejor gancho, la comida del día que no aparece en el menú, solo lo conocían los clientes de siempre.",
       solutionLabel: "Lo que construimos",
-      solution: "Una página única, estática y rápida, pensada para que el visitante escriba por WhatsApp y llegue al local:",
+      solution:
+        "Una página única, estática y rápida, pensada para que el visitante escriba por WhatsApp y llegue al local:",
       features: [
         "Botones de WhatsApp con el mensaje ya escrito, uno distinto por botón para saber de dónde llega cada chat.",
-        "Carta, galería de la terraza, mapa y horario con aviso de \"abierto ahora\" calculado con la hora de Guadalajara.",
+        'Carta, galería de la terraza, mapa y horario con aviso de "abierto ahora" calculado con la hora de Guadalajara.',
         "SEO local: metadatos, datos estructurados de restaurante con horario y sitemap, en su propio dominio crotona.mx.",
         "Logo vectorizado a partir del original, íconos, imagen para redes y guía de identidad.",
       ],
       resultLabel: "El resultado",
-      result: "Crotona vuelve a tener su propia página web, con un camino directo de la búsqueda al WhatsApp. El proyecto se liquidó a precio normal, sin promociones, así que el código fuente es del cliente.",
+      result:
+        "Crotona vuelve a tener su propia página web, con un camino directo de la búsqueda al WhatsApp. El proyecto se liquidó a precio normal, sin promociones, así que el código fuente es del cliente.",
       stackLabel: "Tecnologías",
       linkLabel: "Visitar crotona.mx",
       images: {
@@ -491,20 +534,24 @@ export default {
     eclipse: {
       eyebrow: "Caso real",
       title: "Eclipse: psicología y chamanismo, de la búsqueda en Google al WhatsApp",
-      intro: "Hicimos la página web de Eclipse, el espacio de psicología y chamanismo de Carlos en Ciudad Granja, Zapopan: desde la identidad de marca hasta el dominio y la publicación.",
+      intro:
+        "Hicimos la página web de Eclipse, el espacio de psicología y chamanismo de Carlos en Ciudad Granja, Zapopan: desde la identidad de marca hasta el dominio y la publicación.",
       challengeLabel: "El reto",
-      challenge: "Carlos necesitaba que quien busca psicología o terapias alternativas en Google lo encontrara y pudiera escribirle directo. Sus servicios son muy distintos entre sí, se ofrecen en persona y en línea, y había que explicarlos con calma sin perder el camino al WhatsApp.",
+      challenge:
+        "Carlos necesitaba que quien busca psicología o terapias alternativas en Google lo encontrara y pudiera escribirle directo. Sus servicios son muy distintos entre sí, se ofrecen en persona y en línea, y había que explicarlos con calma sin perder el camino al WhatsApp.",
       solutionLabel: "Lo que construimos",
-      solution: "Un sitio estático y rápido, con identidad propia, pensado para generar confianza y llevar al visitante a WhatsApp:",
+      solution:
+        "Un sitio estático y rápido, con identidad propia, pensado para generar confianza y llevar al visitante a WhatsApp:",
       features: [
         "Servicios de psicología, chamanismo, Reiki y ceremonias, en modalidad presencial y en línea, con preguntas frecuentes y testimonios.",
-        "La sección \"Quién te acompaña\" y una página sobre Carlos para conocerlo antes de escribirle.",
+        'La sección "Quién te acompaña" y una página sobre Carlos para conocerlo antes de escribirle.',
         "Dos videos en una ventana con marco dorado animado, y botones de WhatsApp en cada paso.",
         "SEO por página: metadatos, datos estructurados, imagen para compartir en cada página y su propio dominio eclipse-psch.com.",
         "Kit de identidad: logo, paleta dorada y azul noche, 15 íconos de servicios hechos a la medida y tipografías Prata y Manrope.",
       ],
       resultLabel: "El resultado",
-      result: "Eclipse ya está en línea en su propio dominio, con sus servicios y sus videos en un solo lugar y un camino directo de la búsqueda al WhatsApp. Se entregó en diciembre de 2026 con 30 días de garantía.",
+      result:
+        "Eclipse ya está en línea en su propio dominio, con sus servicios y sus videos en un solo lugar y un camino directo de la búsqueda al WhatsApp. Se entregó en diciembre de 2026 con 30 días de garantía.",
       stackLabel: "Tecnologías",
       linkLabel: "Visitar eclipse-psch.com",
       images: {
@@ -515,9 +562,11 @@ export default {
     giftTree: {
       eyebrow: "Proyecto propio",
       title: "GiftTree: un arbolito de Navidad en 3D lleno de buenos deseos",
-      intro: "Creamos GiftTree, una aplicación web para armar tu propio árbol de Navidad en 3D, compartirlo y recibir regalos de tus amigos que se abren hasta Navidad.",
+      intro:
+        "Creamos GiftTree, una aplicación web para armar tu propio árbol de Navidad en 3D, compartirlo y recibir regalos de tus amigos que se abren hasta Navidad.",
       challengeLabel: "El reto",
-      challenge: "Queríamos una forma distinta de mandar buenos deseos en diciembre: algo visual y divertido, que funcionara desde cualquier celular sin descargar nada ni crear una cuenta, y que guardara la sorpresa hasta el 25 de diciembre.",
+      challenge:
+        "Queríamos una forma distinta de mandar buenos deseos en diciembre: algo visual y divertido, que funcionara desde cualquier celular sin descargar nada ni crear una cuenta, y que guardara la sorpresa hasta el 25 de diciembre.",
       solutionLabel: "Lo que construimos",
       solution: "Una aplicación web con una escena 3D en el navegador y datos protegidos en el servidor:",
       features: [
@@ -528,7 +577,8 @@ export default {
         "Español e inglés, e imagen para compartir generada para cada árbol.",
       ],
       resultLabel: "El resultado",
-      result: "GiftTree está en línea desde diciembre de 2026 en gift-tree.gcatcode.com. Es gratis: crea tu arbolito y compártelo antes de Navidad.",
+      result:
+        "GiftTree está en línea desde diciembre de 2026 en gift-tree.gcatcode.com. Es gratis: crea tu arbolito y compártelo antes de Navidad.",
       stackLabel: "Tecnologías",
       linkLabel: "Visitar gift-tree.gcatcode.com",
       images: {
@@ -546,11 +596,13 @@ export default {
   legal: {
     updatedLabel: "Última actualización:",
     updatedDate: "28 de octubre de 2026",
-    prevailNote: "Este documento también está disponible en inglés. En caso de discrepancia entre versiones, prevalece la versión en español.",
+    prevailNote:
+      "Este documento también está disponible en inglés. En caso de discrepancia entre versiones, prevalece la versión en español.",
     backHome: "Volver al inicio",
     terms: {
       heading: "Términos y condiciones",
-      intro: "Estos términos y condiciones regulan la contratación de los servicios que se ofrecen bajo la marca {brand}. Al solicitar o contratar cualquiera de nuestros servicios, aceptas estos términos.",
+      intro:
+        "Estos términos y condiciones regulan la contratación de los servicios que se ofrecen bajo la marca {brand}. Al solicitar o contratar cualquiera de nuestros servicios, aceptas estos términos.",
       sections: [
         {
           title: "Identificación del proveedor",
@@ -769,9 +821,7 @@ export default {
         },
         {
           title: "Contacto",
-          blocks: [
-            "Para cualquier duda sobre estos términos, escríbenos a {email} o por WhatsApp al {phone}.",
-          ],
+          blocks: ["Para cualquier duda sobre estos términos, escríbenos a {email} o por WhatsApp al {phone}."],
         },
         {
           title: "Legislación aplicable y jurisdicción",
@@ -785,7 +835,8 @@ export default {
     },
     privacy: {
       heading: "Aviso de privacidad",
-      intro: "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025, te informamos cómo tratamos tus datos personales.",
+      intro:
+        "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025, te informamos cómo tratamos tus datos personales.",
       sections: [
         {
           title: "Responsable",
@@ -870,9 +921,7 @@ export default {
         },
         {
           title: "Uso de cookies y tecnologías de rastreo",
-          blocks: [
-            "Este sitio no utiliza cookies, herramientas de analítica ni otras tecnologías de rastreo.",
-          ],
+          blocks: ["Este sitio no utiliza cookies, herramientas de analítica ni otras tecnologías de rastreo."],
         },
         {
           title: "Cambios al aviso de privacidad",

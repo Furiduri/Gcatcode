@@ -27,17 +27,26 @@ const items = [
 ---
 
 <Section id={id} labelledby={headingId} narrow>
-  <SectionHeading id={headingId} class="mb-8">{copy.title}</SectionHeading>
+  <SectionHeading id={headingId} class="mb-8">
+    {copy.title}
+  </SectionHeading>
   <div class="flex flex-col gap-4">
     {items.map(({ item, link }) => (
       <Card as="details" padded={false} class="group">
         <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-heading text-lg font-bold text-zinc-50 [&::-webkit-details-marker]:hidden">
           {item.question}
-          <Icon name="chevronDown" class="h-5 w-5 shrink-0 text-brand-neon transition-transform group-open:rotate-180" />
+          <Icon
+            name="chevronDown"
+            class="h-5 w-5 shrink-0 text-brand-neon transition-transform group-open:rotate-180"
+          />
         </summary>
         <div class="px-6 pb-6 text-zinc-300">
           <p class="m-0">{item.answer}</p>
-          {link && <TextLink href={link.href} class="mt-3 inline-block">{link.label}</TextLink>}
+          {link && (
+            <TextLink href={link.href} class="mt-3 inline-block">
+              {link.label}
+            </TextLink>
+          )}
         </div>
       </Card>
     ))}

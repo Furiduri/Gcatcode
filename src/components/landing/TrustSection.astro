@@ -24,7 +24,9 @@ const { copy, privacyHref, termsHref } = Astro.props;
     <Card as="li" interactive>
       <IconBadge name="shield" class="mb-4" />
       <h3 class="text-xl">{copy.privacy.title}</h3>
-      <p class="m-0 text-zinc-300">{copy.privacy.text} <TextLink href={privacyHref}>{copy.privacy.linkLabel}</TextLink>.</p>
+      <p class="m-0 text-zinc-300">
+        {copy.privacy.text} <TextLink href={privacyHref}>{copy.privacy.linkLabel}</TextLink>.
+      </p>
     </Card>
     <Card as="li" interactive>
       <IconBadge name="eye" class="mb-4" />

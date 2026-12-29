@@ -43,17 +43,19 @@ const leadLinks: NavLink[] = isLanding
 const freeCallUrl = whatsappUrl(format(t.landing.whatsappMessages.freeCall, businessPlaceholders));
 ---
 
-<header
-  class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-white/10 py-4 transition-all"
->
+<header class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-white/10 py-4 transition-all">
   <div class="container flex justify-between items-center gap-2 sm:gap-4">
     {isLanding ? (
       <BrandLink href={landingUrl} label={t.nav.brandHome} logoAlt="" logoSize={44}>
-        <span>G<GradientText>Catcode</GradientText></span>
+        <span>
+          G<GradientText>Catcode</GradientText>
+        </span>
       </BrandLink>
     ) : (
       <BrandLink href={getLocalizedUrl(currentLocale, "cv")} logoAlt="" logoSize={44}>
-        <span class="whitespace-nowrap">Jorge <GradientText>Perez</GradientText></span>
+        <span class="whitespace-nowrap">
+          Jorge <GradientText>Perez</GradientText>
+        </span>
       </BrandLink>
     )}
     <nav aria-label={t.nav.mainNav} class:list={["hidden", isLanding ? "lg:block" : "md:block"]}>
@@ -66,17 +68,24 @@ const freeCallUrl = whatsappUrl(format(t.landing.whatsappMessages.freeCall, busi
               class:list={[
                 "whitespace-nowrap font-semibold hover:text-brand-base transition-colors",
                 current ? "text-brand-neon" : "text-zinc-100",
-              ]}>{label}</a>
+              ]}
+            >
+              {label}
+            </a>
           </li>
         ))}
       </ul>
     </nav>
     <div class="flex items-center gap-2 sm:gap-3">
       <!-- Below 375px there is no room for the switcher: it moves to the menu. -->
-      <div class="max-[374px]:hidden"><LanguageSwitcher /></div>
+      <div class="max-[374px]:hidden">
+        <LanguageSwitcher />
+      </div>
       {isLanding && (
         <span class="hidden sm:inline-flex">
-          <Button href={freeCallUrl} size="sm" newTabLabel={t.landing.newTabNote}>{t.nav.contactCta}</Button>
+          <Button href={freeCallUrl} size="sm" newTabLabel={t.landing.newTabNote}>
+            {t.nav.contactCta}
+          </Button>
         </span>
       )}
       <MobileMenu
@@ -86,8 +95,14 @@ const freeCallUrl = whatsappUrl(format(t.landing.whatsappMessages.freeCall, busi
         class={isLanding ? "lg:hidden" : "md:hidden"}
       >
         <div class="mt-4 flex flex-col items-start gap-4 sm:hidden">
-          {isLanding && <Button href={freeCallUrl} newTabLabel={t.landing.newTabNote} class="w-full">{t.nav.contactCta}</Button>}
-          <div class="min-[375px]:hidden"><LanguageSwitcher /></div>
+          {isLanding && (
+            <Button href={freeCallUrl} newTabLabel={t.landing.newTabNote} class="w-full">
+              {t.nav.contactCta}
+            </Button>
+          )}
+          <div class="min-[375px]:hidden">
+            <LanguageSwitcher />
+          </div>
         </div>
       </MobileMenu>
     </div>

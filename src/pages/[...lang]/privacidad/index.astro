@@ -19,10 +19,7 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 
-<Layout
-  title={t.meta.privacy.title}
-  description={format(t.meta.privacy.description, businessPlaceholders)}
->
+<Layout title={t.meta.privacy.title} description={format(t.meta.privacy.description, businessPlaceholders)}>
   <Header variant="landing" />
 
   <main class="pt-32 pb-8 container">

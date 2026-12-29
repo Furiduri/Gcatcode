@@ -8,9 +8,7 @@ describe("findMissingPaths", () => {
   });
 
   it("reports a missing nested key with its full path", () => {
-    expect(findMissingPaths({ hero: { title: "x", lead: "y" } }, { hero: { title: "x" } }, "")).toEqual([
-      "hero.lead",
-    ]);
+    expect(findMissingPaths({ hero: { title: "x", lead: "y" } }, { hero: { title: "x" } }, "")).toEqual(["hero.lead"]);
   });
 
   it("reports arrays of different length", () => {

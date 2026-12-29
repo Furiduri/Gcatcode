@@ -1,0 +1,18 @@
+# Generated or vendored.
+dist/
+.astro/
+node_modules/
+package-lock.json
+skills-lock.json
+.agents/
+
+# Agent configuration.
+.claude/
+
+# Prose is not reformatted: accepted ADRs are immutable, CV.md belongs to the
+# owner, and rewrapping tables only adds noise to reviews.
+*.md
+
+# Print templates of the document generators: filled in by Python, not part of
+# the site build.
+tools/

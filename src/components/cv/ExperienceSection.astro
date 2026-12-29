@@ -23,7 +23,9 @@ const headingId = `${id}-title`;
 
 <Section id={id} labelledby={headingId} spacing="compact">
   <Card>
-    <SectionHeading id={headingId} accent={false}><GradientText>{title}</GradientText></SectionHeading>
+    <SectionHeading id={headingId} accent={false}>
+      <GradientText>{title}</GradientText>
+    </SectionHeading>
     <div class="mt-8 flex flex-col gap-8 pb-8">
       {jobs.map((job, index) => (
         <Fragment>
@@ -34,7 +36,9 @@ const headingId = `${id}-title`;
             </h3>
             <p class="mb-2 font-semibold text-zinc-50">{job.role}</p>
             <ul class="list-disc space-y-2 pl-5 text-zinc-300">
-              {job.bullets.map((bullet) => <li>{bullet}</li>)}
+              {job.bullets.map((bullet) => (
+                <li>{bullet}</li>
+              ))}
             </ul>
           </div>
         </Fragment>

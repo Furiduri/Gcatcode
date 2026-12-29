@@ -14,14 +14,33 @@ interface Props {
 const { lang, lead, on, authors, source } = Astro.props;
 
 let authorIndex = 0;
-const parts = new Intl.ListFormat(lang, { type: "conjunction" })
+const authorParts = new Intl.ListFormat(lang, { type: "conjunction" })
   .formatToParts(authors.map((author) => author.name))
-  .map((part) => (part.type === "element" ? { text: part.value, url: authors[authorIndex++]?.url } : { text: part.value }));
-const linkClass = "text-zinc-200 underline underline-offset-2 hover:text-brand-neon";
+  .map((part) => ({ text: part.value, url: part.type === "element" ? authors[authorIndex++]?.url : undefined }));
+
+// The whole sentence is data, spaces included: written as markup, the formatter
+// adds spaces before the commas and the final period.
+const parts = [
+  { text: `${lead} ` },
+  ...authorParts,
+  { text: ` ${on} ` },
+  { text: source.name, url: source.url },
+  { text: "." },
+];
 ---
 
 <p class="mb-0 mt-6 text-center text-sm text-zinc-300">
-  {lead}{" "}
-  {parts.map(({ text, url }) => (url ? <a href={url} target="_blank" rel="noopener" class={linkClass}>{text}</a> : text))}{" "}
-  {on} <a href={source.url} target="_blank" rel="noopener" class={linkClass}>{source.name}</a>.
+  {parts.map((part) =>
+    "url" in part && part.url ? (
+      <a
+        href={part.url}
+        target="_blank"
+        rel="noopener"
+        class="text-zinc-200 underline underline-offset-2 hover:text-brand-neon"
+        set:text={part.text}
+      />
+    ) : (
+      part.text
+    ),
+  )}
 </p>

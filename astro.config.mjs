@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig } from "astro/config";
 
 import sitemap from "@astrojs/sitemap";
 
@@ -15,23 +15,23 @@ export default defineConfig({
     defaultLocale,
     locales,
     routing: {
-      prefixDefaultLocale: false
-    }
+      prefixDefaultLocale: false,
+    },
   },
 
   // Landing photos are downloaded and optimized at build time, so visitors
   // never request images.unsplash.com.
   image: {
-    domains: ["images.unsplash.com"]
+    domains: ["images.unsplash.com"],
   },
 
   integrations: [
     sitemap({
-      i18n: { defaultLocale, locales: hreflangByLocale }
-    })
+      i18n: { defaultLocale, locales: hreflangByLocale },
+    }),
   ],
 
   vite: {
-    plugins: [tailwindcss()]
-  }
+    plugins: [tailwindcss()],
+  },
 });

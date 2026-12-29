@@ -1,7 +1,7 @@
 name: Bug
 description: Something that does not work as expected.
-title: 'fix(<scope>): <summary>'
-labels: ['type:fix']
+title: "fix(<scope>): <summary>"
+labels: ["type:fix"]
 body:
   - type: textarea
     id: actual

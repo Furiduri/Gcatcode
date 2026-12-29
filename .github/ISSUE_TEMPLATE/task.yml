@@ -1,6 +1,6 @@
 name: Task
 description: Docs, refactor, tests, tooling, CI or performance work with no visible behavior change.
-title: '<type>(<scope>): <summary>'
+title: "<type>(<scope>): <summary>"
 body:
   - type: dropdown
     id: type

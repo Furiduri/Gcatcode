@@ -26,8 +26,7 @@ const { copy, name, avatarSrc, experienceHref, contactHref, socialLinks } = Astr
         <div
           aria-hidden="true"
           class="absolute -inset-1 rounded-full bg-gradient-to-r from-brand-base to-brand-neon opacity-25 blur transition duration-1000 group-hover:opacity-50 group-hover:duration-200"
-        >
-        </div>
+        ></div>
         <div class="relative flex h-40 w-40 items-center justify-center overflow-hidden rounded-full border-4 border-zinc-900 bg-zinc-800 p-4 shadow-2xl md:h-48 md:w-48">
           <img src={avatarSrc} alt={copy.avatarAlt} class="h-full w-full object-contain" />
         </div>
@@ -36,7 +35,8 @@ const { copy, name, avatarSrc, experienceHref, contactHref, socialLinks } = Astr
       <div>
         <p class="mb-4 font-heading font-semibold text-brand-neon">{copy.greeting}</p>
         <h1 id="cv-hero-title">
-          {name.given} <br /><GradientText>{name.family}</GradientText>
+          {name.given} <br />
+          <GradientText>{name.family}</GradientText>
         </h1>
         <h2 class="mb-6 mt-4 text-2xl text-zinc-300 md:text-3xl">{copy.headline}</h2>
         <p class="mb-10 max-w-[700px] text-lg leading-relaxed text-zinc-300">
@@ -44,7 +44,9 @@ const { copy, name, avatarSrc, experienceHref, contactHref, socialLinks } = Astr
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4 md:justify-start">
           <Button href={experienceHref}>{copy.viewExperience}</Button>
-          <Button href={contactHref} variant="secondary" external>{copy.contact}</Button>
+          <Button href={contactHref} variant="secondary" external>
+            {copy.contact}
+          </Button>
           <SocialLinks links={socialLinks} class="text-zinc-400 md:ml-4" />
         </div>
       </div>

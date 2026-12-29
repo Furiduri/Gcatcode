@@ -86,8 +86,16 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
       style={`--tile-basis: ${tileBasis(item)}`}
       class="tile group relative min-w-0 scroll-mt-24 bg-zinc-950"
     >
-      <a href={item.href} class="tile-summary flex h-full flex-col text-inherit no-underline hover:text-inherit hover:drop-shadow-none">
-        <div class:list={["relative overflow-hidden border-b border-brand-base/20 bg-zinc-950", item.image ? "h-52 lg:h-72" : "h-40 lg:h-52"]}>
+      <a
+        href={item.href}
+        class="tile-summary flex h-full flex-col text-inherit no-underline hover:text-inherit hover:drop-shadow-none"
+      >
+        <div
+          class:list={[
+            "relative overflow-hidden border-b border-brand-base/20 bg-zinc-950",
+            item.image ? "h-52 lg:h-72" : "h-40 lg:h-52",
+          ]}
+        >
           {item.image ? (
             <Image
               src={item.image.src}
@@ -97,15 +105,25 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
               class="h-full w-full object-cover object-top opacity-80 transition-opacity duration-300 group-hover:opacity-100"
             />
           ) : (
-            <pre aria-hidden="true" class="rain m-0 h-full overflow-hidden p-4 font-mono text-sm leading-6 text-brand-base/40 transition-colors duration-300 group-hover:text-brand-neon/60">{glyphRain(item.id)}</pre>
+            <pre
+              aria-hidden="true"
+              class="rain m-0 h-full overflow-hidden p-4 font-mono text-sm leading-6 text-brand-base/40 transition-colors duration-300 group-hover:text-brand-neon/60"
+            >{glyphRain(item.id)}</pre>
           )}
           <span aria-hidden="true" class="scanlines pointer-events-none absolute inset-0"></span>
         </div>
         <div class="flex flex-1 flex-col p-5">
-          <Heading id={`${item.id}-tile-title`} class="mb-3 text-xl transition-colors duration-300 group-hover:text-brand-neon">{item.title}</Heading>
+          <Heading
+            id={`${item.id}-tile-title`}
+            class="mb-3 text-xl transition-colors duration-300 group-hover:text-brand-neon"
+          >
+            {item.title}
+          </Heading>
           <ul class="m-0 mt-auto flex list-none flex-wrap gap-2 p-0">
             {item.tags.map((tag) => (
-              <li class="rounded-full border border-brand-base/20 bg-brand-base/10 px-3 py-0.5 text-sm text-brand-neon">{tag}</li>
+              <li class="rounded-full border border-brand-base/20 bg-brand-base/10 px-3 py-0.5 text-sm text-brand-neon">
+                {tag}
+              </li>
             ))}
           </ul>
         </div>
@@ -148,7 +166,9 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
                   <p class="mb-6 text-zinc-300">{item.detail.copy.result}</p>
                   <h4 class="mb-2 text-sm text-zinc-300">{item.detail.copy.stackLabel}</h4>
                   <div class="flex flex-wrap gap-2">
-                    {item.detail.study.stack.map((tech) => <TechPill name={tech} />)}
+                    {item.detail.study.stack.map((tech) => (
+                      <TechPill name={tech} />
+                    ))}
                   </div>
                 </Card>
               </div>
@@ -159,15 +179,21 @@ const tileBasis = (item: MosaicItem) => (layout === "teaser" || !item.image ? "3
               <p class="mb-6 text-lg text-zinc-300">{item.detail.description}</p>
               <ul class="m-0 mb-8 flex list-none flex-wrap gap-2 p-0">
                 {item.tags.map((tag) => (
-                  <li class="rounded-full border border-brand-base/20 bg-brand-base/10 px-3 py-0.5 text-sm text-brand-neon">{tag}</li>
+                  <li class="rounded-full border border-brand-base/20 bg-brand-base/10 px-3 py-0.5 text-sm text-brand-neon">
+                    {tag}
+                  </li>
                 ))}
               </ul>
-              <Button href={item.detail.link} variant="secondary" icon="external" external>{item.detail.linkLabel}</Button>
+              <Button href={item.detail.link} variant="secondary" icon="external" external>
+                {item.detail.linkLabel}
+              </Button>
             </div>
           )}
           {backLabel && (
             <p class="mb-0 mt-10">
-              <a href={`#${id}`} class="font-semibold">{backLabel}</a>
+              <a href={`#${id}`} class="font-semibold">
+                {backLabel}
+              </a>
             </p>
           )}
         </div>

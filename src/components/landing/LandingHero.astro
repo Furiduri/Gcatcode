@@ -33,8 +33,12 @@ const { copy, photo, photoAlt, chips, primaryHref, secondaryHref, newTabLabel } 
       </h1>
       <p class="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-zinc-200 md:text-xl lg:mx-0">{copy.subtitle}</p>
       <div class="flex flex-col flex-wrap justify-center gap-4 sm:flex-row lg:justify-start">
-        <Button href={primaryHref} icon="chat" newTabLabel={newTabLabel}>{copy.primaryCta}</Button>
-        <Button href={secondaryHref} variant="secondary">{copy.secondaryCta}</Button>
+        <Button href={primaryHref} icon="chat" newTabLabel={newTabLabel}>
+          {copy.primaryCta}
+        </Button>
+        <Button href={secondaryHref} variant="secondary">
+          {copy.secondaryCta}
+        </Button>
       </div>
       <p class="mx-auto mb-0 mt-6 max-w-2xl text-sm text-zinc-300 lg:mx-0">{copy.note}</p>
     </div>
@@ -50,7 +54,13 @@ const { copy, photo, photoAlt, chips, primaryHref, secondaryHref, newTabLabel } 
         shade
         class="aspect-[4/5]"
       />
-      <Chip icon="chat" tone="solid" title={chips.offer.title} text={chips.offer.text} class="absolute bottom-6 left-3 lg:-left-10 lg:bottom-12" />
+      <Chip
+        icon="chat"
+        tone="solid"
+        title={chips.offer.title}
+        text={chips.offer.text}
+        class="absolute bottom-6 left-3 lg:-left-10 lg:bottom-12"
+      />
       <Chip icon="clock" title={chips.delivery} class="absolute right-3 top-6 max-w-[15rem] lg:-right-6 lg:top-10" />
     </div>
   </div>

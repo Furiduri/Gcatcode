@@ -16,6 +16,8 @@ const headingId = `${id}-title`;
 ---
 
 <Section id={id} labelledby={headingId}>
-  <SectionHeading id={headingId} accent={false} class="mb-8"><GradientText>{title}</GradientText></SectionHeading>
+  <SectionHeading id={headingId} accent={false} class="mb-8">
+    <GradientText>{title}</GradientText>
+  </SectionHeading>
   <ProjectGrid projects={projects} columns={columns} />
 </Section>

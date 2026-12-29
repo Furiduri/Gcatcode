@@ -19,7 +19,12 @@ interface Props {
 const { image, alt, widths, sizes, loading = "lazy", fetchpriority, shade = false, class: className } = Astro.props;
 ---
 
-<div class:list={["relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-2xl shadow-black/50", className]}>
+<div
+  class:list={[
+    "relative overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-2xl shadow-black/50",
+    className,
+  ]}
+>
   <Image
     src={image.src}
     width={image.width}
@@ -31,5 +36,10 @@ const { image, alt, widths, sizes, loading = "lazy", fetchpriority, shade = fals
     fetchpriority={fetchpriority}
     class="absolute inset-0 h-full w-full object-cover"
   />
-  {shade && <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-zinc-950/70 via-transparent to-transparent"></div>}
+  {shade && (
+    <div
+      aria-hidden="true"
+      class="absolute inset-0 bg-gradient-to-t from-zinc-950/70 via-transparent to-transparent"
+    ></div>
+  )}
 </div>

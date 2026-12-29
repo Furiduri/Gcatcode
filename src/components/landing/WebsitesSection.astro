@@ -36,10 +36,16 @@ const headingId = `${id}-title`;
       <p class="mb-3 font-semibold text-zinc-100">{copy.card.includesLabel}</p>
       <CheckList items={copy.card.includes} class="mb-6 grid gap-2 text-zinc-100 sm:grid-cols-2 sm:space-y-0" />
       <ul class="mb-8 list-disc space-y-1 pl-5 text-sm text-zinc-300 marker:text-brand-neon">
-        {copy.card.notes.map((note) => <li>{note}</li>)}
-        <li><TextLink href={termsHref}>{copy.card.termsLink}</TextLink></li>
+        {copy.card.notes.map((note) => (
+          <li>{note}</li>
+        ))}
+        <li>
+          <TextLink href={termsHref}>{copy.card.termsLink}</TextLink>
+        </li>
       </ul>
-      <Button href={quoteHref} newTabLabel={newTabLabel} class="mt-auto self-start">{copy.card.cta}</Button>
+      <Button href={quoteHref} newTabLabel={newTabLabel} class="mt-auto self-start">
+        {copy.card.cta}
+      </Button>
     </Card>
   </div>
 </Section>

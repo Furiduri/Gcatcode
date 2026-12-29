@@ -14,7 +14,11 @@ interface Props {
 const { href, label, logoAlt, logoSize } = Astro.props;
 ---
 
-<a href={href} aria-label={label} class="font-heading font-black text-2xl text-zinc-100 flex items-center gap-2 hover:no-underline">
+<a
+  href={href}
+  aria-label={label}
+  class="font-heading font-black text-2xl text-zinc-100 flex items-center gap-2 hover:no-underline"
+>
   <img src={logoImage.src} alt={logoAlt} width={logoSize} height={logoSize} />
   <slot />
 </a>
