@@ -26,7 +26,8 @@ const t = useTranslations(lang);
     <LegalDocument
       document={formatDeep(t.legal.privacy, businessPlaceholders)}
       labels={t.legal}
-      updatedIso={legalLastUpdated}
+      updatedIso={legalLastUpdated.privacy}
+      updatedDate={t.legal.updatedDate.privacy}
       homeHref={getLocalizedUrl(lang)}
     />
   </main>

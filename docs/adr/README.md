@@ -32,6 +32,7 @@ principal: **un ADR aceptado no se edita, se supera con uno nuevo.**
 | [0019](0019-fotos-de-la-landing-en-el-repositorio.md) | Recursos servidos desde el propio sitio, con las fotos en el repositorio | Aceptada | 2026-12-29 |
 | [0020](0020-idiomas-con-diccionarios-tipados.md) | Idiomas con diccionarios tipados y español por defecto | Aceptada | 2026-12-29 |
 | [0021](0021-hosting-en-firebase-con-vista-previa.md) | Hosting en Firebase con vista previa por PR | Aceptada | 2026-12-29 |
+| [0022](0022-analitica-de-cloudflare.md) | Analítica de visitas con Cloudflare Web Analytics | Aceptada | 2026-12-29 |
 
 ## Pendientes
 

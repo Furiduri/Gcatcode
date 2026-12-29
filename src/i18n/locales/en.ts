@@ -591,7 +591,7 @@ export default {
   },
   legal: {
     updatedLabel: "Last updated:",
-    updatedDate: "October 28, 2026",
+    updatedDate: { terms: "October 28, 2026", privacy: "December 29, 2026" },
     prevailNote:
       "This is an English translation of the Spanish original. In case of any discrepancy between versions, the Spanish version prevails.",
     backHome: "Back to home",
@@ -916,8 +916,19 @@ export default {
           ],
         },
         {
-          title: "Cookies and tracking technologies",
-          blocks: ["This site does not use cookies, analytics tools or other tracking technologies."],
+          title: "Cookies and analytics tools",
+          blocks: [
+            "This site does not use cookies.",
+            "We use Cloudflare Web Analytics, a Cloudflare service, to know how many visits the site receives and how fast it loads. When you open a page, your browser sends Cloudflare the following data:",
+            [
+              "The page you visit and the site you came from.",
+              "The country you connect from.",
+              "Your device type, browser and operating system.",
+              "How long the page takes to load.",
+            ],
+            "We view this information as statistics and do not use it to identify you. According to Cloudflare, the service does not use cookies or fingerprint visitors through their IP address or browser.",
+            "If you do not want this data to be sent, you can block JavaScript or use a content blocker in your browser: the site can still be read.",
+          ],
         },
         {
           title: "Changes to this privacy notice",
