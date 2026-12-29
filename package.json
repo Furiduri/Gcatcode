@@ -15,7 +15,7 @@
     "format:check": "prettier --check .",
     "typecheck": "astro check",
     "test": "vitest run",
-    "verify": "npm run lint && npm run typecheck && npm test && npm run build"
+    "verify": "npm run lint && npm run format:check && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",
