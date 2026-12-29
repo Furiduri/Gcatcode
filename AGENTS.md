@@ -80,7 +80,7 @@ Every change follows this sequence (details in `gcatcode-workflow` and `gcatcode
 | `npm run format:check` | Prettier with `prettier-plugin-astro`; `npm run format` fixes it. Markdown and `tools/` are excluded (`.prettierignore`) |
 | `npm run typecheck` | `astro check` against the strict `tsconfig.json` |
 | `npm test` | Vitest (`tests/**/*.test.ts`): dictionary parity helper and `format()` |
-| `npm run build` | Production build, including the dictionary parity guard. Downloads the landing photos at build time, so it can fail on a network timeout (#76) |
+| `npm run build` | Production build, including the dictionary parity guard. Needs no network: images live in `src/assets/` (ADR-0019) |
 | `npm run dev` | Local preview at `http://localhost:4321/` (`.claude/launch.json`) |
 
 Report every command you ran and every one you did not.

@@ -1,41 +1,40 @@
-// Unsplash photos (Unsplash License) used on the GCatcode landing. Astro
-// downloads and optimizes them at build time and serves them from the site, so
-// visitors never request images.unsplash.com. Alt text lives in the
-// dictionaries (`landing.images`); the background photo is decorative.
+import type { ImageMetadata } from "astro";
+import finalCta from "../assets/landing/final-cta.webp";
+import hero from "../assets/landing/hero.webp";
+import method from "../assets/landing/method.webp";
+import problem from "../assets/landing/problem.webp";
+import services from "../assets/landing/services.webp";
 
+// Unsplash photos (Unsplash License) used on the GCatcode landing. They live in
+// the repository, already cropped and saved as WebP, so the build needs no
+// network and visitors never request images.unsplash.com (ADR-0019). Alt text
+// lives in the dictionaries (`landing.images`); the final CTA photo is
+// decorative.
+//
+// To replace one: save it cropped as WebP (quality 80) in src/assets/landing/
+// and update its author. Astro makes the responsive sizes.
 export interface LandingPhoto {
-  src: string;
-  width: number;
-  height: number;
+  image: ImageMetadata;
   author: string;
   authorUrl: string;
 }
 
 const referral = "?utm_source=gcatcode&utm_medium=referral";
 
-function unsplashPhoto(
-  photo: string,
-  width: number,
-  height: number,
-  author: string,
-  username: string,
-  crop = "entropy",
-): LandingPhoto {
+function unsplashPhoto(image: ImageMetadata, author: string, username: string): LandingPhoto {
   return {
-    src: `https://images.unsplash.com/${photo}?w=${width}&h=${height}&fit=crop&crop=${crop}&fm=jpg&q=80`,
-    width,
-    height,
+    image,
     author,
     authorUrl: `https://unsplash.com/@${username}${referral}`,
   };
 }
 
 export const landingPhotos = {
-  hero: unsplashPhoto("photo-1767327142313-4a5f0f13ec9b", 1200, 1500, "Kaden Taylor", "kaden_t", "faces"),
-  problem: unsplashPhoto("photo-1630561535290-24c621d6b463", 1600, 1200, "Nick Sorockin", "rubtsovskcat"),
-  services: unsplashPhoto("photo-1556745753-b2904692b3cd", 1200, 1500, "Patrick Tomasso", "impatrickt", "faces"),
-  method: unsplashPhoto("photo-1590402494587-44b71d7772f6", 1600, 1200, "airfocus", "airfocus"),
-  finalCta: unsplashPhoto("photo-1709066946896-83229cd579a4", 2400, 1200, "Sergio Rodríguez", "sergiordgz"),
+  hero: unsplashPhoto(hero, "Kaden Taylor", "kaden_t"),
+  problem: unsplashPhoto(problem, "Nick Sorockin", "rubtsovskcat"),
+  services: unsplashPhoto(services, "Patrick Tomasso", "impatrickt"),
+  method: unsplashPhoto(method, "airfocus", "airfocus"),
+  finalCta: unsplashPhoto(finalCta, "Sergio Rodríguez", "sergiordgz"),
 } satisfies Record<string, LandingPhoto>;
 
 export const unsplashUrl = `https://unsplash.com/${referral}`;

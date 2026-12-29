@@ -12,7 +12,7 @@ principal: **un ADR aceptado no se edita, se supera con uno nuevo.**
 | --- | --- | --- | --- |
 | [0000](0000-proceso-de-adr.md) | Proceso de registro de decisiones de arquitectura | Aceptada | 2026-10-02 |
 | [0001](0001-arquitectura-modular-de-componentes.md) | Arquitectura modular de componentes | Aceptada | 2026-10-02 |
-| [0002](0002-recursos-servidos-desde-el-propio-sitio.md) | Recursos servidos desde el propio sitio | Aceptada | 2026-10-03 |
+| [0002](0002-recursos-servidos-desde-el-propio-sitio.md) | Recursos servidos desde el propio sitio | Superada por ADR-0019 | 2026-10-03 |
 | [0003](0003-precios-publicados-con-iva-incluido.md) | Precios publicados con IVA incluido | Aceptada | 2026-10-06 |
 | [0004](0004-alcance-de-la-tarifa-de-asesoria.md) | Alcance de la tarifa de asesoría | Aceptada | 2026-10-06 |
 | [0005](0005-pago-y-agenda-de-sesiones-de-asesoria.md) | Pago y agenda de las sesiones de asesoría | Aceptada | 2026-10-06 |
@@ -29,6 +29,7 @@ principal: **un ADR aceptado no se edita, se supera con uno nuevo.**
 | [0016](0016-codigo-fuente-de-paginas-web-estaticas.md) | Código fuente de las páginas web estáticas | Superada por ADR-0018 | 2026-10-27 |
 | [0017](0017-precio-pago-y-promociones-de-paginas-web-estaticas.md) | Precio, pago y promociones de las páginas web estáticas | Aceptada | 2026-10-28 |
 | [0018](0018-codigo-fuente-de-paginas-web-estaticas-y-promociones.md) | Código fuente de las páginas web estáticas y de los proyectos con promoción | Aceptada | 2026-10-28 |
+| [0019](0019-fotos-de-la-landing-en-el-repositorio.md) | Recursos servidos desde el propio sitio, con las fotos en el repositorio | Aceptada | 2026-12-29 |
 
 ## Pendientes
 
