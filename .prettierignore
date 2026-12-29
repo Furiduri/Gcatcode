@@ -1,10 +1,8 @@
-# Generated or vendored.
+# Generated.
 dist/
 .astro/
 node_modules/
 package-lock.json
-skills-lock.json
-.agents/
 
 # Agent configuration.
 .claude/
