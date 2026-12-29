@@ -12,7 +12,7 @@ export default {
     },
     academy: {
       title: "Academy: aprende con nosotros | GCatcode",
-      description: "Aprende gratis y paso a paso. Empieza por FDE Academy: cómo se le vende software a una empresa, explicado para ingenieros, con ejercicios y un simulador.",
+      description: "Aprende un tema paso a paso con sitios interactivos y gratuitos de GCatcode: explicaciones, casos y ejercicios para practicar, sin registro.",
     },
     landing: {
       title: "GCatcode | Páginas web en Guadalajara para crecer tu negocio",
@@ -143,33 +143,15 @@ export default {
   academy: {
     title: "Academy",
     intro: "Temas que quisimos entender a fondo, explicados paso a paso para que tú también los aprendas. Gratis y sin registro.",
+    openLabel: "Empezar con {name}",
     sites: {
       fdeAcademy: {
         title: "Aprende cómo se le vende software a una empresa",
-        description: "FDE Academy es para ingenieros que trabajan cerca del cliente, o que quieren hacerlo. Empieza por el principio o por la pregunta que todavía no sepas responder.",
-        startLabel: "Empezar el primer módulo",
-        practice: { lead: "¿Prefieres aprender decidiendo?", linkLabel: "Lleva tú la venta en el simulador" },
-        modules: {
-          role: {
-            question: "¿Qué hace un Forward Deployed Engineer que no hace un consultor?",
-            answer: "Conoce el rol, en qué momento de la venta entra y cómo se mide su trabajo.",
-          },
-          prospecting: {
-            question: "¿A qué empresa le escribirías primero, y por qué?",
-            answer: "Aprende a elegir a quién buscar y a calcular cuántos contactos necesitas.",
-          },
-          revops: {
-            question: "¿Quién cuida el ingreso después de la firma?",
-            answer: "Distingue Sales Ops de RevOps y lee las métricas que mueven decisiones.",
-          },
-          meddpicc: {
-            question: "¿Qué sabes de tu cliente y qué solo supones?",
-            answer: "Usa las ocho preguntas de MEDDPICC para ver qué te falta averiguar.",
-          },
-          pilot: {
-            question: "¿Por qué un buen piloto puede quedarse sin contrato?",
-            answer: "Acuerda qué es el éxito antes de programar y arma el caso de negocio.",
-          },
+        description: "Para ingenieros que trabajan cerca del cliente, o que quieren hacerlo. Sigue una venta completa, con ejercicios y un simulador donde decides tú.",
+        questions: {
+          role: "¿Qué hace un Forward Deployed Engineer que no hace un consultor?",
+          meddpicc: "¿Qué sabes de tu cliente y qué solo supones?",
+          pilot: "¿Por qué un buen piloto puede quedarse sin contrato?",
         },
       },
     },

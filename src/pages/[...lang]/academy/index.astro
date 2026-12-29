@@ -1,16 +1,16 @@
 ---
-// Academy page: the learning sites. Container only (ADR-0001): it joins the
-// site data with the dictionary and composes the list.
+// Academy page: the catalog of learning sites. Container only (ADR-0001): it joins the
+// site data with the dictionary and composes the catalog.
 import Layout from "../../../layouts/Layout.astro";
 import Header from "../../../components/Header.astro";
 import SiteAnnouncement from "../../../components/SiteAnnouncement.astro";
 import Footer from "../../../components/Footer.astro";
-import AcademySites from "../../../components/academy/AcademySites.astro";
+import AcademyCatalog from "../../../components/academy/AcademyCatalog.astro";
 import PageHeader from "../../../components/ui/PageHeader.astro";
 import Section from "../../../components/ui/Section.astro";
 import { academySiteIds, academySites } from "../../../data/academy";
 import type { Locale } from "../../../i18n/config";
-import { getLocaleStaticPaths, getLocalizedUrl, useTranslations } from "../../../i18n/utils";
+import { format, getLocaleStaticPaths, getLocalizedUrl, useTranslations } from "../../../i18n/utils";
 
 export function getStaticPaths() {
   return getLocaleStaticPaths();
@@ -23,7 +23,12 @@ interface Props {
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 
-const sites = academySiteIds.map((id) => ({ id, site: academySites[id], copy: t.academy.sites[id] }));
+const sites = academySiteIds.map((id) => ({
+  id,
+  site: academySites[id],
+  copy: t.academy.sites[id],
+  openLabel: format(t.academy.openLabel, { name: academySites[id].name }),
+}));
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -58,7 +63,7 @@ const jsonLd = {
     <SiteAnnouncement />
     <Section labelledby="academy-title">
       <PageHeader id="academy-title" title={t.academy.title} intro={t.academy.intro} />
-      <AcademySites sites={sites} />
+      <AcademyCatalog sites={sites} />
     </Section>
   </main>
 

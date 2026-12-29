@@ -12,7 +12,7 @@ export default {
     },
     academy: {
       title: "Academy: learn with us | GCatcode",
-      description: "Learn for free, step by step. Start with FDE Academy: how software is sold to a company, explained for engineers, with exercises and a simulator. In Spanish.",
+      description: "Learn a topic step by step with free interactive sites by GCatcode: explanations, cases and exercises to practice, no sign-up.",
     },
     landing: {
       title: "GCatcode | Websites in Guadalajara to grow your business",
@@ -143,33 +143,15 @@ export default {
   academy: {
     title: "Academy",
     intro: "Topics we wanted to understand in depth, explained step by step so you can learn them too. Free, no sign-up.",
+    openLabel: "Start with {name}",
     sites: {
       fdeAcademy: {
         title: "Learn how software is sold to a company",
-        description: "FDE Academy is for engineers who work close to the customer, or want to. Start at the beginning, or with the question you cannot answer yet. The lessons are in Spanish.",
-        startLabel: "Start the first module",
-        practice: { lead: "Would you rather learn by deciding?", linkLabel: "Run the sale yourself in the simulator" },
-        modules: {
-          role: {
-            question: "What does a Forward Deployed Engineer do that a consultant does not?",
-            answer: "Get to know the role, when it enters a sale and how its work is measured.",
-          },
-          prospecting: {
-            question: "Which company would you write to first, and why?",
-            answer: "Learn to choose who to look for and to work out how many contacts you need.",
-          },
-          revops: {
-            question: "Who looks after revenue once the contract is signed?",
-            answer: "Tell Sales Ops from RevOps and read the metrics that drive decisions.",
-          },
-          meddpicc: {
-            question: "What do you know about your customer, and what are you assuming?",
-            answer: "Use the eight MEDDPICC questions to see what you still have to find out.",
-          },
-          pilot: {
-            question: "Why can a good pilot end without a contract?",
-            answer: "Agree on what success means before you build, and put the business case together.",
-          },
+        description: "For engineers who work close to the customer, or want to. Follow one complete sale, with exercises and a simulator where you make the decisions. In Spanish.",
+        questions: {
+          role: "What does a Forward Deployed Engineer do that a consultant does not?",
+          meddpicc: "What do you know about your customer, and what are you assuming?",
+          pilot: "Why can a good pilot end without a contract?",
         },
       },
     },

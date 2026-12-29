@@ -1,19 +1,16 @@
 import type { AnnouncementId } from "../data/announcements";
 import type { EducationId } from "../data/education";
 import type { ExperienceId } from "../data/experience";
-import type { AcademyModuleId, AcademySiteId } from "../data/academy";
+import type { AcademyQuestionId, AcademySiteId } from "../data/academy";
 import type { ProjectId } from "../data/projects";
 import type { SkillCategoryId, SkillTermId } from "../data/skills";
 
 // Copy of one Academy learning site: an invitation to study the topic.
-export interface AcademySiteCopy<ModuleId extends string = string> {
+export interface AcademySiteCopy<QuestionId extends string = string> {
   // What the reader will learn, not the name of the site.
   title: string;
   description: string;
-  startLabel: string;
-  practice: { lead: string; linkLabel: string };
-  // The question each module answers and what the reader takes from it.
-  modules: Record<ModuleId, { question: string; answer: string }>;
+  questions: Record<QuestionId, string>;
 }
 
 // A legal document section: each block is a paragraph (string) or a bullet
@@ -245,11 +242,13 @@ export interface Dictionary {
     // Link to a project that has no case study.
     visitLabel: string;
   };
-  // Academy page (/academy): the learning sites.
+  // Academy page (/academy): the catalog of learning sites.
   academy: {
     title: string;
     intro: string;
-    sites: { [Id in AcademySiteId]: AcademySiteCopy<AcademyModuleId<Id>> };
+    // Button that opens a site; {name} is the site name.
+    openLabel: string;
+    sites: { [Id in AcademySiteId]: AcademySiteCopy<AcademyQuestionId<Id>> };
   };
   education: {
     graduatedLabel: string;

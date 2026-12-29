@@ -3,15 +3,20 @@
 // `projects.ts` and are presented by what they teach, not as case studies.
 // Copy lives in the dictionaries under `academy.sites.<id>`. The order is the
 // display order (newest first).
+import type { ImageMetadata } from "astro";
+import fdeAcademyImage from "../assets/academy/fde-academy.png";
+
 export interface AcademySiteData {
   name: string;
   url: string;
   // Language the site is written in (BCP 47).
   language: string;
-  // Modules in study order; paths are relative to `url`.
-  modules: readonly { id: string; path: string }[];
-  // Hands-on exercise offered as another way in.
-  practicePath: string;
+  // The social share image (og:image, 1200x630) of the site home, copied here so
+  // it is served first-party (ADR-0002). Copy it again when the site changes it.
+  image: ImageMetadata;
+  // The few questions the catalog shows, each linked to the page that answers
+  // it; paths are relative to `url`. Three keep the cards even.
+  questions: readonly { id: string; path: string }[];
 }
 
 export const academySites = {
@@ -19,18 +24,16 @@ export const academySites = {
     name: "FDE Academy",
     url: "https://fde-academy.gcatcode.com/",
     language: "es-MX",
-    modules: [
+    image: fdeAcademyImage,
+    questions: [
       { id: "role", path: "rol-fde/" },
-      { id: "prospecting", path: "prospeccion/" },
-      { id: "revops", path: "revops/" },
       { id: "meddpicc", path: "meddpicc/" },
       { id: "pilot", path: "del-piloto-al-contrato/" },
     ],
-    practicePath: "simulador/",
   },
 } as const satisfies Record<string, AcademySiteData>;
 
 export type AcademySiteId = keyof typeof academySites;
-export type AcademyModuleId<Id extends AcademySiteId> = (typeof academySites)[Id]["modules"][number]["id"];
+export type AcademyQuestionId<Id extends AcademySiteId> = (typeof academySites)[Id]["questions"][number]["id"];
 
 export const academySiteIds = Object.keys(academySites) as AcademySiteId[];
