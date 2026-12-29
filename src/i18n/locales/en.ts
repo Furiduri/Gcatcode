@@ -11,8 +11,8 @@ export default {
       description: "Websites and platforms built by GCatcode in Guadalajara, such as Crotona Pizza & Café and Juegalajara: the challenge, what we built and the result of each project.",
     },
     academy: {
-      title: "Academy: learning sites | GCatcode",
-      description: "Free interactive sites that GCatcode builds to learn a topic, such as FDE Academy: B2B sales for Forward Deployed Engineers. In Spanish.",
+      title: "Academy: learn with us | GCatcode",
+      description: "Learn for free, step by step. Start with FDE Academy: how software is sold to a company, explained for engineers, with exercises and a simulator. In Spanish.",
     },
     landing: {
       title: "GCatcode | Websites in Guadalajara to grow your business",
@@ -142,19 +142,34 @@ export default {
   },
   academy: {
     title: "Academy",
-    intro: "When we want to learn a topic, we build a site to study it and leave it open for anyone who wants to learn it too.",
+    intro: "Topics we wanted to understand in depth, explained step by step so you can learn them too. Free, no sign-up.",
     sites: {
       fdeAcademy: {
-        description: "B2B sales for Forward Deployed Engineers, the engineers who write code inside a sale. It follows one fictional case from the first email to production. The site is in Spanish.",
-        features: [
-          "Five modules, each with a lab and a quiz",
-          "A deal simulator where you make the decisions",
-          "Glossary, review and cited sources",
-        ],
-        linkLabel: "Open FDE Academy",
-        images: {
-          desktop: "FDE Academy home page on a computer, with the seven stages of a sale",
-          mobile: "FDE Academy home page on a phone",
+        title: "Learn how software is sold to a company",
+        description: "FDE Academy is for engineers who work close to the customer, or want to. Start at the beginning, or with the question you cannot answer yet. The lessons are in Spanish.",
+        startLabel: "Start the first module",
+        practice: { lead: "Would you rather learn by deciding?", linkLabel: "Run the sale yourself in the simulator" },
+        modules: {
+          role: {
+            question: "What does a Forward Deployed Engineer do that a consultant does not?",
+            answer: "Get to know the role, when it enters a sale and how its work is measured.",
+          },
+          prospecting: {
+            question: "Which company would you write to first, and why?",
+            answer: "Learn to choose who to look for and to work out how many contacts you need.",
+          },
+          revops: {
+            question: "Who looks after revenue once the contract is signed?",
+            answer: "Tell Sales Ops from RevOps and read the metrics that drive decisions.",
+          },
+          meddpicc: {
+            question: "What do you know about your customer, and what are you assuming?",
+            answer: "Use the eight MEDDPICC questions to see what you still have to find out.",
+          },
+          pilot: {
+            question: "Why can a good pilot end without a contract?",
+            answer: "Agree on what success means before you build, and put the business case together.",
+          },
         },
       },
     },

@@ -1,12 +1,11 @@
 ---
-import DeviceShowcase from "../case-study/DeviceShowcase.astro";
 import Button from "../ui/Button.astro";
-import CheckList from "../ui/CheckList.astro";
-import TechPill from "../ui/TechPill.astro";
+import TextLink from "../ui/TextLink.astro";
 import type { AcademySiteData } from "../../data/academy";
 import type { AcademySiteCopy } from "../../i18n/types";
 
-// Learning sites, one row each: what the site teaches next to its screenshots.
+// Learning sites as an invitation to study: next to what the reader will
+// learn, the question each module answers, linked straight to that module.
 interface Props {
   sites: { id: string; site: AcademySiteData; copy: AcademySiteCopy }[];
 }
@@ -14,27 +13,32 @@ interface Props {
 const { sites } = Astro.props;
 ---
 
-<div class="flex flex-col gap-16">
-  {sites.map(({ id, site, copy }) => (
-    <article id={id} aria-labelledby={`${id}-title`} class="scroll-mt-24 lg:grid lg:grid-cols-2 lg:items-center lg:gap-12">
-      <div class="mb-12 lg:mb-0">
-        <h2 id={`${id}-title`}>{site.name}</h2>
-        <p class="mb-6 text-lg text-zinc-300">{copy.description}</p>
-        <CheckList items={copy.features} class="text-zinc-200" />
-        <div class="mt-6 flex flex-wrap gap-2">
-          {site.stack.map((tech) => <TechPill name={tech} />)}
+<div class="flex flex-col gap-24">
+  {sites.map(({ id, site, copy }) => {
+    const siteUrl = (path: string) => new URL(path, site.url).href;
+    return (
+      <article id={id} aria-labelledby={`${id}-title`} class="scroll-mt-24 lg:grid lg:grid-cols-[2fr_3fr] lg:gap-16">
+        <div class="mb-12 lg:mb-0">
+          <h2 id={`${id}-title`}>{copy.title}</h2>
+          <p class="mb-8 text-lg text-zinc-300">{copy.description}</p>
+          <Button href={siteUrl(site.modules[0].path)}>{copy.startLabel}</Button>
+          <p class="mb-0 mt-8 text-zinc-300">
+            {copy.practice.lead} <TextLink href={siteUrl(site.practicePath)}>{copy.practice.linkLabel}</TextLink>
+          </p>
         </div>
-        <Button href={site.url} variant="secondary" icon="external" external class="mt-8">{copy.linkLabel}</Button>
-      </div>
-      <DeviceShowcase
-        host={new URL(site.url).host}
-        desktop={site.screenshots.desktop}
-        mobile={site.screenshots.mobile}
-        desktopAlt={copy.images.desktop}
-        mobileAlt={copy.images.mobile}
-        href={site.url}
-        linkLabel={copy.linkLabel}
-      />
-    </article>
-  ))}
+        <ol class="m-0 list-none divide-y divide-white/10 border-y border-white/10 p-0">
+          {site.modules.map((module) => (
+            <li>
+              <a href={siteUrl(module.path)} hreflang={site.language} class="group block py-6 text-inherit no-underline hover:drop-shadow-none">
+                <span class="block font-heading text-2xl font-bold leading-snug text-zinc-50 transition-colors duration-300 group-hover:text-brand-neon">
+                  {copy.modules[module.id].question}
+                </span>
+                <span class="mt-2 block text-zinc-300">{copy.modules[module.id].answer}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </article>
+    );
+  })}
 </div>
