@@ -5,7 +5,14 @@ import Footer from "../../../components/Footer.astro";
 import LegalDocument from "../../../components/legal/LegalDocument.astro";
 import { businessPlaceholders, legalLastUpdated } from "../../../data/business";
 import type { Locale } from "../../../i18n/config";
-import { format, formatDeep, getLocaleStaticPaths, getLocalizedUrl, useTranslations } from "../../../i18n/utils";
+import {
+  format,
+  formatDate,
+  formatDeep,
+  getLocaleStaticPaths,
+  getLocalizedUrl,
+  useTranslations,
+} from "../../../i18n/utils";
 
 export function getStaticPaths() {
   return getLocaleStaticPaths();
@@ -27,7 +34,7 @@ const t = useTranslations(lang);
       document={formatDeep(t.legal.privacy, businessPlaceholders)}
       labels={t.legal}
       updatedIso={legalLastUpdated.privacy}
-      updatedDate={t.legal.updatedDate.privacy}
+      updatedDate={formatDate(legalLastUpdated.privacy, lang)}
       homeHref={getLocalizedUrl(lang)}
     />
   </main>

@@ -15,6 +15,12 @@ export const ogLocaleByLocale: Record<Locale, string> = {
   es: "es_MX",
 };
 
+// BCP 47 tag that formats dates and units in each locale.
+export const intlLocaleByLocale: Record<Locale, string> = {
+  en: "en-US",
+  es: "es-MX",
+};
+
 export const locales = Object.keys(hreflangByLocale) as Locale[];
 
 export const defaultLocale: Locale = "es";
