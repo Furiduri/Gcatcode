@@ -1,12 +1,12 @@
 ---
+import type { ImageMetadata } from "astro";
 import { Image } from "astro:assets";
 
 // Rounded frame that crops a photo to the frame's size. The caller sets the
 // aspect ratio or height through `class`. `shade` darkens the bottom edge so
-// overlaid chips stay readable. Photos are remote URLs, so `<Image>` needs
-// their intrinsic width and height.
+// overlaid chips stay readable.
 interface Props {
-  image: { src: string; width: number; height: number };
+  image: ImageMetadata;
   alt: string;
   widths: number[];
   sizes: string;
@@ -26,9 +26,7 @@ const { image, alt, widths, sizes, loading = "lazy", fetchpriority, shade = fals
   ]}
 >
   <Image
-    src={image.src}
-    width={image.width}
-    height={image.height}
+    src={image}
     widths={widths}
     sizes={sizes}
     alt={alt}

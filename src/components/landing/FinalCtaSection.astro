@@ -25,9 +25,7 @@ const { copy, photo, ctaHref, email, emailHref, newTabLabel } = Astro.props;
 <Section labelledby="final-cta-title">
   <div class="relative isolate overflow-hidden rounded-3xl border border-white/10">
     <Image
-      src={photo.src}
-      width={photo.width}
-      height={photo.height}
+      src={photo.image}
       widths={[640, 1200, 2400]}
       sizes="(min-width: 1152px) 1088px, 92vw"
       alt=""

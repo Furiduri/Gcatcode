@@ -1,6 +1,6 @@
 # ADR-0002: Recursos servidos desde el propio sitio
 
-- **Estado:** Aceptada
+- **Estado:** Superada por [ADR-0019](0019-fotos-de-la-landing-en-el-repositorio.md)
 - **Fecha:** 2026-10-03
 
 ## Contexto

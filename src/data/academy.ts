@@ -12,7 +12,7 @@ export interface AcademySiteData {
   // Language the site is written in (BCP 47).
   language: string;
   // The social share image (og:image, 1200x630) of the site home, copied here so
-  // it is served first-party (ADR-0002). Copy it again when the site changes it.
+  // it is served first-party (ADR-0019). Copy it again when the site changes it.
   image: ImageMetadata;
   // The few questions the catalog shows, each linked to the page that answers
   // it; paths are relative to `url`. Three keep the cards even.
