@@ -6,8 +6,8 @@ import tseslint from "typescript-eslint";
 
 export default [
   {
-    // Vendored agent skills are not part of the site.
-    ignores: ["dist/**", ".astro/**", "node_modules/**", ".agents/**", ".claude/**"],
+    // Agent skills are not part of the site.
+    ignores: ["dist/**", ".astro/**", "node_modules/**", ".claude/**"],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
