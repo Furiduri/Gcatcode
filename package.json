@@ -11,6 +11,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "typecheck": "astro check",
     "test": "vitest run",
     "verify": "npm run lint && npm run typecheck && npm test && npm run build"
@@ -27,8 +29,11 @@
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^9.39.5",
     "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^1.7.0",
     "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
