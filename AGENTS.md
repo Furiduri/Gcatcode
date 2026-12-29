@@ -100,11 +100,11 @@ Report every command you ran and every one you did not.
 | No ADR left in `Propuesta` | `.github/workflows/adr-status.yml` (`no_proposed_adrs`), **required** on `main` |
 | PR links an issue (`Closes`/`Refs #N`), `Refs` has a `## Pending work` issue comment, exactly one `type:*` label | `.github/workflows/pr-policy.yml` |
 | Every changed file reviewed by the maintainer | `.github/workflows/review-gate.yml` (`All files viewed`), re-run on review by `review-gate-rerun.yml` |
-| Lint, type check, tests and build pass; dictionaries are in parity | `.github/workflows/ci.yml` (`Verify`, runs `npm run verify` on every PR and push to `main`, no path filter) |
-| No secrets in commits | `.github/workflows/secrets.yml` (gitleaks pinned by SHA; PR and push commits, plus the full history weekly and on demand). `.gitleaks.toml` keeps the default rules and allowlists by exact value only |
+| Lint, type check, tests and build pass; dictionaries are in parity | `.github/workflows/ci.yml` (`Verify`, runs `npm run verify` on every PR and push to `main`, no path filter), **required** on `main` |
+| No secrets in commits | `.github/workflows/secrets.yml` (gitleaks pinned by SHA; PR and push commits, plus the full history weekly and on demand). `.gitleaks.toml` keeps the default rules and allowlists by exact value only. `Secret scan` is **required** on `main` |
 | Dependencies and actions stay updated | `.github/dependabot.yml` (npm minor/patch grouped, majors alone; github-actions) |
 | The site builds and deploys a preview | `.github/workflows/firebase-hosting-pull-request.yml` (path-filtered; deploy action pinned by SHA) |
 
-Not enforced yet: formatting (Prettier, #77). `Verify` is not yet a required
-check on `main`. Rules without a check are validated manually; say so when you
-do.
+Not enforced yet: formatting (Prettier, #77). Only the checks marked **required**
+block a merge; the others turn red without blocking it. Rules without a check are
+validated manually; say so when you do.
