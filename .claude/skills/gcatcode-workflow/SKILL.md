@@ -17,7 +17,7 @@ Load when a session starts or resumes work on this repo: a new task, "continue",
 - You write the code, issues and PR bodies; the owner decides positioning, visual direction, what appears about their career and business, prices and terms.
 - Never edit files on `main` or on a branch that belongs to another issue.
 - Ask one question at a time, then stop.
-- Verify before asserting. `npm run verify` (lint, Prettier, typecheck, Vitest, build with the dictionary parity guard) is what CI runs. Never imply more coverage.
+- Verify before asserting. `npm run verify` (lint, Prettier, typecheck, Vitest, build with the dictionary parity guard, smoke check of `dist/`) is what CI runs. Never imply more coverage.
 - Every commit, push, PR and merge needs explicit confirmation. The agent never merges: a merge to `main` deploys to production.
 - A failing `All files viewed` check is expected until the maintainer reviews; never work around it.
 
