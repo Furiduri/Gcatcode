@@ -30,13 +30,9 @@ principal: **un ADR aceptado no se edita, se supera con uno nuevo.**
 | [0017](0017-precio-pago-y-promociones-de-paginas-web-estaticas.md) | Precio, pago y promociones de las páginas web estáticas | Aceptada | 2026-10-28 |
 | [0018](0018-codigo-fuente-de-paginas-web-estaticas-y-promociones.md) | Código fuente de las páginas web estáticas y de los proyectos con promoción | Aceptada | 2026-10-28 |
 | [0019](0019-fotos-de-la-landing-en-el-repositorio.md) | Recursos servidos desde el propio sitio, con las fotos en el repositorio | Aceptada | 2026-12-29 |
+| [0020](0020-idiomas-con-diccionarios-tipados.md) | Idiomas con diccionarios tipados y español por defecto | Aceptada | 2026-12-29 |
+| [0021](0021-hosting-en-firebase-con-vista-previa.md) | Hosting en Firebase con vista previa por PR | Aceptada | 2026-12-29 |
 
 ## Pendientes
 
-Decisiones ya tomadas que todavía no tienen ADR (están registradas solo en el
-PR que las implementó):
-
-- Internacionalización con diccionarios tipados y español como idioma por
-  defecto (PR #10, PR #12).
-- Hosting en Firebase con despliegue de vista previa por PR y producción al
-  mergear a `main`.
+No hay decisiones conocidas pendientes de registrar.
